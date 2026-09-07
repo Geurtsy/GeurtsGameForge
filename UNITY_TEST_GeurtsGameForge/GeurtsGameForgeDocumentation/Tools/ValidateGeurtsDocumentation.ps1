@@ -1,5 +1,5 @@
 # ValidateGeurtsDocumentation.ps1
-# Version: 0.11.0
+# Version: 0.11.1
 
 [CmdletBinding()]
 param(
@@ -804,6 +804,57 @@ try {
 
     $technicalRelative = "GeurtsTechniques/GeurtsTechnicalTechnique.md"
     $technicalText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot $technicalRelative))
+    $unityTargetFailures = New-Object System.Collections.Generic.List[string]
+    foreach ($relative in @("README.md", "GeurtsTechniqueManifest.md", $technicalRelative)) {
+        $targetText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot $relative))
+        $targetMatches = @([regex]::Matches($targetText, '(?m)^\*\*Unity target:\*\*\s*(?<Target>[^\r\n]+)\r?$'))
+        if ($targetMatches.Count -ne 1 -or $targetMatches[0].Groups["Target"].Value.Trim() -cne "Unity 6.3 LTS (6000.3)") {
+            $unityTargetFailures.Add("$relative must declare exactly one Unity 6.3 LTS (6000.3) target") | Out-Null
+        }
+    }
+    $baselineSection = [regex]::Match($technicalText, '(?ms)^## Unity 6\.3 LTS Compatibility Baseline\s*(?<Body>.*?)(?=^## )')
+    $baselineBody = if ($baselineSection.Success) { $baselineSection.Groups["Body"].Value } else { "" }
+    foreach ($requiredTerm in @(
+        "ProjectSettings/ProjectVersion.txt", "Packages/manifest.json", "Packages/packages-lock.json",
+        "6000.3.x", "newest stable package release verified compatible", "C# 9.0", ".NET Standard 2.1",
+        ".NET Framework 4.8", "Input System", "Build Profiles", "UnityEngine.Awaitable",
+        "Render Graph", "Edit Mode", "Play Mode", "IL2CPP", "do not certify separate game or companion repositories",
+        "Odin Inspector and Quantum Console are required dependencies", "report that concrete blocker",
+        "documentation-only repository", "Documentation Companion"
+    )) {
+        if ($baselineBody.IndexOf($requiredTerm, [System.StringComparison]::Ordinal) -lt 0) {
+            $unityTargetFailures.Add("Technical compatibility baseline omits '$requiredTerm'") | Out-Null
+        }
+    }
+    Add-Check "Unity 6.3 LTS target" ($unityTargetFailures.Count -eq 0) $(if ($unityTargetFailures.Count) { $unityTargetFailures -join "; " } else { "README, manifest, and the Technical Technique agree on 6000.3; the technical owner declares dependency, language/API, migration, and verification requirements." })
+
+    # This is a bounded lint of current Markdown examples, not a Unity compiler or API compatibility proof.
+    $exampleFailures = New-Object System.Collections.Generic.List[string]
+    $exampleCount = 0
+    $unsupportedExamplePatterns = @(
+        @{ Name = "obsolete object discovery"; Pattern = '\bFind(?:ObjectOfType|ObjectsOfType)\s*(?:<|\()' },
+        @{ Name = "legacy input polling"; Pattern = '\b(?:UnityEngine\.)?Input\s*\.\s*Get(?:Axis(?:Raw)?|Button(?:Down|Up)?|Key(?:Down|Up)?|MouseButton(?:Down|Up)?)\s*\(' },
+        @{ Name = "legacy Netcode RPC attribute"; Pattern = '\[\s*(?:Unity\.Netcode\.)?(?:ServerRpc|ClientRpc)(?:Attribute)?\b' },
+        @{ Name = "legacy UXML factory or traits"; Pattern = '\b(?:UxmlFactory|UxmlTraits)\b' },
+        @{ Name = "C# 10 file-scoped namespace"; Pattern = '(?m)^\s*namespace\s+[A-Za-z_][\w.]*\s*;' },
+        @{ Name = "C# 10 global using"; Pattern = '(?m)^\s*global\s+using\s+' },
+        @{ Name = "C# 10 record struct"; Pattern = '\brecord\s+struct\s+' }
+    )
+    $examplePaths = @($trackedPaths | Where-Object { $_ -like "*.md" -and $_ -notmatch '^(?:Migrations|Ideas)/' -and $_ -notmatch 'GeurtsGameForgeIntelligence(?:Technique|IntegrationContract)\.md$' })
+    foreach ($relative in $examplePaths) {
+        $exampleText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot $relative))
+        foreach ($fence in [regex]::Matches($exampleText, '(?ms)^```(?:csharp|cs|c#)[ \t]*\r?\n(?<Code>.*?)^```[ \t]*\r?$')) {
+            $exampleCount++
+            foreach ($rule in $unsupportedExamplePatterns) {
+                if ([regex]::IsMatch($fence.Groups["Code"].Value, $rule.Pattern)) {
+                    $line = 1 + [regex]::Matches($exampleText.Substring(0, $fence.Index), '\n').Count
+                    $exampleFailures.Add("${relative}:${line} uses $($rule.Name)") | Out-Null
+                }
+            }
+        }
+    }
+    Add-Check "Unity C# example patterns" ($exampleCount -gt 0 -and $exampleFailures.Count -eq 0) $(if ($exampleFailures.Count) { $exampleFailures -join "; " } else { "$exampleCount current C# fragments pass the bounded legacy-API and language-pattern lint; Unity compilation and player compatibility are not established by this check." })
+
     $priorityPattern = '(?ms)^1\.\s+\*\*Extendibility\*\*.*?^2\.\s+\*\*Efficiency\*\*.*?^3\.\s+\*\*Readability\*\*.*?^4\.\s+\*\*Updated\*\*.*?^5\.\s+\*\*Documented\*\*'
     $technicalPriorityMatches = @([regex]::Matches($technicalText, $priorityPattern))
     $duplicatePriorityFiles = New-Object System.Collections.Generic.List[string]
@@ -821,14 +872,19 @@ try {
 
     $technicalPolicyFailures = New-Object System.Collections.Generic.List[string]
     $odinSection = [regex]::Match($technicalText, '(?ms)^## Odin Inspector Usage\s*(?<Body>.*?)(?=^---\s*$)')
-    if (-not $odinSection.Success -or $odinSection.Groups["Body"].Value -notmatch '(?i)already installed.*explicitly selected' -or $odinSection.Groups["Body"].Value -notmatch '(?i)does not require or authorize installing Odin') { $technicalPolicyFailures.Add("Odin is not strictly installed/selected conditional") | Out-Null }
+    $odinBody = if ($odinSection.Success) { $odinSection.Groups["Body"].Value } else { "" }
+    if (-not $odinSection.Success -or $odinBody -notmatch '(?i)Odin Inspector is required within the implementation scope' -or $odinBody -notmatch '(?i)installed, licensed, and referenced by each applicable assembly definition' -or $odinBody -notmatch '(?i)Use Odin attributes as the default authoring layer' -or $odinBody -notmatch '(?i)declarative drawers, validation, buttons, tables, and grouping' -or $odinBody -notmatch '(?i)\[Required\].*\[MinValue\].*\[MaxValue\]' -or $odinBody -notmatch '(?i)\[ValidateInput\]' -or $odinBody -notmatch '(?i)\[ReadOnly\].*\[ShowInInspector\]' -or $odinBody -notmatch '(?i)\[OdinSerialize\]`? only when Odin serialization is required' -or $odinBody -notmatch '(?i)support Undo and dirty/prefab recording') { $technicalPolicyFailures.Add("Odin Inspector is not a required, licensed, meaningfully used implementation dependency") | Out-Null }
     $odinTokens = @([regex]::Matches($technicalText, '\[(?:OdinSerialize|BoxGroup|TabGroup|FoldoutGroup|Button|ValidateInput)(?:\(|\])'))
-    foreach ($odinToken in $odinTokens) { if (-not $odinSection.Success -or $odinToken.Index -lt $odinSection.Index -or $odinToken.Index -ge ($odinSection.Index + $odinSection.Length)) { $technicalPolicyFailures.Add("Odin attribute appears outside its conditional section") | Out-Null; break } }
-    if ($technicalText -notmatch '(?is)Conditional Quantum Console Use.*already installed or explicitly selected.*does not require or authorize installing it' -or $technicalText -notmatch '(?i)Player access is off by default and requires explicit project GDD or current-user selection') { $technicalPolicyFailures.Add("Quantum console/player access is not strictly selected and default-off") | Out-Null }
+    foreach ($odinToken in $odinTokens) { if (-not $odinSection.Success -or $odinToken.Index -lt $odinSection.Index -or $odinToken.Index -ge ($odinSection.Index + $odinSection.Length)) { $technicalPolicyFailures.Add("Odin-specific attribute guidance appears outside its owned section") | Out-Null; break } }
+    $quantumSection = [regex]::Match($technicalText, '(?ms)^### Required Quantum Console Use\s*(?<Body>.*?)(?=^### Accessibility)')
+    $quantumBody = if ($quantumSection.Success) { $quantumSection.Groups["Body"].Value } else { "" }
+    if (-not $quantumSection.Success -or $quantumBody -notmatch '(?i)Quantum Console is the required runtime developer console' -or $quantumBody -notmatch '(?i)QFSW\.QC.*\[Command\].*\[CommandDescription\]' -or $quantumBody -notmatch '(?i)Play Mode and development builds' -or $quantumBody -notmatch '(?i)required EventSystem' -or $quantumBody -notmatch '(?i)SRP-compatible prefab/theme' -or $quantumBody -notmatch '(?i)integrate.*activate/deactivate events.*Input System' -or $quantumBody -notmatch '(?i)inspection, validation, tuning, recovery, performance, AI, and multiplayer diagnostics' -or $quantumBody -notmatch '(?i)logging facade') { $technicalPolicyFailures.Add("Quantum Console is not the required, meaningfully integrated runtime developer console") | Out-Null }
+    if ($technicalText -notmatch '(?i)Player access is off by default and requires explicit project GDD or current-user selection' -or $technicalText -notmatch '(?i)console UI and command execution unavailable to players by default') { $technicalPolicyFailures.Add("Quantum Console player access is not strictly default-off") | Out-Null }
+    if ($technicalText -notmatch '(?i)Missing dependencies are implementation blockers' -or $technicalText -notmatch '(?i)do not create a fallback inspector, serializer, command console, or parallel diagnostics framework' -or $technicalText -notmatch '(?i)companion retains its manifest-selected zero-dependency contract' -or $technicalText -match '(?i)Conditional Quantum Console Use|Odin Inspector is already installed') { $technicalPolicyFailures.Add("Required dependency scope, blocker behavior, fallback prohibition, or companion exception is incomplete") | Out-Null }
     if ($technicalText -notmatch '(?i)Unity Netcode for GameObjects only when it is already installed or selected' -or $technicalText -notmatch '(?i)Do not introduce or install it merely because this technique mentions it') { $technicalPolicyFailures.Add("Netcode for GameObjects is not strictly project-selected") | Out-Null }
     if ($technicalText -notmatch '(?i)Use UI Toolkit for new Geurts UI work' -or $technicalText -notmatch '(?i)Inspect the existing UI before changing it' -or $technicalText -notmatch '(?i)explicit user/project requirements for a scoped integration or migration' -or $technicalText -notmatch '(?i)do not perform a destructive automatic conversion' -or $technicalText -match '(?i)Unity.?s new UI system|new UI system') { $technicalPolicyFailures.Add("UI Toolkit or safe existing-UI migration rule is invalid") | Out-Null }
     if ($technicalText -notmatch '(?i)reusable cross-game Geurts Game Forge framework, library, or tooling component' -or $technicalText -notmatch '(?i)Geurts Game Forge Bricks is a positive example' -or $technicalText -notmatch '(?i)project-specific 2D map generator does not receive this header' -or $technicalText -notmatch '(?i)AI authorship alone is insufficient' -or $technicalText -notmatch '(?i)third-party packages, vendored code, generated code, read-only files' -or $technicalText -notmatch '(?i)format/tooling surface that forbids the header') { $technicalPolicyFailures.Add("compliance-header reusable-framework scope is incomplete") | Out-Null }
-    Add-Check "Conditional technical policies" ($technicalPolicyFailures.Count -eq 0) $(if ($technicalPolicyFailures.Count) { $technicalPolicyFailures -join "; " } else { "UI Toolkit, optional dependencies, player debug access, and compliance-header scope are explicit and safe." })
+    Add-Check "Required technical dependencies and policies" ($technicalPolicyFailures.Count -eq 0) $(if ($technicalPolicyFailures.Count) { $technicalPolicyFailures -join "; " } else { "Odin Inspector and Quantum Console are required and meaningfully used in scoped Geurts implementation; their blocker and companion-exception boundaries, UI Toolkit, optional Netcode, player access, and compliance-header scope are explicit." })
 
     $gddTechniqueText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot "GeurtsTechniques/GeurtsGameDesignDocumentationTechnique.md"))
     $gddOwnerRow = [regex]::Match($manifestText, '(?m)^\| Project-specific design-document discovery and maintenance boundary \| `GeurtsTechniques/GeurtsGameDesignDocumentationTechnique\.md` \| (?<When>[^|]+) \|\r?$')
