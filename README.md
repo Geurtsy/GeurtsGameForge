@@ -2,7 +2,7 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.1.0.
+- `Packages/com.geurts.gameforge.god` — God 0.1.1.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.22f1 test project.
 
@@ -38,6 +38,14 @@ Local folder and embedded packages are development sources: update them through 
 The authoritative machine-readable catalogue belongs to **GeurtsGameForge_Documentation**, at `GeurtsTechniques/GeurtsBrickCatalogue.json`, alongside `GeurtsBrickContract.md`. The supporting changes are merged into that repository's main branch. The fetched Unity-project documentation is read-only and is not silently patched by this implementation.
 
 The catalogue lists verified merged package revisions. Installed package detection also works if the catalogue is temporarily unreachable. For testing, load a controlled local catalogue with **Tools → Geurts Game Forge → Development → Load Test Catalogue**. This explicit development choice survives script reloads within the Editor session. **Use Authoritative Catalogue** exits test mode.
+
+Opening Brick Manager, refreshing, or selecting Check All checks every package source. Installed Git branches use their configured reference and the version from its actual `package.json`; a catalogue snapshot is not presented as live availability. Updates preserve that reference for future checks. Commit-pinned release installations advance through the catalogue within the same repository and package folder. Explicit tags continue to follow their configured tag. Local folder packages are maintained in their checkout.
+
+All cards show installed and checked source versions, Git revisions and check time. Green means current, newer than the checked source, or a clearly labelled local development package; orange means an update or a revision difference requiring review. Blue animated bars show checks, queued work and Unity installation; red reports failures. Unity package operations have no download percentage, so the manager reports stages and actual completed package counts. Failed checks clear the target and show unknown availability. Installation requires a verified source. Older versions or Git revisions are never included in Update or Update All.
+
+When Git versions match but commits differ, the manager compares the package folder's Git tree. Identical package contents remain current even if an unrelated package or merge changed the repository commit. Different contents in a newer revision are explained explicitly; divergent history retains a Continue/Cancel warning. Checks do not claim compilation success.
+
+Private GitHub repositories use the same saved Git credentials as Unity's Git installation when public metadata requests cannot access the repository. This path reads a shallow, blob-filtered bare repository under `Library/GeurtsGameForge/git-metadata` and the package manifest; it does not check out package assets. Git must already have access, and credential prompts are disabled during checks. Failures remain visible with Retry guidance.
 
 The production catalogue identifies exact merged Git commits for God and this minimal Diagnostics implementation. It contains no executable code or future brick promises. A suitable available brick must be used before recreating its functionality.
 
