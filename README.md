@@ -2,11 +2,13 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.3.0.
+- `Packages/com.geurts.gameforge.god` — God 0.3.1.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.22f1 test project.
 
 These packages are installable from this repository on `main`. Private test archives remain validation fixtures and are never published as releases.
+
+The Documentation card shows required external dependency boxes without expanding its details. Odin Inspector and Quantum Console turn green and show **Installed and ready** when their required components are loaded and Unity has no script compilation errors. Status refreshes automatically during compilation/import; missing, unavailable and unverified tools remain non-green. This checks Editor availability, not scene-specific console setup or every vendor feature.
 
 ## Setup
 
@@ -35,7 +37,7 @@ Local folder and embedded packages are development sources: update them through 
 
 ## Catalogue and documentation
 
-God 0.3.0 adds a **Dependencies** section for Odin Inspector and Quantum Console. It tracks imported and downloaded versions separately, checks ownership in Unity My Assets, opens the selected product for download/install, and offers direct native import for verified purchases already downloaded. **Add dependency** saves more Asset Store tools by product link or ID, with optional assembly detection. **Untrack** removes only custom tracking. See the [dependency workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#dependencies) for publisher purchases, unavailable ownership checks and initial project prerequisites.
+God includes a **Dependencies** section for Odin Inspector and Quantum Console. It tracks imported and downloaded versions separately, checks ownership in Unity My Assets, opens the selected product for download/install, and offers direct native import for verified purchases already downloaded. **Add dependency** saves more Asset Store tools by product link or ID, with optional assembly detection. **Untrack** removes only custom tracking. See the [dependency workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#dependencies) for publisher purchases, unavailable ownership checks and initial project prerequisites.
 
 The authoritative machine-readable catalogue belongs to **GeurtsGameForge_Documentation**, at `GeurtsTechniques/GeurtsBrickCatalogue.json`, alongside `GeurtsBrickContract.md`. The supporting changes are merged into that repository's main branch. The fetched Unity-project documentation is read-only and is not silently patched by this implementation.
 

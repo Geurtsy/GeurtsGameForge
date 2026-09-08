@@ -15,12 +15,13 @@ namespace Geurts.GameForge.God.Editor
     public sealed partial class BrickManagerWindow : OdinEditorWindow
     {
         private BrickManagerController _controller;
-        private GUIStyle _title, _body, _small, _card, _section;
+        private GUIStyle _title, _body, _small, _card, _section, _dependency;
         private readonly Dictionary<string, PropertyTree> _settingsTrees = new Dictionary<string, PropertyTree>();
         private readonly HashSet<string> _expanded = new HashSet<string>();
         private string _search = "";
         private bool _showActivity = true;
         private bool _needsCheck;
+        private double _nextDependencyRefresh;
         private Vector2 _scroll;
         internal Action<BrickEntry, Rect> UpdateButtonDrawnForTests;
         internal Action<Rect, bool> DeveloperHeaderDrawnForTests;
@@ -117,6 +118,11 @@ namespace Geurts.GameForge.God.Editor
             if (_controller == null) return;
             if (_controller.Busy) Repaint();
             else if (_needsCheck) { _needsCheck = false; Defer(CheckAll); }
+            else if (EditorApplication.timeSinceStartup >= _nextDependencyRefresh)
+            {
+                _nextDependencyRefresh = EditorApplication.timeSinceStartup + .25;
+                Repaint();
+            }
         }
         private void ClearSettingsTrees() { foreach (var tree in _settingsTrees.Values) tree.Dispose(); _settingsTrees.Clear(); }
 
@@ -236,6 +242,24 @@ namespace Geurts.GameForge.God.Editor
                 if (!entry.IsPlanned) GUILayout.Label(status.Label, _small);
                 GUILayout.Space(6);
                 GUILayout.Label(entry.Description, _body);
+                if (entry.Id == BrickHost.DocumentationId)
+                {
+                    GUILayout.Space(6);
+                    GUILayout.Label("Required external dependencies", _small);
+                    string[] tools = entry.Catalogue?.requiredTools;
+                    if (tools == null || tools.Length == 0)
+                        tools = new[] { "Odin Inspector", "Quantum Console" };
+                    foreach (string tool in tools)
+                    {
+                        var dependencyStatus = BrickManagerController.ToolStatus(tool);
+                        var content = new GUIContent(tool + " — Required · " + dependencyStatus.Message);
+                        Rect box = GUILayoutUtility.GetRect(content, _dependency, GUILayout.ExpandWidth(true));
+                        if (Event.current.type == EventType.Repaint) EditorGUI.DrawRect(box, dependencyStatus.Background);
+                        GUI.Label(box, content, _dependency);
+                        GUILayout.Space(4);
+                    }
+                    GUILayout.Label("Import licensed copies separately before using this package.", _small);
+                }
                 GUILayout.Space(10);
                 if (!entry.IsPlanned)
                 {
@@ -321,7 +345,8 @@ namespace Geurts.GameForge.God.Editor
             }
             else foreach (var dependency in entry.Catalogue?.dependencies ?? Array.Empty<CatalogueDependency>())
                 GUILayout.Label("Requires " + dependency.id + (string.IsNullOrEmpty(dependency.minimumVersion) ? " (version selected on release)" : " ≥ " + dependency.minimumVersion), _body);
-            GUILayout.Label("Required tools: Odin Inspector and Quantum Console (installed separately).", _body);
+            if (entry.Id != BrickHost.DocumentationId)
+                GUILayout.Label("Required tools: Odin Inspector and Quantum Console (installed separately).", _body);
             if (entry.IsLocal) GUILayout.Label("Development source is managed outside release updates. God will not delete an embedded source directory.", _body);
             if (registration?.Brick is IBrickSettingsEditor editor && editor.Settings != null)
             {
@@ -383,6 +408,7 @@ namespace Geurts.GameForge.God.Editor
             if (_title != null) return;
             _title = new GUIStyle(EditorStyles.boldLabel) { fontSize = 26, wordWrap = true };
             _body = new GUIStyle(EditorStyles.wordWrappedLabel) { fontSize = 12, richText = false, padding = new RectOffset(0, 0, 2, 2) };
+            _dependency = new GUIStyle(_body) { padding = new RectOffset(8, 8, 6, 6), normal = { textColor = Color.white } };
             _small = new GUIStyle(EditorStyles.miniLabel) { fontSize = 10, wordWrap = true, normal = { textColor = EditorGUIUtility.isProSkin ? new Color(.65f, .7f, .74f) : new Color(.3f, .35f, .4f) } };
             _section = new GUIStyle(EditorStyles.boldLabel) { fontSize = 14, wordWrap = true };
             _card = new GUIStyle(EditorStyles.helpBox) { padding = new RectOffset(16, 16, 14, 14), margin = new RectOffset(0, 0, 0, 0) };

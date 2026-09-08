@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 — 2026-09-08
+
+- Show required external dependency boxes directly on the Documentation package card, including when details are collapsed.
+- Mark loaded Odin Inspector and Quantum Console components green with Installed and ready when Unity has no script compilation errors. Show checking, missing or unavailable states without green status.
+- Preserve the 0.3.0 licensed dependency management and the 0.2.1 Developer Mode scrolling fix.
+
 ## 0.3.0 — 2026-09-08
 
 - Add a Dependencies section for Odin Inspector and Quantum Console, with project installation, imported version, downloaded-cache and Unity-account ownership states.
