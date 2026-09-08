@@ -1,11 +1,27 @@
 {
   "dependencies": {
+    "com.geurts.gameforge.diagnostics": {
+      "version": "file:../../Packages/com.geurts.gameforge.diagnostics",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.geurts.gameforge.god": "0.1.0"
+      }
+    },
     "com.geurts.gameforge.documentation": {
       "version": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "0592549b676e3c5145a53b2a66c2cf8dd43aaffd"
+      "hash": "53de09b3b5d7565e059f969c50bc45e808d9f116"
+    },
+    "com.geurts.gameforge.god": {
+      "version": "file:../../Packages/com.geurts.gameforge.god",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.geurts.gameforge.documentation": "0.5.1"
+      }
     },
     "com.unity.2d.animation": {
       "version": "13.0.5",

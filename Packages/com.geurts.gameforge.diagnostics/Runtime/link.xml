@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="Geurts.GameForge.Diagnostics">
+    <type fullname="Geurts.GameForge.Diagnostics.DiagnosticsBrick" preserve="all" />
+  </assembly>
+</linker>

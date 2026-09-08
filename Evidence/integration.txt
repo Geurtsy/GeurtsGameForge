@@ -1,0 +1,36 @@
+Unity 6000.3.22f1 actual package operations
+2026-09-08T02:02:42.6221921Z PASS Started Geurts Game Forge Diagnostics
+2026-09-08T02:02:53.8584846Z PASS God runs with Diagnostics absent
+2026-09-08T02:02:53.8702481Z PASS God is running independently
+2026-09-08T02:02:53.8803177Z PASS Started Geurts Game Forge God
+2026-09-08T02:03:00.8596265Z PASS God installed through real Unity tarball operation
+2026-09-08T02:03:00.8846182Z PASS Install All starts the available Diagnostics package through the real controller
+2026-09-08T02:03:03.8749974Z PASS Missing archive reports a visible failure
+2026-09-08T02:03:03.8826018Z PASS Retry starts the failed real operation
+2026-09-08T02:03:17.0272156Z PASS Diagnostics installed by Retry
+2026-09-08T02:03:17.1061725Z PASS Fresh install uses defaults
+2026-09-08T02:03:17.1219003Z PASS Disable stops Diagnostics
+2026-09-08T02:03:17.1255414Z PASS Disable preserves setting
+2026-09-08T02:03:17.1341402Z PASS Enable restarts Diagnostics
+2026-09-08T02:03:17.1402870Z PASS Started Geurts Game Forge Diagnostics
+2026-09-08T02:03:28.0188727Z PASS Individual Diagnostics update resolved actual version
+2026-09-08T02:03:28.0259607Z PASS Real update preserves setting
+2026-09-08T02:03:28.0320362Z PASS Removal cancellation accepted
+2026-09-08T02:03:28.0356290Z PASS Cancellation leaves package manifest unchanged
+2026-09-08T02:03:28.0386740Z PASS Cancellation leaves setting unchanged
+2026-09-08T02:03:28.0432964Z PASS God removal explains installed dependent
+2026-09-08T02:03:31.0603610Z PASS Check All detects God's real available test update
+2026-09-08T02:03:31.0621306Z PASS Check All detects Diagnostics update
+2026-09-08T02:03:31.0718076Z PASS Update All confirmation lists both packages
+2026-09-08T02:03:31.0743478Z PASS Update All started through the actual controller
+2026-09-08T02:04:04.0738366Z PASS God self-update resolved version 0.1.1
+2026-09-08T02:04:04.0798818Z PASS New God code is running after reload
+2026-09-08T02:04:04.0829396Z PASS Bulk queue continued after God's self-update and script reload
+2026-09-08T02:04:04.0860027Z PASS Bulk update preserves settings
+2026-09-08T02:04:04.0941333Z PASS Started Geurts Game Forge Diagnostics
+2026-09-08T02:04:29.7321062Z PASS Confirmed removal removed the actual Unity package
+2026-09-08T02:04:29.7462725Z PASS Confirmed successful removal deleted only its settings file
+2026-09-08T02:04:29.7462725Z PASS God remains running after Diagnostics removal
+2026-09-08T02:04:29.7549036Z PASS Started Geurts Game Forge Diagnostics
+2026-09-08T02:04:55.7799899Z PASS Reinstall restores fresh defaults
+2026-09-08T02:04:55.7901206Z COMPLETE: real install, failure, retry, individual update, bulk update, God self-update, cancellation, disable/enable, removal and fresh reinstall.

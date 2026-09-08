@@ -1,0 +1,62 @@
+"""Create private local Unity tarballs for God integration tests. No vendor assets or public releases."""
+import argparse
+import io
+import hashlib
+import json
+import pathlib
+import tarfile
+
+
+def package(source, destination, version):
+    manifest = json.loads((source / "package.json").read_text(encoding="utf-8"))
+    original = manifest["version"]
+    manifest["version"] = version
+    with tarfile.open(destination, "w:gz") as archive:
+        for path in sorted(source.rglob("*")):
+            if not path.is_file():
+                continue
+            data = path.read_bytes()
+            relative = path.relative_to(source).as_posix()
+            if relative == "package.json":
+                data = (json.dumps(manifest, indent=2) + "\n").encode()
+            elif relative in ("Runtime/BrickHost.cs", "Runtime/DiagnosticsBrick.cs"):
+                data = data.replace(f'public string Version => "{original}"'.encode(), f'public string Version => "{version}"'.encode())
+            entry = tarfile.TarInfo("package/" + relative)
+            entry.size = len(data)
+            # Unity's fast import scan compares timestamps/lengths. Equal-sized version edits must have distinct times.
+            entry.mtime = 1700000000 + int(hashlib.sha256(data).hexdigest()[:6], 16)
+            archive.addfile(entry, io.BytesIO(data))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", required=True)
+    args = parser.parse_args()
+    root = pathlib.Path(__file__).resolve().parents[1]
+    output = pathlib.Path(args.output).resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    catalogue = {"schemaVersion": 1, "bricks": []}
+    for short, versions, dependency, minimum in [
+        ("god", ["0.1.0", "0.1.1"], "documentation", "0.5.0"),
+        ("diagnostics", ["0.2.0", "0.2.1", "0.2.2"], "god", "0.1.0"),
+    ]:
+        identity = "com.geurts.gameforge." + short
+        source = root / "Packages" / identity
+        manifest = json.loads((source / "package.json").read_text())
+        for version in versions:
+            package(source, output / f"{short}-{version}.tgz", version)
+        catalogue["bricks"].append({
+            "id": identity, "name": manifest["displayName"], "description": manifest["description"],
+            "website": "https://github.com/Geurtsy/GeurtsGameForge", "version": versions[-1],
+            "released": True, "developmentOnly": True, "sourceKind": "tarball",
+            "source": "file:" + (output / f"{short}-{versions[-1]}.tgz").as_posix(),
+            "minimumUnity": "6000.3", "maximumUnity": "6000.3",
+            "requiredTools": ["Odin Inspector", "Quantum Console"],
+            "dependencies": [{"id": "com.geurts.gameforge." + dependency, "minimumVersion": minimum}],
+        })
+    (output / "catalogue.json").write_text(json.dumps(catalogue, indent=2) + "\n", encoding="utf-8")
+    print("Created five private package archives and a local test catalogue in " + str(output))
+
+
+if __name__ == "__main__":
+    main()

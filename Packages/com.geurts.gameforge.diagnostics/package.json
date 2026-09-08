@@ -1,0 +1,9 @@
+{
+  "name": "com.geurts.gameforge.diagnostics",
+  "version": "0.2.0",
+  "displayName": "Geurts Game Forge Diagnostics",
+  "description": "Minimal lifecycle and settings test consumer for Geurts Game Forge God. Requires separately installed Odin Inspector and Quantum Console.",
+  "unity": "6000.3",
+  "dependencies": { "com.geurts.gameforge.god": "0.1.0" },
+  "author": { "name": "Geurts Game Forge" }
+}
