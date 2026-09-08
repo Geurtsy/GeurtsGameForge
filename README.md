@@ -12,6 +12,8 @@ These packages are installable from this repository on `main`. Private test arch
 
 The Documentation card shows **Required external dependencies** directly below its description, with **Required** labels for Odin Inspector and Quantum Console. The labels are visible for available and installed Documentation packages, including when the details are collapsed.
 
+Each dependency box turns green and shows **Installed and ready** when its required tool types are loaded and Unity has no script compilation errors. Status refreshes automatically during compilation/import and after errors. Missing/unavailable tools and unverified catalogue tool names never show green. This checks Editor availability, not scene-specific console setup or every tool feature.
+
 For Git installation, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
 
 ```text
