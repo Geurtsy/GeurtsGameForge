@@ -1,13 +1,13 @@
 # Geurts Game Forge God — requirement-to-evidence report
 
-Validated on 8 September 2026. This is an implementation candidate prepared for review, not a published release. The package sources and runnable validation harnesses are included in this repository.
+Validated on 8 September 2026. God, Diagnostics and the required Documentation companion are merged into main and were installed successfully through Unity Package Manager using their public Git URLs. The package sources and runnable validation harnesses are included in this repository.
 
 ## Delivered implementation
 
 - **Geurts Game Forge God 0.1.0**, `com.geurts.gameforge.god`: the Odin Brick Manager, package catalogue reader, Unity package operations, settings, dependency lifecycle, optional capabilities/events and developer console integration.
 - **Geurts Game Forge Diagnostics 0.2.0**, `com.geurts.gameforge.diagnostics`: a deliberately minimal real consumer, with identity, startup/shutdown, a retained test message and a test log action. The existing separate 0.1.4 Diagnostics repository was inspected and preserved.
-- **Documentation contract and catalogue**: four focused files on `codex/god-brick-contract` in the authoritative documentation repository. God and Diagnostics remain explicitly unreleased. Only the verified existing Documentation 0.5.0 release has a production installation source.
-- **Documentation companion 0.5.1 candidate**: required Odin/Quantum Console assembly integration and a read-only console status command on `codex/god-required-tool-integration`. The existing dashboard work was retained by branching from its merged main revision; it was not rewritten.
+- **Documentation contract and catalogue**: focused owner documents, manifest selections and usage guidance in the authoritative documentation repository. The catalogue lists verified merged Git sources for Documentation 0.5.1, God 0.1.0 and Diagnostics 0.2.0.
+- **Documentation companion 0.5.1**: required Odin/Quantum Console assembly integration and a read-only console status command, merged through pull request #7. The existing dashboard work was retained by branching from its merged main revision; it was not rewritten.
 
 ## Verified environment
 
@@ -21,15 +21,15 @@ Validated on 8 September 2026. This is an implementation candidate prepared for 
 | Player | Standalone Windows 64-bit development build, Mono, Direct3D; copied project rendering/input settings, isolated validation scene |
 | Documentation checks | PowerShell 7 and Windows PowerShell 5.1 |
 
-The source project has God and Diagnostics installed from this repository's local package folders. Its existing Documentation Git dependency remains installed at 0.5.0. Commercial assets are excluded from the authored deliverables. No existing game scene or `Docs/GameDesign` content was inspected or edited for this work.
+The source project uses God and Diagnostics from this repository's local package folders. Its Documentation Git lock was deliberately advanced to the merged 0.5.1 dependency for delivery. The isolated Git-install validation actually resolved all three public main URLs, compiled them and verified God and Diagnostics running. Commercial assets are excluded from the authored package deliverables. No existing game scene or `Docs/GameDesign` content was inspected or edited for this work.
 
 ## Requirement checklist
 
 | Requirement | Implementation and evidence |
 | --- | --- |
-| Exact identity; God depends on Documentation; consumers depend on God | Package manifests use the confirmed identifiers. Actual Unity installs and the player resolve these assemblies. |
+| Exact identity; God depends on Documentation; consumers depend on God | Package manifests use the confirmed identifiers. Actual Unity installs and the player resolve these assemblies. [Merged-main Git installation](git-install.txt) verifies all three package IDs, versions, Git commits and running bricks after compilation. |
 | Required Odin and Quantum Console, without invented commercial package IDs | Direct references to the installed Sirenix libraries and `QFSW.QC`; real Odin settings panel and player console checks. Companion command verified in the combined test suite. |
-| Installed and available inventory, versions, website, descriptions and source state | `BrickInventory` merges actual Unity packages with schema-validated catalogue entries. Live screenshots show local development sources, unknown availability and an actual Git source reporting version 0.5.0 as current. Unreleased entries receive no actionable installation. |
+| Installed and available inventory, versions, website, descriptions and source state | `BrickInventory` merges actual Unity packages with schema-validated catalogue entries. Screenshots captured before publication show local development sources, unknown availability and the then-current Documentation 0.5.0 Git source. The published catalogue now supplies all three verified package releases. Unreleased entries receive no actionable installation. |
 | Polished Odin manager and state-dependent controls | Real `OdinEditorWindow`, styled scrollable cards, grouped actions, text and colour status, an activity panel and Odin settings/action rendering. Reviewed at its practical 560-pixel minimum width. See screenshots below. |
 | Individual installation and Install All | The controlled integration harness uses the actual controller's Install All selection and actual Unity `Client.Add`; its missing archive fails, then succeeds through Retry. No fake public releases are published. |
 | Individual and bulk checks | Controller checks identify both controlled God and Diagnostics updates. A live Check All in the user's Editor also resolved the real configured Documentation Git commit and version. |
@@ -43,13 +43,14 @@ The source project has God and Diagnostics installed from this repository's loca
 | God without Diagnostics | Actual integration removes Diagnostics and verifies God stays running before reinstalling it. |
 | Dependency-aware God removal | Diagnostics blocks removal until removed. A separate observer then invokes actual God removal, verifies its settings deletion and persisted success after its code disappears, and confirms Documentation/Odin/Quantum Console remain. [Self-removal evidence](self-removal.txt). |
 | Local cache first; no catalogue request at startup | `LoadLocal` reads cache/snapshot without network, verified by a transport that records whether it is called. Network refresh is scheduled by manager opening or Refresh. |
-| Offline, malformed or missing catalogue and Retry | Failure tests retain useful cached data and verify successful retry; a malformed cache falls back to the valid documentation snapshot. The live unpublished catalogue returns 404 with an explicit message and Retry. |
+| Offline, malformed or missing catalogue and Retry | Failure tests retain useful cached data and verify successful retry; a malformed cache falls back to the valid documentation snapshot. A live pre-publication 404 displayed an explicit message and Retry. Publication and online verification are recorded in [Delivery.md](Delivery.md). |
 | Accurate operation visibility and failures | Serialized Unity requests, persisted jobs/history, actual stage text and animated activity without fabricated percentages. The controlled archive failure returns Unity's real error; Retry completes it. Live cancellation appears directly in the manager. [Final successful record](final-operation.json). |
 | Compatibility explanations and Continue/Cancel | A controller test exercises a Unity-version warning, verifies the Continue/Cancel choices and cancels before any package request. Compatibility alone does not block the operation. |
 | Runtime/editor boundary | The built player contains `Geurts.GameForge.God.dll` and `Geurts.GameForge.Diagnostics.dll`; no Geurts editor-management assembly is included. [Build result: zero errors and warnings](build.txt). |
 | Real developer console integration | Running player verifies God's captured log, both actual Quantum Console commands, Diagnostics discovery/enable/disable, console activation and PlayerInput map pause/resume. [Runtime result](runtime-evidence.txt). |
-| Authoritative catalogue/contract and brick reuse requirement | Separate documentation branch adds the owner documents and manifest selections. Both PowerShell runtimes pass 46 validation checks and 165 automation tests each. [PowerShell 7](documentation-pwsh.json), [Windows PowerShell 5.1](documentation-powershell51.json). |
-| Narrow scope and preservation | No migration, backup, rollback or recovery framework; no later bricks, full diagnostics system or Game Forge Intelligence changes. Existing source checkouts and the user's pre-existing Documentation lock-file change are preserved. |
+| Authoritative catalogue/contract and brick reuse requirement | Separate documentation changes add the owner documents and manifest selections. Both PowerShell runtimes pass 46 validation checks and 165 automation tests each. [PowerShell 7](documentation-pwsh.json), [Windows PowerShell 5.1](documentation-powershell51.json). |
+| Standalone Documentation integration | Its own Unity harness passes all 76 tests with real Odin and Quantum Console installed. [Standalone test results](DocumentationStandalone.xml). |
+| Narrow scope and preservation | No migration, backup, rollback or recovery framework; no later bricks, full diagnostics system or Game Forge Intelligence changes. Existing source checkouts and user-authored content are preserved. The project Documentation lock intentionally advances to required 0.5.1; it does not revert to the older starting revision. |
 
 ## Live screenshots
 
@@ -64,8 +65,8 @@ These images were captured from the real Unity Editor, not generated mockups. Th
 
 ## Practical limits and release status
 
-- The authoritative catalogue addition and companion 0.5.1 change still require review. Until the catalogue is merged/published, the production refresh URL returns 404; installed inventory and configured Git checks work. The explicit development catalogue option enables local controlled package testing meanwhile.
-- God and Diagnostics are source candidates, not public releases. Controlled archive versions exist solely to exercise real Unity operations. They are not published or listed as production releases.
+- The user's later instruction explicitly authorized merging to main. Git-installable packages are available; no separate GitHub release tags were created. Exact merge commits and live catalogue verification are in [Delivery.md](Delivery.md).
+- Controlled archive versions exist solely to exercise real Unity operations. They are not published or listed as production releases.
 - Automatic Git metadata checks currently support public GitHub HTTPS sources and exact package subfolders. Unavailable/private sources report the actual failure. Registry handling is implemented, but no private registry release or authenticated Git source was available for end-to-end testing.
 - Validation covers the installed Windows Unity/tool versions and a Windows Mono development player. Other platforms, IL2CPP, release-player execution and other Unity/tool versions were not tested. The developer-only gate is implemented; no claim is made that all build targets passed.
 - Unity emitted a ComputeBuffer disposal notice on player shutdown. The runtime assertions passed and no runtime exception occurred; this notice was not treated as evidence of a Geurts failure. The final build itself reports zero warnings and zero errors, and the final Editor compile has no C# diagnostics.
@@ -76,4 +77,4 @@ These images were captured from the real Unity Editor, not generated mockups. Th
 
 Open `UNITY_TEST_GeurtsGameForge` in Unity 6000.3.22f1, then **Tools → Geurts Game Forge → Brick Manager**. Expand Diagnostics to inspect its setting and emit a test log. The [repository setup instructions](../README.md) explain required licensed tools, TextMesh Pro resources, development sources, console setup and isolated integration tests.
 
-Review links and exact delivery commits are recorded in [Delivery.md](Delivery.md). No branch is merged and no release is published by this task.
+Review links, exact tested commits, merge results and installation instructions are recorded in [Delivery.md](Delivery.md). All final work used background tools after the user requested computer control to stop.

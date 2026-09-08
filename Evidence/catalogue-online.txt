@@ -1,0 +1,9 @@
+Public authoritative catalogue verification
+UTC: 2026-09-08T02:48:26.4693130Z
+URL: https://raw.githubusercontent.com/Geurtsy/GeurtsGameForge_Documentation/main/GeurtsTechniques/GeurtsBrickCatalogue.json
+HTTP: 200
+Schema: 1
+PASS com.geurts.gameforge.documentation 0.5.1 https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#53de09b3b5d7565e059f969c50bc45e808d9f116
+PASS com.geurts.gameforge.god 0.1.0 https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#d36eb99f5c89c696d36bccb89e9eddaec64d3026
+PASS com.geurts.gameforge.diagnostics 0.2.0 https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.diagnostics#d36eb99f5c89c696d36bccb89e9eddaec64d3026
+COMPLETE Public main catalogue returns all three verified Git releases.

@@ -35,7 +35,7 @@ Local folder and embedded packages are development sources: update them through 
 
 ## Catalogue and documentation
 
-The authoritative machine-readable catalogue belongs to **GeurtsGameForge_Documentation**, at `GeurtsTechniques/GeurtsBrickCatalogue.json`, alongside `GeurtsBrickContract.md`. The supporting changes are maintained on the separate `codex/god-brick-contract` documentation branch. The fetched Unity-project documentation is read-only and is not silently patched by this implementation.
+The authoritative machine-readable catalogue belongs to **GeurtsGameForge_Documentation**, at `GeurtsTechniques/GeurtsBrickCatalogue.json`, alongside `GeurtsBrickContract.md`. The supporting changes are merged into that repository's main branch. The fetched Unity-project documentation is read-only and is not silently patched by this implementation.
 
 The catalogue lists verified merged package revisions. Installed package detection also works if the catalogue is temporarily unreachable. For testing, load a controlled local catalogue with **Tools → Geurts Game Forge → Development → Load Test Catalogue**. This explicit development choice survives script reloads within the Editor session. **Use Authoritative Catalogue** exits test mode.
 

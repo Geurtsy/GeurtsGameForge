@@ -1,0 +1,9 @@
+Unity 6000.3.22f1 actual installation from merged main Git URLs
+Installing https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#main
+PASS com.geurts.gameforge.documentation 0.5.1 Git commit 53de09b3b5d7565e059f969c50bc45e808d9f116
+Installing https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#main
+PASS com.geurts.gameforge.god 0.1.0 Git commit d36eb99f5c89c696d36bccb89e9eddaec64d3026
+Installing https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.diagnostics#main
+PASS com.geurts.gameforge.diagnostics 0.2.0 Git commit d36eb99f5c89c696d36bccb89e9eddaec64d3026
+PASS com.geurts.gameforge.diagnostics 0.2.0 Git commit d36eb99f5c89c696d36bccb89e9eddaec64d3026
+COMPLETE Documentation, God and Diagnostics installed from merged main; God and Diagnostics registered and running after compilation.
