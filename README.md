@@ -2,7 +2,7 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.1.1.
+- `Packages/com.geurts.gameforge.god` — God 0.1.2.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.22f1 test project.
 
@@ -39,9 +39,11 @@ The authoritative machine-readable catalogue belongs to **GeurtsGameForge_Docume
 
 The catalogue lists verified merged package revisions. Installed package detection also works if the catalogue is temporarily unreachable. For testing, load a controlled local catalogue with **Tools → Geurts Game Forge → Development → Load Test Catalogue**. This explicit development choice survives script reloads within the Editor session. **Use Authoritative Catalogue** exits test mode.
 
-Opening Brick Manager, refreshing, or selecting Check All checks every package source. Installed Git branches use their configured reference and the version from its actual `package.json`; a catalogue snapshot is not presented as live availability. Updates preserve that reference for future checks. Commit-pinned release installations advance through the catalogue within the same repository and package folder. Explicit tags continue to follow their configured tag. Local folder packages are maintained in their checkout.
+Each card has a persistent **Planned**, **Available** or **Installed** label. Planned entries have `released: false` and no release version or installation source; their purple cards show their description and a View Plans link. Available means a release is listed but not installed in this project. Installed takes precedence over catalogue release status, including local development packages. Update/check/progress information appears separately, so an installed package can also show Update Available. Planned entries do not run remote package checks or participate in Install All or Update All.
 
-All cards show installed and checked source versions, Git revisions and check time. Green means current, newer than the checked source, or a clearly labelled local development package; orange means an update or a revision difference requiring review. Blue animated bars show checks, queued work and Unity installation; red reports failures. Unity package operations have no download percentage, so the manager reports stages and actual completed package counts. Failed checks clear the target and show unknown availability. Installation requires a verified source. Older versions or Git revisions are never included in Update or Update All.
+Opening Brick Manager, refreshing, or selecting Check All checks every released or installed package source. Installed Git branches use their configured reference and the version from its actual `package.json`; a catalogue snapshot is not presented as live availability. Updates preserve that reference for future checks. Commit-pinned release installations advance through the catalogue within the same repository and package folder. Explicit tags continue to follow their configured tag. Local folder packages are maintained in their checkout.
+
+Released or installed cards show installed and checked source versions, Git revisions and check time. Green means current, newer than the checked source, or a clearly labelled local development package; orange means an update or a revision difference requiring review. Blue animated bars show checks, queued work and Unity installation; red reports failures. Unity package operations have no download percentage, so the manager reports stages and actual completed package counts. Failed checks clear the target and show unknown availability. Installation requires a verified source. Older versions or Git revisions are never included in Update or Update All.
 
 When Git versions match but commits differ, the manager compares the package folder's Git tree. Identical package contents remain current even if an unrelated package or merge changed the repository commit. Different contents in a newer revision are explained explicitly; divergent history retains a Continue/Cancel warning. Checks do not claim compilation success.
 
@@ -71,4 +73,4 @@ See [requirement-to-evidence report](Evidence/Requirements.md) for performed che
 
 The separate unfinished Diagnostics repository was inspected at version 0.1.4. Its singleton manager, broad settings asset and reflective log sink target a larger diagnostics implementation; its manifest had no God dependency. That repository is preserved. This minimal consumer keeps its established package identity while using direct Quantum Console APIs through God instead of copying reflection-based tool detection or unfinished overlay/filter functionality.
 
-The six later bricks remain future work: Settings System; Scene Loading and Bootstrap; Save and Load; Audio; User Interface Foundations; Object Pooling. Game Forge Intelligence is separate and untouched.
+The six later bricks are listed as Planned: Settings System; Scene Loading and Bootstrap; Save and Load; Audio; User Interface Foundations; Object Pooling. These catalogue entries do not publish or implement packages. Game Forge Intelligence is separate and untouched.
