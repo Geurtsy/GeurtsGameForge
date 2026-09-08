@@ -45,6 +45,8 @@ All cards show installed and checked source versions, Git revisions and check ti
 
 When Git versions match but commits differ, the manager compares the package folder's Git tree. Identical package contents remain current even if an unrelated package or merge changed the repository commit. Different contents in a newer revision are explained explicitly; divergent history retains a Continue/Cancel warning. Checks do not claim compilation success.
 
+Private GitHub repositories use the same saved Git credentials as Unity's Git installation when public metadata requests cannot access the repository. This path reads a shallow, blob-filtered bare repository under `Library/GeurtsGameForge/git-metadata` and the package manifest; it does not check out package assets. Git must already have access, and credential prompts are disabled during checks. Failures remain visible with Retry guidance.
+
 The production catalogue identifies exact merged Git commits for God and this minimal Diagnostics implementation. It contains no executable code or future brick promises. A suitable available brick must be used before recreating its functionality.
 
 ## Settings and removal
