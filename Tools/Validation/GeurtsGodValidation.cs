@@ -65,6 +65,10 @@ public static class GeurtsGodValidation
                     File.WriteAllText(Path.Combine(Fixtures, "install-catalogue.json"), JsonUtility.ToJson(installCatalogue));
                     _controller = new BrickManagerController(); _controller.Catalogue.LoadDevelopment(Path.Combine(Fixtures, "install-catalogue.json"));
                     _controller.Confirm = (title, message, yes, no) => true;
+                    // Simulate an archive disappearing after metadata verification, to exercise Unity's failure/retry path.
+                    var verifiedInstall = _controller.Entries.Single(item => item.Id == DiagnosticId);
+                    verifiedInstall.UpdateState = UPDATE_STATE.AVAILABLE;
+                    verifiedInstall.TargetSource = installEntry.source; verifiedInstall.AvailableVersion = installEntry.version;
                     Advance(3); _controller.InstallOrUpdate(_controller.Entries, false);
                     Require(operations.Busy, "Install All starts the available Diagnostics package through the real controller");
                     break;
