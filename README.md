@@ -2,13 +2,15 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.2.0.
+- `Packages/com.geurts.gameforge.god` — God 0.2.1.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.22f1 test project.
 
 These packages are installable from this repository on `main`. Private test archives remain validation fixtures and are never published as releases.
 
 ## Setup
+
+The Documentation card shows **Required external dependencies** directly below its description, with **Required** labels for Odin Inspector and Quantum Console. The labels are visible for available and installed Documentation packages, including when the details are collapsed.
 
 For Git installation, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
 
