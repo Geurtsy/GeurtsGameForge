@@ -2,7 +2,7 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.2.1.
+- `Packages/com.geurts.gameforge.god` — God 0.3.0.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.22f1 test project.
 
@@ -23,7 +23,7 @@ The optional minimal test consumer is:
 https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.diagnostics#main
 ```
 
-Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. These public repository URLs do not need package-specific credentials.
+Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. For a private repository, the Git credential helper used by Unity must already have access to that repository.
 
 1. Open the existing Unity project with **Unity 6000.3.22f1**. Import your licensed **Odin Inspector 4.0.2.4** and **Quantum Console 2.6.7** through their supported distribution. Quantum Console requires Unity's Input System and TextMeshPro/UGUI. Before adding its scene prefab, use **Window → TextMeshPro → Import TMP Essential Resources**. The setup action reports missing resources before adding scene objects. Commercial tools are not distributed in these Geurts packages.
 2. Keep **Geurts Game Forge Documentation** (`com.geurts.gameforge.documentation`, required 0.5.1 or newer) as a direct project dependency. Install its real Git source through Unity Package Manager if absent: `https://github.com/Geurtsy/com.geurts.gameforge.documentation.git`. God declares a semantic version dependency; Unity does not support Git URLs in a package's dependency declarations.
@@ -34,6 +34,8 @@ Unity does not resolve a Git dependency from another package's `package.json`; i
 Local folder and embedded packages are development sources: update them through their source checkout. The manager never pretends these are remotely updatable. Use the controlled archive workflow below to test real install and update actions.
 
 ## Catalogue and documentation
+
+God 0.3.0 adds a **Dependencies** section for Odin Inspector and Quantum Console. It tracks imported and downloaded versions separately, checks ownership in Unity My Assets, opens the selected product for download/install, and offers direct native import for verified purchases already downloaded. **Add dependency** saves more Asset Store tools by product link or ID, with optional assembly detection. **Untrack** removes only custom tracking. See the [dependency workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#dependencies) for publisher purchases, unavailable ownership checks and initial project prerequisites.
 
 The authoritative machine-readable catalogue belongs to **GeurtsGameForge_Documentation**, at `GeurtsTechniques/GeurtsBrickCatalogue.json`, alongside `GeurtsBrickContract.md`. The supporting changes are merged into that repository's main branch. The fetched Unity-project documentation is read-only and is not silently patched by this implementation.
 
