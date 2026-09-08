@@ -1,0 +1,19 @@
+{
+    "state": 2,
+    "jobs": [
+        {
+            "id": "com.geurts.gameforge.diagnostics",
+            "name": "Geurts Game Forge Diagnostics",
+            "source": "file:C:/Users/david_3oqzree/Documents/GitHub/GeurtsGameForge/.local/Fixtures-final/diagnostics-0.2.0.tgz",
+            "version": "0.2.0",
+            "commit": "",
+            "remove": false
+        }
+    ],
+    "index": 1,
+    "message": "Completed 1 package operation(s). Unity installed 0.2.0. Waiting for script import/reload before the next operation.",
+    "history": [
+        "Geurts Game Forge Diagnostics: Unity installed 0.2.0. Waiting for script import/reload before the next operation."
+    ],
+    "dispatched": false
+}

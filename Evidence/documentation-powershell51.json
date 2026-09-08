@@ -1,0 +1,246 @@
+{
+    "status":  "VALID",
+    "checks":  [
+                   {
+                       "name":  "Package version",
+                       "passed":  true,
+                       "message":  "Manifest package version is 0.11.0."
+                   },
+                   {
+                       "name":  "Draft target-release status",
+                       "passed":  true,
+                       "message":  "Package v0.11.0 remains a Draft target release; its migration guide is a planned target-release snapshot, not a completed-release claim."
+                   },
+                   {
+                       "name":  "Manifest-listed files",
+                       "passed":  true,
+                       "message":  "38 listed files exist."
+                   },
+                   {
+                       "name":  "Listed file versions",
+                       "passed":  true,
+                       "message":  "Manifest-listed versions agree with declared file versions."
+                   },
+                   {
+                       "name":  "Git-tracked package inventory",
+                       "passed":  true,
+                       "message":  "The manifest registry exactly matches all 38 Git-tracked source files."
+                   },
+                   {
+                       "name":  "Current source tree shape",
+                       "passed":  true,
+                       "message":  "The eight confirmed top-level entries are tracked, and the current source has zero Git-tracked hidden paths."
+                   },
+                   {
+                       "name":  "Central manifest resolver",
+                       "passed":  true,
+                       "message":  "The manifest alone defines a contiguous AGENTS-to-AI-to-manifest read sequence, selected owners, applicability, ordering, and conflict resolution; all selected paths exist."
+                   },
+                   {
+                       "name":  "Second-stage package router",
+                       "passed":  true,
+                       "message":  "AI_READ_FIRST routes immediately to the manifest, refers to the active package\u0027s validated commit without making the manifest select Git state, and performs no pre-manifest GDD inspection or fingerprint selection."
+                   },
+                   {
+                       "name":  "Custom .gitignore payload",
+                       "passed":  true,
+                       "message":  "The v1.0.0 literal imported compatibility payload retains exact bytes; its subject owner alone defines explicit create-if-missing authorization, identical no-rewrite, differing-target conflict/preservation, no merge or replacement, and no Git-index mutation."
+                   },
+                   {
+                       "name":  "Technique required-path metadata",
+                       "passed":  true,
+                       "message":  "Every normative technique declares its required package path; the legacy redirect is checked separately."
+                   },
+                   {
+                       "name":  "Plain-language path terminology",
+                       "passed":  true,
+                       "message":  "Human-facing metadata uses required package/project paths; canonicalPath remains only as an explicitly documented legacy serialized compatibility key."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 compatibility redirect",
+                       "passed":  true,
+                       "message":  "The legacy path is a short v2 non-normative fail-closed pointer that marks the v1 automatic transaction/recovery lifecycle obsolete and cannot become a second owner."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 source and compatibility boundary",
+                       "passed":  true,
+                       "message":  "The internally validated schema-2.0.0 contract remains available only for released-consumer compatibility; package v0.11.0 assigns current setup, checking, and Update exclusively to the Documentation Companion."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 startup and manual trigger",
+                       "passed":  true,
+                       "message":  "The frozen released-consumer contract retains its internally coherent metadata-only launch check and explicit manual Update semantics without authorizing package-v0.11.0 behavior."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 separated versions",
+                       "passed":  true,
+                       "message":  "The frozen released-consumer contract keeps its documentation, plugin, technique, and schema values internally distinct."
+                   },
+                   {
+                       "name":  "Documentation companion closed contract",
+                       "passed":  true,
+                       "message":  "The current schema-1.0.0/package-v0.11.0 source contract fixes the official exact-commit archive, one managed directory, nine validation entries, one five-target confirmation, and four exact full-file route mappings."
+                   },
+                   {
+                       "name":  "Companion schema forward compatibility",
+                       "passed":  true,
+                       "message":  "Schema 1.0.0 pins mutation paths, not documentation releases: packageVersion must match the same archive manifest, and later safe validation-entry lists remain consumable without a companion release."
+                   },
+                   {
+                       "name":  "Documentation companion architecture boundary",
+                       "passed":  true,
+                       "message":  "The manifest selects a schema-1.0.0 independent Windows-only, Editor-only UPM companion from its named package repository, while this package remains the sole generic-documentation authority and contains no companion implementation."
+                   },
+                   {
+                       "name":  "No Unity companion implementation in documentation source",
+                       "passed":  true,
+                       "message":  "No package.json, C#, asmdef, or asmref implementation file is tracked in this documentation repository."
+                   },
+                   {
+                       "name":  "Companion metadata-only startup",
+                       "passed":  true,
+                       "message":  "Unity-open may perform at most one non-blocking remote-head metadata comparison, keyed outside the project/package per Unity project; it never downloads, inspects, executes setup, or mutates."
+                   },
+                   {
+                       "name":  "Companion confirmation and complete update",
+                       "passed":  true,
+                       "message":  "One cancel-default confirmation authorizes only the five listed replacements; content success requires all five targets, while later comparison-state persistence failure warns without undoing that success."
+                   },
+                   {
+                       "name":  "Companion bounded project and script boundary",
+                       "passed":  true,
+                       "message":  "Only the managed documentation directory, four mapped files, and their missing parents are in scope; Docs/GameDesign and unlisted paths are uninspected, and package/project scripts remain inert."
+                   },
+                   {
+                       "name":  "Companion minimal lifecycle exclusions",
+                       "passed":  true,
+                       "message":  "The companion contract has no preview/dry-run, second confirmation, setup engine, external bootstrap, script execution, drift handling, backup, rollback, journal, quarantine, migration, or recovery machinery."
+                   },
+                   {
+                       "name":  "Companion AI-routing limitation",
+                       "passed":  true,
+                       "message":  "The contract accurately limits routing to tools that support the declared native files or are explicitly instructed to follow AGENTS.md."
+                   },
+                   {
+                       "name":  "Managed native routes",
+                       "passed":  true,
+                       "message":  "Every native template contains the exact concise brick route through copied AGENTS.md into the installed manifest-selected source of truth."
+                   },
+                   {
+                       "name":  "Managed template integrity",
+                       "passed":  true,
+                       "message":  "All six approved v1.0.0 native managed regions and hashes are exact and valid."
+                   },
+                   {
+                       "name":  "Migration catalog integrity",
+                       "passed":  true,
+                       "message":  "The exact Geurts-owned historical native-entry fingerprints are valid, with no product-owned block migration data."
+                   },
+                   {
+                       "name":  "GDD scaffold contract",
+                       "passed":  true,
+                       "message":  "Managed GDD index retains its deterministic v0.7.0 format, while the v0.10.0 README separates project-authored GDD from the fetched copy, stops for missing design intent, and permits only reversible non-design assumptions."
+                   },
+                   {
+                       "name":  "Folder definition contract",
+                       "passed":  true,
+                       "message":  "Definition versions, 69 entries, owner-bound profiles, package-only resolution, and exact Markdown parity are valid; root and per-directory final reparse guards prevent creation outside the project."
+                   },
+                   {
+                       "name":  "Chat-only classification",
+                       "passed":  true,
+                       "message":  "Manifest applicability and registry role independently classify Response Control as explicitly selected chat-only behaviour, never an implementation standard."
+                   },
+                   {
+                       "name":  "Unity 6.3 LTS target",
+                       "passed":  true,
+                       "message":  "README, manifest, and the Technical Technique agree on 6000.3; the technical owner declares dependency, language/API, migration, and verification requirements."
+                   },
+                   {
+                       "name":  "Unity C# example patterns",
+                       "passed":  true,
+                       "message":  "7 current C# fragments pass the bounded legacy-API and language-pattern lint; Unity compilation and player compatibility are not established by this check."
+                   },
+                   {
+                       "name":  "Technical priority ownership",
+                       "passed":  true,
+                       "message":  "The exact five priorities and framework-independent multiplayer override occur normatively only in the manifest-selected Technical Technique."
+                   },
+                   {
+                       "name":  "Required technical dependencies and policies",
+                       "passed":  true,
+                       "message":  "Odin Inspector and Quantum Console are required and meaningfully used in scoped Geurts implementation; their blocker and companion-exception boundaries, UI Toolkit, optional Netcode, player access, and compliance-header scope are explicit."
+                   },
+                   {
+                       "name":  "Project GDD authority",
+                       "passed":  true,
+                       "message":  "The package manifest selects the GDD Technique; the project GameDesignManifest selects relevant project facts; missing design intent is asked, never invented."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 destructive warning",
+                       "passed":  true,
+                       "message":  "The frozen released-consumer contract retains its cancel-default destructive-warning requirements."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 complete-tree replacement",
+                       "passed":  true,
+                       "message":  "The frozen released-consumer contract retains its internally coherent validated complete-tree replacement sequence."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 receipt lifecycle",
+                       "passed":  true,
+                       "message":  "The frozen released-consumer contract retains its internally coherent commit-identity and current-receipt lifecycle."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 overwrite boundary",
+                       "passed":  true,
+                       "message":  "The frozen released-consumer contract remains bounded to its historical GeurtsGameForgeDocumentation-only replacement and never touches Docs/GameDesign."
+                   },
+                   {
+                       "name":  "Frozen GFI v2 discarded lifecycle exclusion",
+                       "passed":  true,
+                       "message":  "The frozen v2 contract forbids its older automatic transaction/recovery system and leaves legacy Library evidence untouched and non-blocking."
+                   },
+                   {
+                       "name":  "Normative status and registry roles",
+                       "passed":  true,
+                       "message":  "Folder, GDD, and Documentation Companion techniques consistently declare Draft normative status and normative manifest roles."
+                   },
+                   {
+                       "name":  "Native-entry safety contract",
+                       "passed":  true,
+                       "message":  "Native entries use strict supported encodings, exact outside bytes, target-region newlines, byte-CAS expected state, root-owned write/backup artifacts, and final file/backup/directory containment plus reparse guards; backups never authorize overwrite."
+                   },
+                   {
+                       "name":  "Explicit Unity project roots",
+                       "passed":  true,
+                       "message":  "All project-mutating PowerShell tools and launchers require an explicit Unity root with Assets, Packages, and ProjectSettings; none derives it from the copied Tools location."
+                   },
+                   {
+                       "name":  "Tool invocation and scope documentation",
+                       "passed":  true,
+                       "message":  "Every current/v0.11 manual-tool example passes explicit -ProjectRoot; native-only default, create-missing GDD scaffolding, and independent manifest maintenance match the CLI."
+                   },
+                   {
+                       "name":  "GDD maintenance safety contract",
+                       "passed":  true,
+                       "message":  "GDD maintenance preserves supported encoding and exact outside bytes, rejects invalid/UTF-32 input, uses raw-byte expected-state protection, keeps ephemeral artifacts at ProjectRoot, and rechecks containment/reparse paths immediately before promotion."
+                   },
+                   {
+                       "name":  "Automation test suite",
+                       "passed":  true,
+                       "message":  "Automation tests exited with code 0."
+                   }
+               ],
+    "failures":  [
+
+                 ],
+    "automationTests":  {
+                            "status":  "PASSED",
+                            "passed":  165,
+                            "failed":  0,
+                            "failures":  [
+
+                                         ]
+                        }
+}

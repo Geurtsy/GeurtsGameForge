@@ -1,0 +1,23 @@
+Unity 6000.3.22f1 actual God self-removal
+Started confirmed removal: com.geurts.gameforge.diagnostics
+Started confirmed removal: com.geurts.gameforge.god
+PASS Actual God package removed, its settings deleted, successful outcome persisted across code removal, Documentation/Odin/Quantum Console retained.
+{
+    "state": 2,
+    "jobs": [
+        {
+            "id": "com.geurts.gameforge.god",
+            "name": "com.geurts.gameforge.god",
+            "source": "",
+            "version": "",
+            "commit": "",
+            "remove": true
+        }
+    ],
+    "index": 1,
+    "message": "Completed 1 package operation(s). Package removed. Its saved settings were deleted. Reinstalling starts with defaults.",
+    "history": [
+        "com.geurts.gameforge.god: Package removed. Its saved settings were deleted. Reinstalling starts with defaults."
+    ],
+    "dispatched": false
+}

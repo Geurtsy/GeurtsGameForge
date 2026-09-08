@@ -1,0 +1,3 @@
+PASS God and Diagnostics discovery, runtime enable/disable, real Quantum Console log capture, both command invocations, console activation and PlayerInput pause/resume.
+Geurts Game Forge God 0.1.0 — RUNNING
+Geurts Game Forge Diagnostics 0.2.0 — RUNNING

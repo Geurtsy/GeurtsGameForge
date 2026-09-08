@@ -1,6 +1,8 @@
 {
   "dependencies": {
+    "com.geurts.gameforge.diagnostics": "file:../../Packages/com.geurts.gameforge.diagnostics",
     "com.geurts.gameforge.documentation": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git",
+    "com.geurts.gameforge.god": "file:../../Packages/com.geurts.gameforge.god",
     "com.unity.2d.animation": "13.0.5",
     "com.unity.2d.aseprite": "3.0.2",
     "com.unity.2d.psdimporter": "12.0.2",
