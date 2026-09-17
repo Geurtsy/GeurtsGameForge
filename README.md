@@ -2,7 +2,7 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.4.0.
+- `Packages/com.geurts.gameforge.god` — God 0.4.1.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
@@ -37,6 +37,8 @@ Unity does not resolve a Git dependency from another package's `package.json`; i
 Local folder and embedded packages are development sources: update them through their source checkout. The manager never pretends these are remotely updatable. Use the controlled archive workflow below to test real install and update actions.
 
 See [Build Forge validation](Evidence/BuildForge.md) for the 98-test result, scene preservation checks, and development/release Windows player evidence for God 0.4.0.
+
+God 0.4.1 preserves open untitled scenes without requiring a save. See [untitled scene validation](Evidence/BuildForgeUntitledScene.md) for the 101-test suite and 2D/3D setup regressions.
 
 ## Catalogue and documentation
 
