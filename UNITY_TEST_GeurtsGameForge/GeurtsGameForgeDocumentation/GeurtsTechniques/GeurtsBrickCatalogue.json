@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "0.13.1",
+  "publishedUtc": "2026-09-08T12:45:37Z",
+  "bricks": [
+    {
+      "id": "com.geurts.gameforge.documentation",
+      "name": "Geurts Game Forge Documentation",
+      "description": "Documentation dashboard and explicit updates of the authoritative AI development guidance.",
+      "website": "https://github.com/Geurtsy/com.geurts.gameforge.documentation",
+      "version": "0.7.0",
+      "released": true,
+      "developmentOnly": false,
+      "sourceKind": "git",
+      "source": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#1ba941fa3c547711d9f74608dc6bf30dd09390c0",
+      "minimumUnity": "6000.3",
+      "maximumUnity": "6000.3",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "com.geurts.gameforge.god",
+      "name": "Geurts Game Forge God",
+      "description": "Brick Manager and shared foundation for package operations, lifecycle, settings and optional brick cooperation.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge",
+      "version": "0.3.2",
+      "released": true,
+      "developmentOnly": false,
+      "sourceKind": "git",
+      "source": "https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#fc2dc97830b947c87b590a2a1c5bd7d82032ab2b",
+      "minimumUnity": "6000.3",
+      "maximumUnity": "6000.3",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.documentation",
+          "minimumVersion": "0.5.1"
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.diagnostics",
+      "name": "Geurts Game Forge Diagnostics",
+      "description": "Minimal God test consumer demonstrating startup, shutdown, a test log and retained settings. Full diagnostics remains future work.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge",
+      "version": "0.2.0",
+      "released": true,
+      "developmentOnly": false,
+      "sourceKind": "git",
+      "source": "https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.diagnostics#d36eb99f5c89c696d36bccb89e9eddaec64d3026",
+      "minimumUnity": "6000.3",
+      "maximumUnity": "6000.3",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.settings",
+      "name": "Geurts Game Forge Settings System",
+      "description": "Shared configuration and settings.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge#existing-work-and-scope",
+      "version": "",
+      "released": false,
+      "developmentOnly": false,
+      "sourceKind": "",
+      "source": "",
+      "minimumUnity": "",
+      "maximumUnity": "",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": ""
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.sceneloading",
+      "name": "Geurts Game Forge Scene Loading and Bootstrap",
+      "description": "Shared scene loading and bootstrap support.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge#existing-work-and-scope",
+      "version": "",
+      "released": false,
+      "developmentOnly": false,
+      "sourceKind": "",
+      "source": "",
+      "minimumUnity": "",
+      "maximumUnity": "",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": ""
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.saveload",
+      "name": "Geurts Game Forge Save and Load",
+      "description": "Shared saving and loading support.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge#existing-work-and-scope",
+      "version": "",
+      "released": false,
+      "developmentOnly": false,
+      "sourceKind": "",
+      "source": "",
+      "minimumUnity": "",
+      "maximumUnity": "",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": ""
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.audio",
+      "name": "Geurts Game Forge Audio",
+      "description": "Shared audio support.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge#existing-work-and-scope",
+      "version": "",
+      "released": false,
+      "developmentOnly": false,
+      "sourceKind": "",
+      "source": "",
+      "minimumUnity": "",
+      "maximumUnity": "",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": ""
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.userinterface",
+      "name": "Geurts Game Forge User Interface Foundations",
+      "description": "Shared user interface foundations.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge#existing-work-and-scope",
+      "version": "",
+      "released": false,
+      "developmentOnly": false,
+      "sourceKind": "",
+      "source": "",
+      "minimumUnity": "",
+      "maximumUnity": "",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": ""
+        }
+      ]
+    },
+    {
+      "id": "com.geurts.gameforge.objectpooling",
+      "name": "Geurts Game Forge Object Pooling",
+      "description": "Reusable object pools.",
+      "website": "https://github.com/Geurtsy/GeurtsGameForge#existing-work-and-scope",
+      "version": "",
+      "released": false,
+      "developmentOnly": false,
+      "sourceKind": "",
+      "source": "",
+      "minimumUnity": "",
+      "maximumUnity": "",
+      "requiredTools": [
+        "Odin Inspector",
+        "Quantum Console"
+      ],
+      "dependencies": [
+        {
+          "id": "com.geurts.gameforge.god",
+          "minimumVersion": ""
+        }
+      ]
+    }
+  ]
+}
