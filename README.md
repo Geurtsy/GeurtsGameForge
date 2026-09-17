@@ -2,9 +2,9 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.3.2.
+- `Packages/com.geurts.gameforge.god` — God 0.4.0.
 - `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
-- `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.22f1 test project.
+- `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
 These packages are installable from this repository on `main`. Private test archives remain validation fixtures and are never published as releases.
 
@@ -27,13 +27,16 @@ https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gamefor
 
 Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. For a private repository, the Git credential helper used by Unity must already have access to that repository.
 
-1. Open the existing Unity project with **Unity 6000.3.22f1**. Import your licensed **Odin Inspector 4.0.2.4** and **Quantum Console 2.6.7** through their supported distribution. Quantum Console requires Unity's Input System and TextMeshPro/UGUI. Before adding its scene prefab, use **Window → TextMeshPro → Import TMP Essential Resources**. The setup action reports missing resources before adding scene objects. Commercial tools are not distributed in these Geurts packages.
+1. Open the existing Unity project with **Unity 6000.3.24f1**. Import your licensed **Odin Inspector** and **Quantum Console** through their supported distribution. Quantum Console requires Unity's Input System and TextMeshPro/UGUI. Build Forge imports missing TMP Essential Resources in a fresh project. Commercial tools are not distributed in these Geurts packages.
 2. Keep **Geurts Game Forge Documentation** (`com.geurts.gameforge.documentation`, required 0.5.1 or newer) as a direct project dependency. Install its real Git source through Unity Package Manager if absent: `https://github.com/Geurtsy/com.geurts.gameforge.documentation.git`. God declares a semantic version dependency; Unity does not support Git URLs in a package's dependency declarations.
 3. For source development, use **Window → Package Manager → + → Install package from disk** and select `Packages/com.geurts.gameforge.god/package.json` in this repository, then the Diagnostics package manifest. A package manager operation may compile scripts and reload the Editor.
 4. Open **Tools → Geurts Game Forge → Brick Manager**. God stays enabled. Expand a card to inspect dependencies, source and Odin settings. The Diagnostics test setting and Quantum Console command `GeurtsGameForge.Diagnostics.TestLog` demonstrate retained settings and real lifecycle control.
-5. To add the real developer console to an open test scene, select **Tools → Geurts Game Forge → Add Developer Console to Scene**. This explicitly instantiates the installed Quantum Console prefab, enables development-only support and Unity log capture, creates an EventSystem if needed, and adds Input System focus coordination. Inspect the added bridge to assign extra gameplay action assets; active PlayerInput maps are handled automatically. Save the scene yourself when appropriate.
+5. Update the Documentation companion's project snapshot to **documentation 0.14.0 or later**, then select **Build Forge** in Brick Manager (also under **Tools → Geurts Game Forge**). It creates the documented folders, `Scenes/Boot/SCN_BigBang` at build index 0 and `Scenes/Test/SCN_DevPlayground` at index 1 under `Assets/_Project`. BigBang contains Quantum Console and automatically loads DevPlayground while retaining its bootstrap services. Existing scenes and settings are preserved. See the [Build Forge workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#build-forge) for Play Mode, custom startup and reruns.
+6. For a separate scene outside that boot flow, **Add Developer Console to Scene** installs the same developer-only console and Input System integration. Active `PlayerInput` maps are handled automatically; assign extra gameplay action assets on the bridge when needed. Save that scene yourself.
 
 Local folder and embedded packages are development sources: update them through their source checkout. The manager never pretends these are remotely updatable. Use the controlled archive workflow below to test real install and update actions.
+
+See [Build Forge validation](Evidence/BuildForge.md) for the 98-test result, scene preservation checks, and development/release Windows player evidence for God 0.4.0.
 
 ## Catalogue and documentation
 

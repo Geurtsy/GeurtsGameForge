@@ -1,0 +1,16 @@
+Unity 6000.3.24f1 development player
+PASS Console is available before development scene loading completes
+PASS DevPlayground loaded automatically and became active
+PASS Bootstrap retained alongside development scene
+PASS Development scene has build index 1
+PASS God is running
+PASS Exactly one console remains in bootstrap
+PASS Development console is enabled
+PASS New scene gameplay input stays paused while the bootstrap console has focus
+PASS Closing the console restores newly loaded scene input
+PASS Gameplay input starts enabled
+PASS Console opens and pauses gameplay input after scene load
+PASS Console closing restores gameplay input
+PASS God command works from retained console
+PASS God logging while console is closed appears once on reopening after bootstrap transition
+COMPLETE

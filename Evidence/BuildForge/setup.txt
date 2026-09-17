@@ -1,0 +1,41 @@
+Unity 6000.3.24f1 Build Forge integration
+PASS Fresh project has no Forge structure
+PASS Folder conflict preserves the blocking file before mutation
+Forge ready. Created 63 folders; 4 already existed. Created 2 scenes.
+
+Build index 0: SCN_BigBang (Boot)
+Build index 1: SCN_DevPlayground (Test)
+Updated the global scene list and 0 Build Profile overrides.
+
+The bootstrap contains Quantum Console and loads DevPlayground additively by default. Existing startup and console settings are preserved on subsequent runs.
+PASS Fresh setup creates both required scenes
+PASS Missing TMP resources imported automatically
+PASS Unrelated unsaved scene content and active scene are preserved
+PASS Exactly one real Quantum Console in BigBang
+PASS Console input bridge configured
+PASS Bootstrap has the Input System EventSystem
+PASS Console belongs to bootstrap, not development scene
+PASS Bootstrap defaults to automatic DevPlayground loading
+PASS Unsaved bootstrap changes are preserved and reported
+PASS Rerun leaves existing scenes byte-for-byte unchanged
+PASS Rerun preserves authored startup settings and scene objects
+PASS Rerun creates no duplicate console or bootstrap
+PASS Global scene list has enabled bootstrap index 0 and development index 1
+PASS Build Profile override has enabled bootstrap index 0 and development index 1
+PASS Unrelated override entries retain their state and relative order
+PASS New project Play Mode starts from BigBang
+PASS Setup integration complete
+Final implementation rerun: Forge ready. Created 0 folders; 67 already existed. Created 0 scenes.
+
+Build index 0: SCN_BigBang (Boot)
+Build index 1: SCN_DevPlayground (Test)
+Updated the global scene list and 1 Build Profile overrides.
+
+The bootstrap contains Quantum Console and loads DevPlayground additively by default. Existing startup and console settings are preserved on subsequent runs.
+Final implementation rerun: Forge ready. Created 0 folders; 67 already existed. Created 0 scenes.
+
+Build index 0: SCN_BigBang (Boot)
+Build index 1: SCN_DevPlayground (Test)
+Updated the global scene list and 1 Build Profile overrides.
+
+The bootstrap contains Quantum Console and loads DevPlayground additively by default. Existing startup and console settings are preserved on subsequent runs.
