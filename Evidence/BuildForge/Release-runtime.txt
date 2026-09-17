@@ -1,0 +1,8 @@
+Unity 6000.3.24f1 release player
+PASS DevPlayground loaded automatically and became active
+PASS Bootstrap retained alongside development scene
+PASS Development scene has build index 1
+PASS God is running
+PASS Exactly one console remains in bootstrap
+PASS Release console is unavailable by default
+COMPLETE
