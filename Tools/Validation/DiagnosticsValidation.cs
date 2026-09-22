@@ -22,8 +22,15 @@ public static class DiagnosticsValidation
             string root = Path.GetFullPath("DiagnosticsEvidence"); Directory.CreateDirectory(root);
             await BuildForgeSetup.BuildAsync();
             var boot = EditorSceneManager.OpenScene(BuildForgeSetup.BootScenePath);
+            // This marked fixture previously had Diagnostics. Remove its now-missing serialized
+            // presentation component only for the explicit physical-absence build.
+            if (Environment.GetCommandLineArgs().Contains("-ggfGodOnly"))
+                foreach (var rootObject in boot.GetRootGameObjects())
+                    foreach (var transform in rootObject.GetComponentsInChildren<Transform>(true))
+                        GameObjectUtility.RemoveMonoBehavioursWithMissingScript(transform.gameObject);
             if (!UnityEngine.Object.FindAnyObjectByType<DiagnosticsPlayerProbe>()) new GameObject("Diagnostics acceptance probe", typeof(DiagnosticsPlayerProbe));
             EditorSceneManager.SaveScene(boot);
+            if (Environment.GetCommandLineArgs().Contains("-ggfSetupOnly")) { EditorApplication.Exit(0); return; }
             var scenes = new[] { BuildForgeSetup.BootScenePath, BuildForgeSetup.DevelopmentScenePath };
             var target = NamedBuildTarget.Standalone;
             PlayerSettings.companyName = "GeurtsValidation"; PlayerSettings.productName = "DiagnosticsIsolatedValidation";

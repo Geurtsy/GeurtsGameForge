@@ -1,0 +1,8 @@
+Unity 6000.3.24f1 | NVIDIA GeForce RTX 4060 Laptop GPU | development=False
+PASS Real Quantum Console loaded in a non-development Windows player
+PASS Diagnostics assembly physically absent
+PASS No optional Diagnostics capture provider required
+PASS God-only log reaches real QC fallback
+PASS God-only read-only brick listing remains available
+PASS God-only fallback denies unclassified vendor mutations
+COMPLETE

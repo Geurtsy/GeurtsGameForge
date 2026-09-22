@@ -1,38 +1,35 @@
 # Geurts Game Forge
 
-Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
+Geurts Game Forge God owns the Brick Manager and shared contracts. Diagnostics is maintained in its standalone repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.4.2.
-- `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics source; the old embedded 0.2.0 folder is retained only as migration history and is not the test-project source.
+- `Packages/com.geurts.gameforge.god` — God 0.5.0 review candidate.
+- `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics 0.3.0 review candidate. The obsolete embedded 0.2.0 source is retired; its historical releases remain recoverable from Git.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
-These packages are installable from this repository on `main`. Private test archives remain validation fixtures and are never published as releases.
+The new versions are draft-PR review candidates, not merged releases. Use the exact review pins in the test project or released catalogue versions as appropriate. Private test archives remain validation fixtures and are never published as releases.
 
 The Documentation card shows required external dependency boxes without expanding its details. Odin Inspector and Quantum Console turn green and show **Installed and ready** when their required components are loaded and Unity has no script compilation errors. Status refreshes automatically during compilation/import; missing, unavailable and unverified tools remain non-green. This checks Editor availability, not scene-specific console setup or every vendor feature.
 
 ## Setup
 
-For Git installation, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
+For the complete **draft review candidate**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools. God 0.5.0 and Diagnostics 0.3.0 must be used together:
 
 ```text
 https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#main
-https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#main
+https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#9b54e5864528744302ad0a5d7ef3a9b7f91e9161
+https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#58cfa360dfe77fe7b84068a291f179a2a276a8f5
 ```
 
-The optional minimal test consumer is:
-
-```text
-https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.diagnostics#main
-```
+For approved releases, use the authoritative catalogue instead. The repositories' default branches do not yet contain this complete candidate; do not combine their older God release with Diagnostics 0.3.0. The test project uses this checkout's God source and the same immutable Diagnostics revision above.
 
 Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. For a private repository, the Git credential helper used by Unity must already have access to that repository.
 
 1. Open the existing Unity project with **Unity 6000.3.24f1**. Import your licensed **Odin Inspector** and **Quantum Console** through their supported distribution. Quantum Console requires Unity's Input System and TextMeshPro/UGUI. Build Forge imports missing TMP Essential Resources in a fresh project. Commercial tools are not distributed in these Geurts packages.
 2. Keep **Geurts Game Forge Documentation** (`com.geurts.gameforge.documentation`, required 0.5.1 or newer) as a direct project dependency. Install its real Git source through Unity Package Manager if absent: `https://github.com/Geurtsy/com.geurts.gameforge.documentation.git`. God declares a semantic version dependency; Unity does not support Git URLs in a package's dependency declarations.
 3. For source development, use **Window → Package Manager → + → Install package from disk** and select `Packages/com.geurts.gameforge.god/package.json` in this repository, then the Diagnostics package manifest. A package manager operation may compile scripts and reload the Editor.
-4. Open **Tools → Geurts Game Forge → Brick Manager**. God stays enabled. Expand a card to inspect dependencies, source and Odin settings. The Diagnostics test setting and Quantum Console command `GeurtsGameForge.Diagnostics.TestLog` demonstrate retained settings and real lifecycle control.
+4. Open **Tools → Geurts Game Forge → Brick Manager**. God stays enabled. Expand a card to inspect dependencies, source and Odin settings. Enable Diagnostics for the full runtime QC controls and **Tools → Geurts Game Forge → Diagnostics** Odin window.
 5. Update the Documentation companion's project snapshot to **documentation 0.14.0 or later**, then select **Build Forge** in Brick Manager (also under **Tools → Geurts Game Forge**). It creates the documented folders, `Scenes/Boot/SCN_BigBang` at build index 0 and `Scenes/Test/SCN_DevPlayground` at index 1 under `Assets/_Project`. BigBang contains Quantum Console and automatically loads DevPlayground while retaining its bootstrap services. Existing scenes and settings are preserved. See the [Build Forge workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#build-forge) for Play Mode, custom startup and reruns.
-6. For a separate scene outside that boot flow, **Add Developer Console to Scene** installs the same developer-only console and Input System integration. Active `PlayerInput` maps are handled automatically; assign extra gameplay action assets on the bridge when needed. Save that scene yourself.
+6. For a separate scene outside that boot flow, **Add Developer Console to Scene** installs the same all-build console and Input System integration. Tilde/backquote toggles it; opening pauses gameplay input, not simulation. Player/Developer tabs are freely available, distinct from internal-only testing override. Active `PlayerInput` maps are handled automatically; assign extra gameplay action assets on the bridge when needed. Save that scene yourself.
 
 Local folder and embedded packages are development sources: update them through their source checkout. The manager never pretends these are remotely updatable. Use the controlled archive workflow below to test real install and update actions.
 
@@ -62,7 +59,7 @@ When Git versions match but commits differ, the manager compares the package fol
 
 Private GitHub repositories use the same saved Git credentials as Unity's Git installation when public metadata requests cannot access the repository. This path reads a shallow, blob-filtered bare repository under `Library/GeurtsGameForge/git-metadata` and the package manifest; it does not check out package assets. Git must already have access, and credential prompts are disabled during checks. Failures remain visible with Retry guidance.
 
-The production catalogue identifies exact merged Git commits for God and this minimal Diagnostics implementation. It contains no executable code or future brick promises. A suitable available brick must be used before recreating its functionality.
+The production catalogue identifies exact merged Git commits. Draft God 0.5.0/Diagnostics 0.3.0 review pins do not replace release install actions until approved publication. A suitable available brick must be used before recreating its functionality.
 
 ## Settings and removal
 
@@ -76,7 +73,9 @@ Player defaults are generated during a build from installed bricks' project sett
 
 See [requirement-to-evidence report](Evidence/Requirements.md) for performed checks and remaining limits. Source, implementation and actual test evidence are distinguished there.
 
-`Tools/CreateTestPackages.py --output <fresh-directory>` creates five private tarballs and a test catalogue, containing only these Geurts packages. Use a fresh output directory for each validation run because Unity caches local tarballs by source identity. These version variants are never published.
+The current full Diagnostics validation is in `Evidence/Diagnostics.md`, using `Tools/Validation/DiagnosticsValidation.cs` and `DiagnosticsPlayerProbe.cs` in a marked isolated licensed project. It covers actual player execution and optional-package absence. Do not run destructive package fixtures in an open game project.
+
+The following earlier foundation workflow is retained as historical tooling for its original package revisions. `Tools/CreateTestPackages.py --output <fresh-directory> --diagnostics-source <source-folder>` creates private fixture archives with explicit test dependency versions; no Git metadata or vendor content is included. Use a fresh output folder because Unity caches archives by identity. The older God player probe expects the historical minimal-consumer behavior; use the new Diagnostics probe for 0.3.0.
 
 `Tools/Validation` contains the external validation harness. Copy `GeurtsGodValidation.cs` to an **isolated** project's `Assets/Editor` and `GeurtsGodPlayerProbe.cs` to `Assets/Validation`; create `GeurtsGodValidation.marker` only in that isolated project. Optionally put the absolute fixture directory in `GeurtsGodValidation.fixtures`. The integration test deliberately installs, updates, disables and removes test packages and their settings. It must not run against a game project. Keep the real third-party tools available in the isolated project. To test God's actual removal, first move these two typed probes out of Assets, then copy `SelfRemovalValidation.cs` alone to `Assets/Editor` and execute `SelfRemovalValidation.Run`; it observes removal without needing God's assemblies afterward.
 
@@ -84,6 +83,6 @@ See [requirement-to-evidence report](Evidence/Requirements.md) for performed che
 
 ## Existing work and scope
 
-The separate unfinished Diagnostics repository was inspected at version 0.1.4. Its singleton manager, broad settings asset and reflective log sink target a larger diagnostics implementation; its manifest had no God dependency. That repository is preserved. This minimal consumer keeps its established package identity while using direct Quantum Console APIs through God instead of copying reflection-based tool detection or unfinished overlay/filter functionality.
+The existing standalone Diagnostics repository is reused for the complete 0.3.0 implementation. God alone starts its service; old manager/logger/settings types remain compatibility surfaces, not a competing implementation. Shared logging/check/inspection/session/network APIs belong to God so other bricks do not acquire a hard Diagnostics dependency. The obsolete embedded minimal consumer was removed from this branch and remains recoverable in Git history.
 
 The six later bricks are listed as Planned: Settings System; Scene Loading and Bootstrap; Save and Load; Audio; User Interface Foundations; Object Pooling. These catalogue entries do not publish or implement packages. Game Forge Intelligence is separate and untouched.

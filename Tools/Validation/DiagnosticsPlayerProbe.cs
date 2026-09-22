@@ -151,7 +151,11 @@ public sealed class DiagnosticsPlayerProbe : MonoBehaviour
         Check(!AppDomain.CurrentDomain.GetAssemblies().Any(x => x.GetName().Name == "Geurts.GameForge.Diagnostics.Runtime"), "Diagnostics assembly physically absent");
         Check(!ForgeLog.CaptureAvailable, "No optional Diagnostics capture provider required");
         ForgeLog.Info("God only Unity fallback acceptance"); yield return null; yield return null;
-        console.Activate(); Check(console.GetConsoleText().Contains("God only Unity fallback acceptance"), "God-only log reaches real QC fallback");
+        console.Activate();
+        // QC flushes its native text during Update only while open, not synchronously in Activate.
+        double fallbackDeadline = Time.realtimeSinceStartupAsDouble + 3;
+        while (!console.GetConsoleText().Contains("God only Unity fallback acceptance") && Time.realtimeSinceStartupAsDouble < fallbackDeadline) yield return null;
+        Check(console.GetConsoleText().Contains("God only Unity fallback acceptance"), "God-only log reaches real QC fallback");
         console.InvokeCommand("GeurtsGameForge.ListBricks"); yield return null; yield return null;
         Check(console.GetConsoleText().Contains("God 0.5.0"), "God-only read-only brick listing remains available");
         float fallbackScale = Time.timeScale; console.InvokeCommand("time-scale 0");
