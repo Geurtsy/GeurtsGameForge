@@ -1,0 +1,43 @@
+Unity 6000.3.24f1 | NVIDIA GeForce RTX 4060 Laptop GPU | development=False
+PASS Real Quantum Console loaded in a non-development Windows player
+PASS God owns a connected Diagnostics console panel
+PASS Diagnostics has only God as a brick dependency
+PASS Release build cannot enable testing override
+PASS Release testing override denial is enforced at execution
+PASS Actual QC layout reserves a non-overlapping header and usable history viewport
+PASS Actual QC help response visible in Player with no topics while log display paused
+PASS Response from Topics returns the actual runtime view to latest Logs
+PASS Wrapped runtime rows fit their allocated height in Logs
+PASS Wrapped runtime rows fit their allocated height in Topics
+PASS Wrapped runtime rows fit their allocated height in Health
+PASS Wrapped runtime rows fit their allocated height in Inspect
+PASS Wrapped runtime rows fit their allocated height in Overlay
+PASS Wrapped runtime rows fit their allocated height in History
+PASS Wrapped runtime rows fit their allocated height in Session
+PASS Typed Developer command denied with visible switch-tab guidance
+PASS Developer results do not leak into Player history
+PASS Freely switched Developer tab executes actual QC command in release
+PASS Worker-thread burst retains all 3000 records across drain batches
+PASS Cheat session denied restricted zone in ordinary play
+PASS Saved cheat provenance restored
+PASS Ending a cheat demo releases its owned pause before a clean session
+PASS Explicitly ended demo allows clean new gameplay session
+PASS Disconnected provider reports zero ping
+PASS Connected overlay consumes actual registered server ping
+PASS Gameplay action map initially enabled
+PASS Console suspends gameplay input while simulation time continues
+PASS Closing console restores owned gameplay input
+PASS Actual tilde binding opens console
+PASS Actual tilde binding closes console
+PASS Stopping Diagnostics withdraws capture and restores fallback
+PASS Stopped Diagnostics cannot expose unguarded vendor mutations
+PASS Re-enable preserves complete application history without duplicate service
+PASS Actual process working set and PC physical RAM sampled
+PASS Actual Windows GPU utilization and dedicated/shared counters sampled
+METRICS process=482246656 system=18697940992/34129960960 GPU=1.94591637210087 dedicated=798380032 shared=950173696
+PASS Exactly one console survives real scene unloads
+PASS Exactly one input EventSystem survives real scene unloads
+PASS Application history survives scene transition
+PASS Shutdown drains more than 2048 pending records before closing storage
+PASS Temporary history is removed at application end
+COMPLETE

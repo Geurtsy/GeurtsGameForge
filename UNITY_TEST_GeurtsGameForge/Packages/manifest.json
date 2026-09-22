@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.geurts.gameforge.diagnostics": "file:../../Packages/com.geurts.gameforge.diagnostics",
+    "com.geurts.gameforge.diagnostics": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#5adf5d22d5102f9c8c178b1f13fe54a6394e4283",
     "com.geurts.gameforge.documentation": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git",
     "com.geurts.gameforge.god": "file:../../Packages/com.geurts.gameforge.god",
     "com.unity.2d.animation": "13.0.6",

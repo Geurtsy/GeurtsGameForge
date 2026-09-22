@@ -57,9 +57,9 @@ namespace Geurts.GameForge.God
 
         [Command("GeurtsGameForge.ListBricks", "Lists registered brick versions and lifecycle state. Developer only.")]
         [Preserve]
+        [ForgeCommand(FORGE_AUDIENCE.DEVELOPER)]
         private static string ListBricks()
         {
-            if (!Application.isEditor && !Debug.isDebugBuild) throw new InvalidOperationException("Developer command unavailable in release players.");
             return Current == null ? "Geurts Game Forge God has not started." : string.Join("\n", Current.Registrations.Select(item => item.Brick.DisplayName + " " + item.Brick.Version + " — " + item.Status));
         }
 
@@ -67,19 +67,26 @@ namespace Geurts.GameForge.God
         {
             public string Id => GodId;
             public string DisplayName => "Geurts Game Forge God";
-            public string Version => "0.4.1";
+            public string Version => "0.5.0";
             public string[] Dependencies => Array.Empty<string>();
-            public void Start(BrickContext context) { GodLog.Info("Geurts Game Forge God started."); }
+            public void Start(BrickContext context) { ForgeLog.RegisterTopics("GameForge"); GodHealthChecks.Register(context); GodLog.Info("Geurts Game Forge God started."); }
             public void Stop() { }
         }
     }
 
-    /// <summary>God's logging is captured by Quantum Console's Unity logging integration, without Diagnostics.</summary>
+    /// <summary>Shared project logging entry point; uses an optional Diagnostics provider and otherwise preserves Unity Console output.</summary>
     public static class GodLog
     {
         /// <summary>Emits one Unity log captured by the configured Quantum Console instance.</summary>
-        public static void Info(string message) { Debug.Log("[Geurts Game Forge] " + message); }
+        public static void Info(string message) { Write(message, GameForgeLogSeverity.Info); }
         /// <summary>Emits a warning captured by Quantum Console's Unity logging integration.</summary>
-        public static void Warning(string message) { Debug.LogWarning("[Geurts Game Forge] " + message); }
+        public static void Warning(string message) { Write(message, GameForgeLogSeverity.Warning); }
+        public static void Error(string message) { Write(message, GameForgeLogSeverity.Error); }
+        private static void Write(string message, GameForgeLogSeverity severity)
+        {
+            if (severity == GameForgeLogSeverity.Warning) ForgeLog.Warning(message, FORGE_AUDIENCE.DEVELOPER, null, "GameForge");
+            else if (severity == GameForgeLogSeverity.Error) ForgeLog.Error(message, FORGE_AUDIENCE.DEVELOPER, null, "GameForge");
+            else ForgeLog.Info(message, FORGE_AUDIENCE.DEVELOPER, null, "GameForge");
+        }
     }
 }
