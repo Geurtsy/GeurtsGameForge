@@ -2,25 +2,25 @@
 
 Geurts Game Forge God owns the Brick Manager and shared contracts. Diagnostics is maintained in its standalone repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.5.0 review candidate.
-- `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics 0.3.0 review candidate. The obsolete embedded 0.2.0 source is retired; its historical releases remain recoverable from Git.
+- `Packages/com.geurts.gameforge.god` — God 0.5.0.
+- `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics 0.3.0. The obsolete embedded 0.2.0 source is retired; its historical releases remain recoverable from Git.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
-The new versions are draft-PR review candidates, not merged releases. Use the exact review pins in the test project or released catalogue versions as appropriate. Private test archives remain validation fixtures and are never published as releases.
+The complete implementation uses the matching immutable installation pins below and in the test project. The production catalogue is updated from verified merged revisions. Private test archives remain validation fixtures and are never published as releases.
 
 The Documentation card shows required external dependency boxes without expanding its details. Odin Inspector and Quantum Console turn green and show **Installed and ready** when their required components are loaded and Unity has no script compilation errors. Status refreshes automatically during compilation/import; missing, unavailable and unverified tools remain non-green. This checks Editor availability, not scene-specific console setup or every vendor feature.
 
 ## Setup
 
-For the complete **draft review candidate**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools. God 0.5.0 and Diagnostics 0.3.0 must be used together:
+For **God 0.5.0 and Diagnostics 0.3.0**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
 
 ```text
 https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#main
 https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#9b54e5864528744302ad0a5d7ef3a9b7f91e9161
-https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#58cfa360dfe77fe7b84068a291f179a2a276a8f5
+https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#5adf5d22d5102f9c8c178b1f13fe54a6394e4283
 ```
 
-For approved releases, use the authoritative catalogue instead. The repositories' default branches do not yet contain this complete candidate; do not combine their older God release with Diagnostics 0.3.0. The test project uses this checkout's God source and the same immutable Diagnostics revision above.
+For catalogue-managed installation and updates, use the authoritative catalogue. Diagnostics 0.3.0 requires God 0.5.0 or newer; do not combine it with the older God prototype. The test project uses this checkout's God source and the same immutable Diagnostics revision above.
 
 Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. For a private repository, the Git credential helper used by Unity must already have access to that repository.
 
@@ -59,7 +59,7 @@ When Git versions match but commits differ, the manager compares the package fol
 
 Private GitHub repositories use the same saved Git credentials as Unity's Git installation when public metadata requests cannot access the repository. This path reads a shallow, blob-filtered bare repository under `Library/GeurtsGameForge/git-metadata` and the package manifest; it does not check out package assets. Git must already have access, and credential prompts are disabled during checks. Failures remain visible with Retry guidance.
 
-The production catalogue identifies exact merged Git commits. Draft God 0.5.0/Diagnostics 0.3.0 review pins do not replace release install actions until approved publication. A suitable available brick must be used before recreating its functionality.
+The production catalogue identifies exact merged Git commits and compatible dependency versions. A suitable available brick must be used before recreating its functionality.
 
 ## Settings and removal
 
