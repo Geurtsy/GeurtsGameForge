@@ -2,8 +2,8 @@
 
 Geurts Game Forge God is the Brick Manager and shared foundation. Package sources are maintained together in this repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.4.1.
-- `Packages/com.geurts.gameforge.diagnostics` — minimal Diagnostics test consumer 0.2.0.
+- `Packages/com.geurts.gameforge.god` — God 0.4.2.
+- `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics source; the old embedded 0.2.0 folder is retained only as migration history and is not the test-project source.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
 These packages are installable from this repository on `main`. Private test archives remain validation fixtures and are never published as releases.
