@@ -5,11 +5,11 @@
 
 Adds the manifest-selected [brick contract](GeurtsTechniques/GeurtsBrickContract.md) and [machine-readable catalogue](GeurtsTechniques/GeurtsBrickCatalogue.json). AI-assisted Unity development must use a suitable available Geurts brick before recreating its functionality. God owns package management, lifecycle, shared contracts and settings. The current user's mandatory Odin Inspector and Quantum Console requirement supersedes older Unity companion tool exemptions. Documentation-interface implementation remains in its separately maintained repository.
 
-God 0.3.2, the minimal Diagnostics test consumer 0.2.0 and Documentation Companion 0.7.0 are available from their merged Git sources. The catalogue pins those exact verified revisions. Six roadmap bricks are listed as **Planned**: Settings System; Scene Loading and Bootstrap; Save and Load; Audio; User Interface Foundations; Object Pooling. These entries have no release version or installation source and do not represent published packages.
+God 0.4.1, the minimal Diagnostics test consumer 0.2.0 and Documentation Companion 0.7.0 are available from their merged Git sources. The catalogue pins those exact verified revisions. Six roadmap bricks are listed as **Planned**: Settings System; Scene Loading and Bootstrap; Save and Load; Audio; User Interface Foundations; Object Pooling. These entries have no release version or installation source and do not represent published packages.
 
 Brick Manager distinguishes **Planned**, **Available** and **Installed** independently of update status. `released: false` marks a planned catalogue entry; `released: true` marks a published release. Installed is determined from the actual Unity project. Planned entries carry no installation actions or update checks. Their package identifiers reserve catalogue identities; release versions, sources and verified compatibility are selected when the packages are implemented and published.
 
-**Version:** 0.13.1
+**Version:** 0.14.2
 **Unity target:** Unity 6.3 LTS (6000.3)
 **Status:** Draft technique package
 **Primary audience:** Human developers
@@ -32,7 +32,7 @@ New and modified Unity code and examples target **Unity 6.3 LTS (6000.3)**. The 
 
 Within its declared implementation scope, the Technical Technique requires licensed, Unity 6.3-compatible Odin Inspector and Quantum Console dependencies and requires meaningful use of their authoring, validation, inspection, command, logging, and diagnostics capabilities. Missing dependencies are implementation blockers. The manifest-selected Brick Contract extends that requirement to the independent Documentation Companion; this documentation source repository contains no commercial tool assets.
 
-This repository contains documentation, C# fragments, and host-side PowerShell utilities. It contains no Unity project or companion implementation. Its checks validate the documentation package and tools; actual Unity compilation and player compatibility must be verified in the consuming project. The package remains the v0.13.1 draft; the Technical Technique advances independently to v0.9.0.
+This repository contains documentation, C# fragments, and host-side PowerShell utilities. It contains no Unity project or companion implementation. Its checks validate the documentation package and tools; actual Unity compilation and player compatibility must be verified in the consuming project. The package remains the v0.14.2 draft; the Technical Technique advances independently to v0.10.0.
 
 ## Source and Ownership Boundary
 
@@ -159,6 +159,31 @@ PowerShell 7 may replace `powershell` with `pwsh`. The validator checks package,
 Update the companion package to 0.7.0 before updating documentation to 0.13.1 (contract schema 2.0.0). In Geurts Documentation, select **Install Codex guide**, choose a location and confirm the displayed entry point. The installer creates AGENTS.md for automatic Codex discovery. The template exists only in GeurtsAgentTechnique.md. Normal documentation updates no longer manage a root Codex guide; replace an old guide by selecting its location in the new installer.
 
 ## Changelog
+
+### v0.14.2
+
+- Publishes God 0.4.1 at its verified immutable release commit. Build Forge now creates scenes while preserving an open untitled scene without requiring a save or discard.
+- Synchronizes documentation release metadata and validator expectations. Folder rules, technique versions and contract schemas are unchanged.
+
+### v0.14.1
+
+- Publishes God 0.4.0 in the brick catalogue at its verified immutable release commit.
+- Adds Build Forge project setup to the God catalogue description: documented folders, required boot/development scenes, Quantum Console setup and default additive startup are implemented by the God package.
+- Synchronizes documentation package metadata and validation expectations. Folder rules, definition 0.11.0 and contract schemas are unchanged.
+
+### v0.14.0
+
+- Requires all five scene folders: Boot, Frontend, Gameplay, Test and Sandbox, including in minimal projects.
+- Requires SCN_BigBang.unity in Assets/_Project/Scenes/Boot for booting at build index 0, followed by SCN_DevPlayground.unity in Assets/_Project/Scenes/Test for initial testing at build index 1. Both must be enabled in each game Build Profile's effective scene list.
+- Keeps the existing folder tool limited to creating folders; Unity scene creation and build-list configuration remain separate project-setup work that preserves existing content.
+- Advances the Folder Structure Technique to 0.12.0, its definition to 0.11.0 and the Technical Technique to 0.10.0. Synchronizes package metadata and definition consumers without changing schema versions or published brick releases.
+
+### v0.13.2
+
+- Requires all logging throughout the entire project to route through Geurts Game Forge Diagnostics whenever a compatible logging service is available, regardless of ownership, severity or logging API.
+- Covers game scripts, all bricks, Editor tools, Unity-generated messages, third-party packages, plugins, generated code and custom loggers through the central facade or required capture integrations. Uncapturable sources must be reported as integration gaps.
+- Defines unavailable-service fallback, optional brick integration, preserved Unity/Quantum Console output, and protection against duplicate or recursive logging. The minimal Diagnostics 0.2.0 test consumer does not yet implement this service.
+- Advances the Technical Technique to 0.9.1 and synchronizes documentation package metadata; published brick versions and pins remain unchanged.
 
 ### v0.13.1
 
