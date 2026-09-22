@@ -17,6 +17,8 @@ namespace Geurts.GameForge.God.Editor
     public static class DeveloperConsoleSetup
     {
         private static bool _adding;
+        /// <summary>Optional installed bricks extend the existing console during explicit setup. Return true when scene data changed.</summary>
+        public static event Func<QuantumConsole, bool> ConfigureConsole;
 
         [MenuItem("Tools/Geurts Game Forge/Add Developer Console to Scene", true)]
         private static bool CanAdd() => !_adding && !BuildForgeSetup.Busy && !EditorApplication.isPlayingOrWillChangePlaymode &&
@@ -122,12 +124,40 @@ namespace Geurts.GameForge.God.Editor
                 Undo.RegisterCreatedObjectUndo(instance, "Add Geurts developer console");
                 console = instance.GetComponentInChildren<QuantumConsole>(true);
                 var serialized = new SerializedObject(console);
-                serialized.FindProperty("_supportedState").intValue = (int)SupportedState.Development;
+                serialized.FindProperty("_supportedState").intValue = (int)SupportedState.Always;
                 serialized.FindProperty("_interceptDebugLogger").boolValue = true;
                 serialized.FindProperty("_interceptWhilstInactive").boolValue = true;
                 serialized.ApplyModifiedProperties();
                 PrefabUtility.RecordPrefabInstancePropertyModifications(console);
                 changed = true;
+            }
+            var configuration = new SerializedObject(console);
+            if (configuration.FindProperty("_interceptDebugLogger").boolValue)
+            { configuration.FindProperty("_interceptDebugLogger").boolValue = false; configuration.ApplyModifiedProperties(); changed = true; }
+            if (configuration.FindProperty("_supportedState").intValue != (int)SupportedState.Always ||
+                !configuration.FindProperty("_singletonMode").boolValue || configuration.FindProperty("_activateOnStartup").boolValue || !configuration.FindProperty("_initialiseOnStartup").boolValue)
+            {
+                Undo.RecordObject(console, "Configure persistent Forge console");
+                configuration.FindProperty("_supportedState").intValue = (int)SupportedState.Always;
+                configuration.FindProperty("_singletonMode").boolValue = true;
+                configuration.FindProperty("_activateOnStartup").boolValue = false;
+                configuration.FindProperty("_initialiseOnStartup").boolValue = true;
+                configuration.ApplyModifiedProperties(); changed = true;
+            }
+            if (console.KeyConfig == null || console.KeyConfig.ToggleConsoleVisibilityKey.Key != KeyCode.BackQuote)
+            {
+                const string keyPath = "Assets/_Generated/GeurtsGameForge/ForgeConsoleKeys.asset";
+                Directory.CreateDirectory("Assets/_Generated/GeurtsGameForge"); AssetDatabase.Refresh();
+                var keys = AssetDatabase.LoadAssetAtPath<QuantumKeyConfig>(keyPath);
+                if (!keys)
+                {
+                    keys = console.KeyConfig ? UnityEngine.Object.Instantiate(console.KeyConfig) : ScriptableObject.CreateInstance<QuantumKeyConfig>();
+                    keys.name = "Forge Console Keys";
+                    AssetDatabase.CreateAsset(keys, keyPath);
+                }
+                keys.ToggleConsoleVisibilityKey = KeyCode.BackQuote; keys.ShowConsoleKey = KeyCode.None; keys.HideConsoleKey = KeyCode.None;
+                EditorUtility.SetDirty(keys);
+                Undo.RecordObject(console, "Assign Forge console keys"); console.KeyConfig = keys; changed = true;
             }
             var bridge = Components<DeveloperConsoleBridge>(scene).FirstOrDefault();
             if (!bridge)
@@ -156,6 +186,11 @@ namespace Geurts.GameForge.God.Editor
                 Undo.AddComponent<InputSystemUIInputModule>(events.gameObject);
                 changed = true;
             }
+            events = Components<EventSystem>(scene).FirstOrDefault();
+            if (events && !events.GetComponent<ForgeEventSystemLifetime>()) { Undo.AddComponent<ForgeEventSystemLifetime>(events.gameObject); changed = true; }
+            if (ConfigureConsole != null)
+                foreach (Func<QuantumConsole, bool> configure in ConfigureConsole.GetInvocationList()) changed |= configure(console);
+            if (changed) { EditorUtility.SetDirty(console); PrefabUtility.RecordPrefabInstancePropertyModifications(console); }
             return changed;
         }
     }

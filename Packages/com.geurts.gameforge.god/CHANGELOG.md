@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0 — 2026-09-22 (review candidate)
+
+- Add shared ForgeLog/IForgeLogCapture, explicit command metadata, health/inspection/network registration and gameplay-session/save/zone contracts. God remains independent of optional Diagnostics.
+- Add scoped disposal ownership with continued cleanup on individual errors, real on-demand God project/runtime checks and exact-once Unity/QC fallback.
+- Configure the installed Quantum Console for all-build tilde access, background command initialization, persistent console/EventSystem and gameplay input focus. Optional Diagnostics extends this same console.
+- Preserve a read-only inventory-only fallback command gate while no command-policy owner is active; stopping Diagnostics cannot expose unchecked vendor mutations.
+- Replace the provisional 0.4.2 integration before release; the old optional sink remains a compatibility declaration, not a second active route.
+
 ## 0.4.1 — 2026-09-17
 
 - Fix Build Forge failing while an untitled scene is open. Create the required scenes from packaged Unity templates so untitled scenes remain open and unsaved, with their contents and dirty state intact.
