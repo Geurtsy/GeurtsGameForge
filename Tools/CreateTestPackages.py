@@ -7,16 +7,19 @@ import pathlib
 import tarfile
 
 
-def package(source, destination, version):
-    manifest = json.loads((source / "package.json").read_text(encoding="utf-8"))
+def package(source, destination, version, dependency, minimum):
+    manifest = json.loads((source / "package.json").read_text(encoding="utf-8-sig"))
     original = manifest["version"]
     manifest["version"] = version
+    manifest.setdefault("dependencies", {})["com.geurts.gameforge." + dependency] = minimum
     with tarfile.open(destination, "w:gz") as archive:
         for path in sorted(source.rglob("*")):
             if not path.is_file():
                 continue
             data = path.read_bytes()
             relative = path.relative_to(source).as_posix()
+            if any(part.startswith(".") for part in path.relative_to(source).parts):
+                continue
             if relative == "package.json":
                 data = (json.dumps(manifest, indent=2) + "\n").encode()
             elif relative in ("Runtime/BrickHost.cs", "Runtime/DiagnosticsBrick.cs"):
@@ -31,6 +34,7 @@ def package(source, destination, version):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True)
+    parser.add_argument("--diagnostics-source", required=True, help="Explicit standalone Geurts Diagnostics package source (never vendor assets).")
     args = parser.parse_args()
     root = pathlib.Path(__file__).resolve().parents[1]
     output = pathlib.Path(args.output).resolve()
@@ -41,10 +45,12 @@ def main():
         ("diagnostics", ["0.2.0", "0.2.1", "0.2.2"], "god", "0.1.0"),
     ]:
         identity = "com.geurts.gameforge." + short
-        source = root / "Packages" / identity
-        manifest = json.loads((source / "package.json").read_text())
+        source = pathlib.Path(args.diagnostics_source).resolve() if short == "diagnostics" else root / "Packages" / identity
+        manifest = json.loads((source / "package.json").read_text(encoding="utf-8-sig"))
+        if manifest.get("name") != identity:
+            raise ValueError("Fixture source identity mismatch: " + str(source))
         for version in versions:
-            package(source, output / f"{short}-{version}.tgz", version)
+            package(source, output / f"{short}-{version}.tgz", version, dependency, minimum)
         catalogue["bricks"].append({
             "id": identity, "name": manifest["displayName"], "description": manifest["description"],
             "website": "https://github.com/Geurtsy/GeurtsGameForge", "version": versions[-1],

@@ -1,8 +1,0 @@
-{
-  "name": "Geurts.GameForge.Diagnostics",
-  "rootNamespace": "Geurts.GameForge.Diagnostics",
-  "references": ["Geurts.GameForge.God", "QFSW.QC"],
-  "autoReferenced": true,
-  "overrideReferences": true,
-  "precompiledReferences": ["Sirenix.OdinInspector.Attributes.dll"]
-}
