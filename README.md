@@ -2,17 +2,17 @@
 
 Geurts Game Forge God owns the Brick Manager and shared contracts. Diagnostics is maintained in its standalone repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.6.1.
+- `Packages/com.geurts.gameforge.god` — God 0.6.2.
 - `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics 0.3.0. The obsolete embedded 0.2.0 source is retired; its historical releases remain recoverable from Git.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
-God 0.6.1 includes the Build Forge setup checklist and shared Brick Manager setup tracking, plus disabled-update explanations. It requires Documentation companion 0.8.0. The production catalogue has its own immutable release pins; the installation instructions below select the current main branch. Private test archives remain validation fixtures and are never published as releases.
+God 0.6.2 includes the Build Forge setup checklist, shared Brick Manager setup tracking, furnace artwork and required dependency upgrades, plus disabled-update explanations. It requires Documentation companion 0.8.0. The production catalogue advertises verified immutable release commits; the installation instructions below select the current main branch. Private test archives remain validation fixtures and are never published as releases.
 
 The Documentation card shows required external dependency boxes without expanding its details. Odin Inspector and Quantum Console turn green and show **Installed and ready** when their required components are loaded and Unity has no script compilation errors. Status refreshes automatically during compilation/import; missing, unavailable and unverified tools remain non-green. This checks Editor availability, not scene-specific console setup or every vendor feature.
 
 ## Setup
 
-For **God 0.6.1 and Diagnostics 0.3.0**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
+For **God 0.6.2 and Diagnostics 0.3.0**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
 
 ```text
 https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#23337e36549e73044a7260af4cca8dd0c349f2fe
@@ -21,6 +21,8 @@ https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#5adf5d22d5102f9c
 ```
 
 For catalogue-managed installation and updates, use the authoritative catalogue. Diagnostics 0.3.0 requires God 0.5.0 or newer; do not combine it with the older God prototype. The existing test project's package selections are retained; isolated validation uses both current local source packages.
+
+To update an older Forge installation, select **Refresh Catalogue**, then **Check All for Updates** and **Update All** in Brick Manager. From God 0.5.0, use Update All or update Documentation to 0.8.0 before updating God individually. A commit-pinned installation discovers newer releases through the catalogue; publishing a new main commit alone does not change that catalogue entry.
 
 Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. For a private repository, the Git credential helper used by Unity must already have access to that repository.
 
