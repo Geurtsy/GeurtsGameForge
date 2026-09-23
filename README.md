@@ -2,34 +2,34 @@
 
 Geurts Game Forge God owns the Brick Manager and shared contracts. Diagnostics is maintained in its standalone repository:
 
-- `Packages/com.geurts.gameforge.god` — God 0.5.0.
+- `Packages/com.geurts.gameforge.god` — God 0.6.1.
 - `https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git` — standalone Diagnostics 0.3.0. The obsolete embedded 0.2.0 source is retired; its historical releases remain recoverable from Git.
 - `UNITY_TEST_GeurtsGameForge` — the existing Unity 6000.3.24f1 test project.
 
-The complete implementation uses the matching immutable installation pins below and in the test project. The production catalogue is updated from verified merged revisions. Private test archives remain validation fixtures and are never published as releases.
+God 0.6.1 includes the Build Forge setup checklist and shared Brick Manager setup tracking, plus disabled-update explanations. It requires Documentation companion 0.8.0. The production catalogue has its own immutable release pins; the installation instructions below select the current main branch. Private test archives remain validation fixtures and are never published as releases.
 
 The Documentation card shows required external dependency boxes without expanding its details. Odin Inspector and Quantum Console turn green and show **Installed and ready** when their required components are loaded and Unity has no script compilation errors. Status refreshes automatically during compilation/import; missing, unavailable and unverified tools remain non-green. This checks Editor availability, not scene-specific console setup or every vendor feature.
 
 ## Setup
 
-For **God 0.5.0 and Diagnostics 0.3.0**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
+For **God 0.6.1 and Diagnostics 0.3.0**, use **Window → Package Manager → + → Install package from git URL** and install these in order after importing the licensed tools:
 
 ```text
-https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#main
-https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#9b54e5864528744302ad0a5d7ef3a9b7f91e9161
+https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#23337e36549e73044a7260af4cca8dd0c349f2fe
+https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#main
 https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#5adf5d22d5102f9c8c178b1f13fe54a6394e4283
 ```
 
-For catalogue-managed installation and updates, use the authoritative catalogue. Diagnostics 0.3.0 requires God 0.5.0 or newer; do not combine it with the older God prototype. The test project uses this checkout's God source and the same immutable Diagnostics revision above.
+For catalogue-managed installation and updates, use the authoritative catalogue. Diagnostics 0.3.0 requires God 0.5.0 or newer; do not combine it with the older God prototype. The existing test project's package selections are retained; isolated validation uses both current local source packages.
 
 Unity does not resolve a Git dependency from another package's `package.json`; install Documentation first. Git must be installed and available to Unity. For a private repository, the Git credential helper used by Unity must already have access to that repository.
 
 1. Open the existing Unity project with **Unity 6000.3.24f1**. Import your licensed **Odin Inspector** and **Quantum Console** through their supported distribution. Quantum Console requires Unity's Input System and TextMeshPro/UGUI. Build Forge imports missing TMP Essential Resources in a fresh project. Commercial tools are not distributed in these Geurts packages.
-2. Keep **Geurts Game Forge Documentation** (`com.geurts.gameforge.documentation`, required 0.5.1 or newer) as a direct project dependency. Install its real Git source through Unity Package Manager if absent: `https://github.com/Geurtsy/com.geurts.gameforge.documentation.git`. God declares a semantic version dependency; Unity does not support Git URLs in a package's dependency declarations.
+2. Keep **Geurts Game Forge Documentation** (`com.geurts.gameforge.documentation`, required 0.8.0 or newer) as a direct project dependency. Install its real Git source through Unity Package Manager if absent: `https://github.com/Geurtsy/com.geurts.gameforge.documentation.git`. God declares a semantic version dependency; Unity does not support Git URLs in a package's dependency declarations.
 3. For source development, use **Window → Package Manager → + → Install package from disk** and select `Packages/com.geurts.gameforge.god/package.json` in this repository, then the Diagnostics package manifest. A package manager operation may compile scripts and reload the Editor.
 4. Open **Tools → Geurts Game Forge → Brick Manager**. God stays enabled. Expand a card to inspect dependencies, source and Odin settings. Enable Diagnostics for the full runtime QC controls and **Tools → Geurts Game Forge → Diagnostics** Odin window.
-5. Update the Documentation companion's project snapshot to **documentation 0.14.0 or later**, then select **Build Forge** in Brick Manager (also under **Tools → Geurts Game Forge**). It creates the documented folders, `Scenes/Boot/SCN_BigBang` at build index 0 and `Scenes/Test/SCN_DevPlayground` at index 1 under `Assets/_Project`. BigBang contains Quantum Console and automatically loads DevPlayground while retaining its bootstrap services. Existing scenes and settings are preserved. See the [Build Forge workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#build-forge) for Play Mode, custom startup and reruns.
-6. For a separate scene outside that boot flow, **Add Developer Console to Scene** installs the same all-build console and Input System integration. Tilde/backquote toggles it; opening pauses gameplay input, not simulation. Player/Developer tabs are freely available, distinct from internal-only testing override. Active `PlayerInput` maps are handled automatically; assign extra gameplay action assets on the bridge when needed. Save that scene yourself.
+5. For the new source version, install Documentation companion **0.8.0** and update its project snapshot to **documentation 0.16.0 or later**, then open **Build Forge** in Brick Manager (also under **Tools → Geurts Game Forge**). Complete the four steps for `.gitignore`, the Codex guide, folders and bootstrap scenes. Verified steps gain ticks. BigBang remains at build index 0 and DevPlayground at index 1, with Quantum Console in BigBang. Existing scenes and settings are preserved. See the [Build Forge workflow](Packages/com.geurts.gameforge.god/Documentation~/GettingStarted.md#build-forge) for setup, Play Mode, custom startup and reruns.
+6. For a separate scene outside that boot flow, select **Build Forge → Other setup tools → Add developer console to active scene**. It installs the same all-build console and Input System integration. Tilde/backquote toggles it; opening pauses gameplay input, not simulation. Player/Developer tabs are freely available, distinct from internal-only testing override. Active `PlayerInput` maps are handled automatically; assign extra gameplay action assets on the bridge when needed. Save that scene yourself.
 
 Local folder and embedded packages are development sources: update them through their source checkout. The manager never pretends these are remotely updatable. Use the controlled archive workflow below to test real install and update actions.
 
@@ -52,6 +52,8 @@ Turning Developer Mode off does not immediately replace packages. After checking
 Each card has a persistent **Planned**, **Available** or **Installed** label. Planned entries have `released: false` and no release version or installation source; their purple cards show their description and a View Plans link. Available means a release is listed but not installed in this project. Installed takes precedence over catalogue release status, including local development packages. Update/check/progress information appears separately, so an installed package can also show Update Available. Planned entries do not run remote package checks or participate in Install All or Update All.
 
 Opening Brick Manager, refreshing, or selecting Check All checks every released or installed package source. Installed Git branches use their configured reference and the version from its actual `package.json`; a catalogue snapshot is not presented as live availability. Updates preserve that reference for future checks. Commit-pinned release installations advance through the catalogue within the same repository and package folder. Explicit tags continue to follow their configured tag. Local folder packages are maintained in their checkout.
+
+When **Update** is disabled, the brick card displays **Update unavailable** with the reason and an applicable next step. The same explanation appears in the button tooltip. **Update All** also explains why it is unavailable; messages refresh as checks, package operations and Unity work finish or Developer Mode changes.
 
 Released or installed cards show installed and checked source versions, Git revisions and check time. Green means current or newer than the checked source; local source cards are neutral and show the verified published version without claiming their files match Git. Orange means an update or a revision difference requiring review. Blue animated bars show checks, queued work and Unity installation; red reports failures. Unity package operations have no download percentage, so the manager reports stages and actual completed package counts. Failed checks clear the target and show unknown availability. Installation requires a verified source. Normal release updates exclude older versions or Git revisions; explicitly overwriting a local development package may select an older published version and warns about that possibility.
 
