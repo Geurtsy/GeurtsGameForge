@@ -34,9 +34,9 @@ def package(source, destination, version, dependency, minimum):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True)
+    parser.add_argument("--god-source", required=True, help="Explicit standalone Geurts God package source (repository root containing package.json).")
     parser.add_argument("--diagnostics-source", required=True, help="Explicit standalone Geurts Diagnostics package source (never vendor assets).")
     args = parser.parse_args()
-    root = pathlib.Path(__file__).resolve().parents[1]
     output = pathlib.Path(args.output).resolve()
     output.mkdir(parents=True, exist_ok=True)
     catalogue = {"schemaVersion": 1, "bricks": []}
@@ -45,7 +45,7 @@ def main():
         ("diagnostics", ["0.2.0", "0.2.1", "0.2.2"], "god", "0.1.0"),
     ]:
         identity = "com.geurts.gameforge." + short
-        source = pathlib.Path(args.diagnostics_source).resolve() if short == "diagnostics" else root / "Packages" / identity
+        source = pathlib.Path(args.diagnostics_source if short == "diagnostics" else args.god_source).resolve()
         manifest = json.loads((source / "package.json").read_text(encoding="utf-8-sig"))
         if manifest.get("name") != identity:
             raise ValueError("Fixture source identity mismatch: " + str(source))
@@ -53,7 +53,7 @@ def main():
             package(source, output / f"{short}-{version}.tgz", version, dependency, minimum)
         catalogue["bricks"].append({
             "id": identity, "name": manifest["displayName"], "description": manifest["description"],
-            "website": "https://github.com/Geurtsy/GeurtsGameForge", "version": versions[-1],
+            "website": "https://github.com/Geurtsy/" + identity, "version": versions[-1],
             "released": True, "developmentOnly": True, "sourceKind": "tarball",
             "source": "file:" + (output / f"{short}-{versions[-1]}.tgz").as_posix(),
             "minimumUnity": "6000.3", "maximumUnity": "6000.3",
