@@ -2,7 +2,7 @@
 
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
-- [God](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Brick Manager, lifecycle, settings and shared contracts. Standalone release **0.7.1**.
+- [God](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings and shared contracts. **0.8.0 is in local development**; the previous published release is 0.7.1.
 - [Documentation companion](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — Unity Editor documentation integration.
 - [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation.
 - [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
@@ -11,14 +11,16 @@ This repository contains the Forge integration test project, validation tools an
 
 God was extracted from `Packages/com.geurts.gameforge.god` into the root of `Geurtsy/com.geurts.gameforge.god`, preserving its package history. All new God changes belong there. The package identity remains `com.geurts.gameforge.god`; assembly identities and asset GUIDs are unchanged.
 
-After importing licensed Odin Inspector and Quantum Console, use **Window → Package Manager → + → Install package from git URL** and install in this order:
+God **0.8.0** removes the Documentation prerequisite. After importing licensed Odin Inspector and Quantum Console, install the local God checkout with **Window → Package Manager → + → Install package from disk**, selecting the standalone repository's `package.json`. Open **Tools → Geurts Game Forge → Game Forge God**, then install Documentation from its catalogue card. Companion **0.9.0** enables separate content checks and updates directly in God; the package update controls remain separate.
+
+These versions are not yet published. For the previous **0.7.1** release, the legacy Git installation still requires this order:
 
 ```text
 https://github.com/Geurtsy/com.geurts.gameforge.documentation.git
 https://github.com/Geurtsy/com.geurts.gameforge.god.git#v0.7.1
 ```
 
-God requires Documentation companion **0.8.1 or newer**. Git must be authenticated for the private repositories. The tag selects this release; use `#main` to follow the new repository's main branch during update checks. For catalogue-managed updates, use the exact immutable source listed in the authoritative catalogue.
+God 0.7.1 requires Documentation companion **0.8.1 or newer**. Git must be authenticated for repositories that require it. The tag selects this release; use `#main` to follow the new repository's main branch during update checks. For catalogue-managed updates, use the exact immutable source listed in the authoritative catalogue.
 
 Existing projects must add the new God URL once through Package Manager to replace the old source. Keep God installed while switching: removing it deletes its saved settings. Older Brick Manager versions intentionally keep updates within the installed repository and package folder, so refreshing the catalogue alone does not move an old installation. Historical commit-pinned URLs remain available in this repository's history; its `main` branch no longer hosts the package.
 
