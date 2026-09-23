@@ -1,8 +1,8 @@
 {
   "dependencies": {
-    "com.geurts.gameforge.diagnostics": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#5adf5d22d5102f9c8c178b1f13fe54a6394e4283",
-    "com.geurts.gameforge.documentation": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#6fea33a350f41dfd86b53fad7bf1682d06f4c26c",
-    "com.geurts.gameforge.god": "https://github.com/Geurtsy/com.geurts.gameforge.god.git#836dc0f29f89fc9bd62c7dcdb5a4bfa1a0e81641",
+    "com.geurts.gameforge.diagnostics": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#a8c78e96acd8330b4beb30b543b935c9228d39ec",
+    "com.geurts.gameforge.documentation": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#066d5e8755394ddfa480acd2f53674d14207ec4f",
+    "com.geurts.gameforge.god": "https://github.com/Geurtsy/com.geurts.gameforge.god.git#c623219020c425a38d7a082714354fa9e14d2f35",
     "com.unity.2d.animation": "13.0.6",
     "com.unity.2d.aseprite": "3.0.2",
     "com.unity.2d.psdimporter": "12.0.2",

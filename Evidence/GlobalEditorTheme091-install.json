@@ -1,0 +1,27 @@
+{
+    "stage": "complete",
+    "before": "{\"active\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"scenes\":[{\"path\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"name\":\"SCN_BigBang\",\"roots\":\"Quantum Console (SRP)|Developer Console EventSystem|Forge Bootstrap\",\"dirty\":false,\"diskTicks\":639256780655105249}]}",
+    "after": "{\"active\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"scenes\":[{\"path\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"name\":\"SCN_BigBang\",\"roots\":\"Quantum Console (SRP)|Developer Console EventSystem|Forge Bootstrap\",\"dirty\":false,\"diskTicks\":639256780655105249}]}",
+    "error": "",
+    "scenesPreserved": true,
+    "packages": [
+        {
+            "name": "com.geurts.gameforge.god",
+            "version": "0.9.1",
+            "hash": "c623219020c425a38d7a082714354fa9e14d2f35",
+            "source": "Git"
+        },
+        {
+            "name": "com.geurts.gameforge.documentation",
+            "version": "0.9.1",
+            "hash": "066d5e8755394ddfa480acd2f53674d14207ec4f",
+            "source": "Git"
+        },
+        {
+            "name": "com.geurts.gameforge.diagnostics",
+            "version": "0.5.0",
+            "hash": "a8c78e96acd8330b4beb30b543b935c9228d39ec",
+            "source": "Git"
+        }
+    ]
+}

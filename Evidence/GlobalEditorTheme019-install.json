@@ -1,0 +1,10 @@
+{
+    "stage": "complete",
+    "before": "{\"active\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"scenes\":[{\"path\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"name\":\"SCN_BigBang\",\"roots\":\"Quantum Console (SRP)|Developer Console EventSystem|Forge Bootstrap\",\"dirty\":false,\"diskTicks\":639256780655105249}]}",
+    "after": "{\"active\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"scenes\":[{\"path\":\"Assets/_Project/Scenes/Boot/SCN_BigBang.unity\",\"name\":\"SCN_BigBang\",\"roots\":\"Quantum Console (SRP)|Developer Console EventSystem|Forge Bootstrap\",\"dirty\":false,\"diskTicks\":639256780655105249}]}",
+    "installedVersion": "0.19.0",
+    "status": "Geurts Game Forge documentation and AI routes are current.",
+    "scenesPreserved": true,
+    "failed": false,
+    "busy": false
+}
