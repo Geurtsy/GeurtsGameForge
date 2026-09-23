@@ -10,20 +10,20 @@
       "hash": "5adf5d22d5102f9c8c178b1f13fe54a6394e4283"
     },
     "com.geurts.gameforge.documentation": {
-      "version": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git",
+      "version": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#6fea33a350f41dfd86b53fad7bf1682d06f4c26c",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "1ba941fa3c547711d9f74608dc6bf30dd09390c0"
+      "hash": "6fea33a350f41dfd86b53fad7bf1682d06f4c26c"
     },
     "com.geurts.gameforge.god": {
-      "version": "https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#9b54e5864528744302ad0a5d7ef3a9b7f91e9161",
+      "version": "https://github.com/Geurtsy/com.geurts.gameforge.god.git#836dc0f29f89fc9bd62c7dcdb5a4bfa1a0e81641",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.geurts.gameforge.documentation": "0.5.1"
+        "com.geurts.gameforge.documentation": "0.8.1"
       },
-      "hash": "9b54e5864528744302ad0a5d7ef3a9b7f91e9161"
+      "hash": "836dc0f29f89fc9bd62c7dcdb5a4bfa1a0e81641"
     },
     "com.unity.2d.animation": {
       "version": "13.0.6",
