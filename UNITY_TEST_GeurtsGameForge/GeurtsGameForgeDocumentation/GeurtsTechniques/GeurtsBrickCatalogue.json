@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "packageVersion": "0.14.2",
-  "publishedUtc": "2026-09-17T11:11:44Z",
+  "packageVersion": "0.19.0",
+  "publishedUtc": "2026-09-23T12:40:30Z",
   "bricks": [
     {
       "id": "com.geurts.gameforge.documentation",
       "name": "Geurts Game Forge Documentation",
       "description": "Documentation dashboard and explicit updates of the authoritative AI development guidance.",
       "website": "https://github.com/Geurtsy/com.geurts.gameforge.documentation",
-      "version": "0.7.0",
+      "version": "0.9.1",
       "released": true,
       "developmentOnly": false,
       "sourceKind": "git",
-      "source": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#1ba941fa3c547711d9f74608dc6bf30dd09390c0",
+      "source": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#066d5e8755394ddfa480acd2f53674d14207ec4f",
       "minimumUnity": "6000.3",
       "maximumUnity": "6000.3",
       "requiredTools": [
@@ -24,36 +24,31 @@
     {
       "id": "com.geurts.gameforge.god",
       "name": "Geurts Game Forge God",
-      "description": "Build Forge project setup, Brick Manager, lifecycle, settings and optional brick cooperation.",
-      "website": "https://github.com/Geurtsy/GeurtsGameForge",
-      "version": "0.4.1",
+      "description": "Game Forge God package management, Build Forge setup, optional Documentation integration, lifecycle and settings.",
+      "website": "https://github.com/Geurtsy/com.geurts.gameforge.god",
+      "version": "0.9.1",
       "released": true,
       "developmentOnly": false,
       "sourceKind": "git",
-      "source": "https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.god#8a8023bc8b04b4925d2abcde7b2fc4814733a391",
+      "source": "https://github.com/Geurtsy/com.geurts.gameforge.god.git#c623219020c425a38d7a082714354fa9e14d2f35",
       "minimumUnity": "6000.3",
       "maximumUnity": "6000.3",
       "requiredTools": [
         "Odin Inspector",
         "Quantum Console"
       ],
-      "dependencies": [
-        {
-          "id": "com.geurts.gameforge.documentation",
-          "minimumVersion": "0.5.1"
-        }
-      ]
+      "dependencies": []
     },
     {
       "id": "com.geurts.gameforge.diagnostics",
       "name": "Geurts Game Forge Diagnostics",
-      "description": "Minimal God test consumer demonstrating startup, shutdown, a test log and retained settings. Full diagnostics remains future work.",
-      "website": "https://github.com/Geurtsy/GeurtsGameForge",
-      "version": "0.2.0",
+      "description": "God-owned runtime logging, Quantum Console channels and commands, session history, health checks, read-only inspection, Windows performance metrics and Odin Editor tooling.",
+      "website": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics",
+      "version": "0.5.0",
       "released": true,
       "developmentOnly": false,
       "sourceKind": "git",
-      "source": "https://github.com/Geurtsy/GeurtsGameForge.git?path=/Packages/com.geurts.gameforge.diagnostics#d36eb99f5c89c696d36bccb89e9eddaec64d3026",
+      "source": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#a8c78e96acd8330b4beb30b543b935c9228d39ec",
       "minimumUnity": "6000.3",
       "maximumUnity": "6000.3",
       "requiredTools": [
@@ -63,7 +58,7 @@
       "dependencies": [
         {
           "id": "com.geurts.gameforge.god",
-          "minimumVersion": "0.1.0"
+          "minimumVersion": "0.9.0"
         }
       ]
     },

@@ -1,5 +1,5 @@
 # RunAutomationTests.ps1
-# Version: 0.14.2
+# Version: 0.19.0
 
 [CmdletBinding()]
 param(
@@ -274,7 +274,7 @@ try {
     $draftManifestText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot "GeurtsTechniqueManifest.md"))
     $draftReadmeText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot "README.md"))
     $targetMigrationText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot "Migrations/v0.11.0.md"))
-    Assert-True ($draftManifestText -match '(?im)^\*\*Version:\*\*\s*0\.14\.2\s*$' -and $draftManifestText -match '(?im)^\*\*Status:\*\*\s*Draft normative package manifest\s*$' -and $draftReadmeText -match '(?im)^\*\*Status:\*\*\s*Draft technique package\s*$' -and $targetMigrationText -match '(?i)planned transition' -and $targetMigrationText -match '(?i)target-release snapshot' -and $targetMigrationText -notmatch '(?i)(?:v0\.14\.2|package v0\.14\.2)[^\r\n]{0,80}(?:is|was|has been) released') "v0.14.2 remains a Draft target release with a planned snapshot rather than a completed-release claim"
+    Assert-True ($draftManifestText -match '(?im)^\*\*Version:\*\*\s*0\.19\.0\s*$' -and $draftManifestText -match '(?im)^\*\*Status:\*\*\s*Draft normative package manifest\s*$' -and $draftReadmeText -match '(?im)^\*\*Status:\*\*\s*Draft technique package\s*$' -and $targetMigrationText -match '(?i)planned transition' -and $targetMigrationText -match '(?i)target-release snapshot' -and $targetMigrationText -notmatch '(?i)(?:v0\.19\.0|package v0\.19\.0)[^\r\n]{0,80}(?:is|was|has been) released') "v0.19.0 remains a Draft target release with a planned snapshot rather than a completed-release claim"
 
     $gfiContractText = [System.IO.File]::ReadAllText((Join-Path $RepositoryRoot "GeurtsTechniques/GeurtsGameForgeIntelligenceTechnique.md"))
     Assert-True ($gfiContractText -match '(?i)sole primary source and authority for all Geurts Game Forge documentation' -and $gfiContractText.Contains("<PluginPackageRoot>/Documentation~/") -and $gfiContractText -match '(?i)must not ship a bundled or fallback copy of Geurts documentation') "Frozen GFI v2 keeps this repository authoritative and plugin Documentation~ plugin-specific"
@@ -296,7 +296,8 @@ try {
         "Tools/AIAgentInstructionTemplates/copilot-instructions.md",
         "Tools/AIAgentInstructionTemplates/instructions/geurts-unity.instructions.md",
         "Tools/AIAgentInstructionTemplates/instructions/geurts-game-design.instructions.md",
-        "GeurtsTechniques/GeurtsAgentTechnique.md"
+        "GeurtsTechniques/GeurtsAgentTechnique.md",
+        "GeurtsTechniques/GeurtsEditorUIThemeTechnique.md"
     )
     $expectedCompanionRoutes = @(
         "Tools/AIAgentInstructionTemplates/copilot-instructions.md|.github/copilot-instructions.md",
@@ -311,9 +312,9 @@ try {
         ".github/instructions/geurts-unity.instructions.md|replace-complete-file",
         ".github/instructions/geurts-game-design.instructions.md|replace-complete-file"
     )
-    Assert-True ([string]$companionContract.schemaVersion -ceq "2.0.0" -and [string]$companionContract.packageVersion -ceq "0.14.2" -and [string]$companionContract.source.repository -ceq "https://github.com/Geurtsy/GeurtsGameForge_Documentation.git" -and [string]$companionContract.source.branch -ceq "main" -and [string]$companionContract.source.selection -ceq "exact-resolved-head-commit-archive") "Companion contract identifies schema 2.0.0, package v0.14.2, and the official exact-main-commit archive source"
+    Assert-True ([string]$companionContract.schemaVersion -ceq "2.0.0" -and [string]$companionContract.packageVersion -ceq "0.19.0" -and [string]$companionContract.source.repository -ceq "https://github.com/Geurtsy/GeurtsGameForge_Documentation.git" -and [string]$companionContract.source.branch -ceq "main" -and [string]$companionContract.source.selection -ceq "exact-resolved-head-commit-archive") "Companion contract identifies schema 2.0.0, package v0.19.0, and the official exact-main-commit archive source"
     Assert-True ([string]$companionContract.destination.projectRelativePath -ceq "GeurtsGameForgeDocumentation" -and [string]$companionContract.destination.replacement -ceq "complete-directory" -and [string]$companionContract.destination.access -ceq "logically-read-only") "Companion contract names the one logically-read-only complete documentation destination"
-    Assert-True ((@($companionContract.validationEntries) -join "|") -ceq ($expectedCompanionValidationEntries -join "|") -and @($companionContract.validationEntries | Select-Object -Unique).Count -eq 8) "Current companion contract names the exact eight unique package-v0.14.2 source-validation entries"
+    Assert-True ((@($companionContract.validationEntries) -join "|") -ceq ($expectedCompanionValidationEntries -join "|") -and @($companionContract.validationEntries | Select-Object -Unique).Count -eq 9) "Current companion contract names the exact nine unique package-v0.19.0 source-validation entries"
     Assert-True (($actualCompanionRoutes -join "|") -ceq ($expectedCompanionRoutes -join "|") -and ($actualConfirmationTargets -join "|") -ceq ($expectedConfirmationTargets -join "|") -and [string]$companionContract.updateUi.actionLabel -ceq "Update Geurts Game Forge Documentation" -and [string]$companionContract.updateUi.confirmationDefault -ceq "cancel" -and [string]$companionContract.updateUi.cancelResult -ceq "no-network-or-filesystem-change") "Companion contract fixes three template routes and one cancel-default four-target Update confirmation"
     Assert-True ($companionTechniqueText -match '(?i)one confirmation dialog' -and $companionTechniqueText -match '(?i)no earlier preview, dry run[^\r\n]{0,100}second confirmation' -and $companionTechniqueText -match '(?i)confirmation occurs before archive acquisition' -and $companionTechniqueText -match '(?i)earlier approval does not authorize a changed or expanded managed target set') "Confirmation uses the built-in schema-2.0.0 target set before acquisition and cannot authorize a changed downloaded target set"
     Assert-True ($companionTechniqueText -match '(?i)`packageVersion` is source-release metadata, not a companion compatibility gate' -and $companionTechniqueText -match '(?i)later package version alone must not require a companion release' -and $companionTechniqueText -match '(?i)schema-2\.0\.0 consumer may read a later list rather than pinning v0\.11\.0' -and $companionTechniqueText -match '(?i)every entry must be unique, safe, readable, and archive-root-relative') "Schema 2.0.0 keeps package versions and safe validation entries forward-compatible while mutation routes remain fixed"
@@ -734,6 +735,17 @@ try {
     Assert-True ($modifiedLegacyRun.Code -eq 2 -and (Get-FileSha -Path $modifiedLegacyPath) -eq $modifiedLegacyHash -and $modifiedLegacyRun.Output.Contains("user-modified legacy")) "Modified legacy native entry is preserved and reported as conflicted"
 
     # GDD managed-region writes preserve supported encodings and exact bytes outside the region.
+    $primaryGddBlock = @'
+<!-- GEURTS-GDD-PRIMARY-BEGIN version="1.0.0" -->
+## Primary Game Design Document
+
+**Primary document:** `Docs/GameDesign/Encoding.md`
+
+This document is the primary source of context about the game.
+Technical design and implementation guidance remains authoritative in `GeurtsGameForgeDocumentation/`, entered through `AI_READ_FIRST.md` and its manifest.
+<!-- GEURTS-GDD-PRIMARY-END -->
+'@
+    $primaryGddBlock = ($primaryGddBlock -replace "`r`n", "`n") + "`n"
     $gddEncodingCases = @(
         @{ Name = "gdd-utf8-bom"; Label = "UTF-8 BOM"; Encoding = (New-Object System.Text.UTF8Encoding($true, $true)); PreambleLength = 3 },
         @{ Name = "gdd-utf16le"; Label = "UTF-16LE"; Encoding = (New-Object System.Text.UnicodeEncoding($false, $true, $true)); PreambleLength = 2 },
@@ -752,7 +764,7 @@ try {
         if (-not $encodingBaseRegion.Success) { throw "Unable to locate GDD managed region for $($encodingCase.Label)." }
         $encodingPrefixText = $encodingBaseText.Substring(0, $encodingBaseRegion.Index).Replace("`n", "`r`n") + "<!-- exact user prefix -->`n"
         $encodingRegionText = ((($encodingBaseRegion.Value -replace "`r`n", "`n") -replace "`r", "`n").Replace("`n", "`r`n"))
-        $encodingSuffixText = "`r`n<!-- exact user suffix -->`n" + $encodingBaseText.Substring($encodingBaseRegion.Index + $encodingBaseRegion.Length)
+        $encodingSuffixText = "`r`n<!-- exact user suffix -->`n" + $primaryGddBlock + $encodingBaseText.Substring($encodingBaseRegion.Index + $encodingBaseRegion.Length)
         [System.IO.File]::WriteAllText($encodingManifestPath, ($encodingPrefixText + $encodingRegionText + $encodingSuffixText), $encodingCase.Encoding)
         $encodingRun = Invoke-TestScript -Path $gddScript -Arguments @("-ProjectRoot", $encodingProject)
         $encodingAfterBytes = [System.IO.File]::ReadAllBytes($encodingManifestPath)
@@ -761,6 +773,7 @@ try {
         $encodingAfterText = $encodingCase.Encoding.GetString($encodingAfterBytes, [int]$encodingCase.PreambleLength, $encodingAfterBytes.Length - [int]$encodingCase.PreambleLength)
         $encodingAfterRegion = [regex]::Match($encodingAfterText, $gddManagedPattern)
         Assert-True ($encodingRun.Code -eq 0 -and $encodingRun.Output.Contains("Updated: Docs/GameDesign/GameDesignManifest.md") -and (Test-BytePrefix -Bytes $encodingAfterBytes -Expected $encodingExpectedPrefix) -and (Test-ByteSuffix -Bytes $encodingAfterBytes -Expected $encodingExpectedSuffix) -and $encodingAfterRegion.Success -and (Test-CrLfOnly -Text $encodingAfterRegion.Value)) "GDD $($encodingCase.Label) update preserves exact outside-region bytes, BOM/encoding, mixed outer newlines, and CRLF region convention"
+        Assert-True ($encodingAfterText.Contains($primaryGddBlock) -and $encodingAfterRegion.Value.IndexOf('GEURTS-GDD-PRIMARY', [System.StringComparison]::Ordinal) -lt 0) "GDD $($encodingCase.Label) maintenance preserves the explicit primary pointer outside the managed table"
     }
 
     foreach ($invalidEncodingCase in @(
@@ -834,10 +847,20 @@ try {
     Assert-True ($gddAdd.Code -eq 0 -and $gddAdd.Output.Contains("Added: Docs/GameDesign/Core.md") -and $gddText.Contains("core-design") -and $gddText.Contains("Defines approved core play.")) "GDD document metadata is added without filename inference"
     $gddUnchanged = Invoke-TestScript -Path $gddScript -Arguments @("-ProjectRoot", $gddProject)
     Assert-True ($gddUnchanged.Code -eq 0 -and $gddUnchanged.Output.Contains("Unchanged: Docs/GameDesign/Core.md")) "GDD rerun reports unchanged documents deterministically"
+    $corePrimaryBlock = $primaryGddBlock.Replace('Docs/GameDesign/Encoding.md', 'Docs/GameDesign/Core.md')
+    Write-Utf8 -Path $gddManifestPath -Text ([System.IO.File]::ReadAllText($gddManifestPath) + "`n" + $corePrimaryBlock)
+    Write-Utf8 -Path $designDoc -Text ([System.IO.File]::ReadAllText($designDoc).Replace('authority: Primary', 'authority: Supporting'))
+    $primaryPointerRun = Invoke-TestScript -Path $gddScript -Arguments @("-ProjectRoot", $gddProject)
+    $primaryPointerText = [System.IO.File]::ReadAllText($gddManifestPath)
+    Assert-True ($primaryPointerRun.Code -eq 0 -and $primaryPointerText.Contains($corePrimaryBlock) -and $primaryPointerText.Contains('| Supporting |') -and [regex]::Matches($primaryPointerText, 'GEURTS-GDD-PRIMARY-BEGIN').Count -eq 1) "Explicit primary pointer survives ordinary maintenance when source metadata supplies a different table authority"
+    $primaryPointerHash = Get-FileSha -Path $gddManifestPath
+    $primaryPointerAgain = Invoke-TestScript -Path $gddScript -Arguments @("-ProjectRoot", $gddProject)
+    Assert-True ($primaryPointerAgain.Code -eq 0 -and (Get-FileSha -Path $gddManifestPath) -ceq $primaryPointerHash) "Maintenance with an explicit primary pointer remains byte-idempotent"
     $renamedDoc = Join-Path $gddProject "Docs/GameDesign/CoreRenamed.md"
     Move-Item -LiteralPath $designDoc -Destination $renamedDoc
     $gddRename = Invoke-TestScript -Path $gddScript -Arguments @("-ProjectRoot", $gddProject)
     Assert-True ($gddRename.Code -eq 0 -and $gddRename.Output.Contains("Renamed: Docs/GameDesign/CoreRenamed.md")) "GDD same-directory rename is reported distinctly"
+    Assert-True ([System.IO.File]::ReadAllText($gddManifestPath).Contains($corePrimaryBlock)) "Generic discovery does not silently retarget an explicit primary pointer after a rename"
     $movedDoc = Join-Path $gddProject "Docs/GameDesign/Systems/CoreRenamed.md"
     New-Item -ItemType Directory -Path (Split-Path -Parent $movedDoc) | Out-Null
     Move-Item -LiteralPath $renamedDoc -Destination $movedDoc
@@ -847,6 +870,7 @@ try {
     Remove-Item -LiteralPath $movedDoc -Force
     $gddRemove = Invoke-TestScript -Path $gddScript -Arguments @("-ProjectRoot", $gddProject)
     Assert-True ($gddRemove.Code -eq 0 -and -not [System.IO.File]::ReadAllText($gddManifestPath).Contains("core-design")) "Removed GDD record is deleted after same-run rename matching"
+    Assert-True ([System.IO.File]::ReadAllText($gddManifestPath).Contains($corePrimaryBlock)) "Generic discovery preserves an explicit primary selection after its source is removed for a later missing-primary report"
 
     $importedDoc = Join-Path $gddProject "Docs/GameDesign/Imported.md"
     Write-Utf8 -Path $importedDoc -Text "# Imported design notes`n"
@@ -916,7 +940,7 @@ try {
     $folderDefinitionContract = Get-Content -LiteralPath $definitionPath -Raw | ConvertFrom-Json
     $folderToolContractText = [System.IO.File]::ReadAllText($folderScript)
     $managerToolContractText = [System.IO.File]::ReadAllText($manageScript)
-    Assert-True ($folderTechniqueContractText -match '(?im)^\*\*Version:\*\*\s*0\.12\.0\s*$' -and [string]$folderDefinitionContract.definitionVersion -ceq "0.11.0" -and [string]$folderDefinitionContract.packageVersion -ceq "0.14.2" -and $folderToolContractText.Contains('[string]$definition.definitionVersion -ne "0.11.0"') -and $managerToolContractText.Contains('[string]$definition.definitionVersion -ne "0.11.0"')) "Folder technique, definition, creator, and native manager agree on definition v0.11.0 in package v0.14.2"
+    Assert-True ($folderTechniqueContractText -match '(?im)^\*\*Version:\*\*\s*0\.13\.1\s*$' -and [string]$folderDefinitionContract.definitionVersion -ceq "0.11.0" -and [string]$folderDefinitionContract.packageVersion -ceq "0.19.0" -and $folderToolContractText.Contains('[string]$definition.definitionVersion -ne "0.11.0"') -and $managerToolContractText.Contains('[string]$definition.definitionVersion -ne "0.11.0"')) "Folder technique, definition, creator, and native manager agree on definition v0.11.0 in package v0.19.0"
 
     $versionMismatchAuthority = Join-Path $testRoot "folder-version-mismatch-authority"
     New-Item -ItemType Directory -Path $versionMismatchAuthority | Out-Null
@@ -1037,6 +1061,8 @@ try {
         "Documentation companion closed contract",
         "Companion schema forward compatibility",
         "Documentation companion architecture boundary",
+        "God-first optional Documentation boundary",
+        "God documentation content integration",
         "No Unity companion implementation in documentation source",
         "Companion metadata-only startup",
         "Companion confirmation and complete update",
@@ -1048,6 +1074,70 @@ try {
     Assert-True ($staticJsonValidation.Code -eq 0 -and $staticJsonObject -and $staticJsonObject.status -eq "VALID" -and @($staticJsonObject.checks | Where-Object { -not $_.passed }).Count -eq 0 -and $missingLifecycleChecks.Count -eq 0) "Repository validation JSON output is parseable and contains every passing companion and frozen-GFI boundary check"
 
     # Mutated package fixtures must fail without changing the source checkout or any Unity project.
+    foreach ($toolCase in @('companion-exemption', 'catalogue-tools-removed')) {
+        $toolFixture = New-StaticValidationFixture -Parent $testRoot -Name ("static-companion-tools-" + $toolCase)
+        if ($toolCase -eq 'companion-exemption') {
+            $toolTechniquePath = Join-Path $toolFixture 'GeurtsTechniques/GeurtsDocumentationCompanionTechnique.md'
+            $toolTechniqueText = [System.IO.File]::ReadAllText($toolTechniquePath).Replace('It requires separately installed licensed Odin Inspector and Quantum Console assemblies', 'It must not acquire Odin Inspector or Quantum Console')
+            Write-Utf8 -Path $toolTechniquePath -Text $toolTechniqueText
+        }
+        else {
+            $toolCataloguePath = Join-Path $toolFixture 'GeurtsTechniques/GeurtsBrickCatalogue.json'
+            $toolCatalogue = [System.IO.File]::ReadAllText($toolCataloguePath) | ConvertFrom-Json
+            @($toolCatalogue.bricks | Where-Object { $_.id -ceq 'com.geurts.gameforge.documentation' })[0].requiredTools = @()
+            Write-Utf8 -Path $toolCataloguePath -Text ($toolCatalogue | ConvertTo-Json -Depth 10)
+        }
+        $toolRun = Invoke-TestScript -Path $validatorScript -Arguments @('-RepositoryRoot', $toolFixture)
+        Assert-True ($toolRun.Code -ne 0 -and $toolRun.Output.Contains('[FAIL] Companion licensed tooling boundary')) "Validator rejects $toolCase without confusing God independence with licensed-tool requirements"
+    }
+
+    foreach ($themeCase in @('missing-technique', 'missing-applicability', 'palette-drift', 'private-theme-fork', 'companion-dependency', 'unexplained-disabled-action')) {
+        $themeFixture = New-StaticValidationFixture -Parent $testRoot -Name ("static-editor-theme-" + $themeCase)
+        $themeFixturePath = Join-Path $themeFixture 'GeurtsTechniques/GeurtsEditorUIThemeTechnique.md'
+        $themeFixtureText = [System.IO.File]::ReadAllText($themeFixturePath)
+        $expectedThemeFailure = 'Editor UI theme contract'
+        if ($themeCase -eq 'missing-technique') {
+            Remove-Item -LiteralPath $themeFixturePath
+            $expectedThemeFailure = 'Manifest-listed files'
+        }
+        elseif ($themeCase -eq 'missing-applicability') {
+            $themeManifestPath = Join-Path $themeFixture 'GeurtsTechniqueManifest.md'
+            $themeManifestText = [regex]::Replace([System.IO.File]::ReadAllText($themeManifestPath), '(?m)^\| Mandatory visual presentation[^\r\n]+\r?\n', '')
+            Write-Utf8 -Path $themeManifestPath -Text $themeManifestText
+            $expectedThemeFailure = 'Mandatory Editor UI theme routing'
+        }
+        else {
+            if ($themeCase -eq 'palette-drift') { $themeFixtureText = $themeFixtureText.Replace('#6EF29D', '#00FFFF') }
+            elseif ($themeCase -eq 'private-theme-fork') { $themeFixtureText = $themeFixtureText.Replace('All bricks that depend on God must reuse', 'Each brick can replace') }
+            elseif ($themeCase -eq 'companion-dependency') { $themeFixtureText = $themeFixtureText.Replace('must remain usable without God and must not gain a God dependency for styling', 'must depend on God for styling') }
+            else { $themeFixtureText = $themeFixtureText.Replace('Explain unavailable actions visibly with the actual reason and an actionable next step', 'Hide unavailable actions without explanation') }
+            Write-Utf8 -Path $themeFixturePath -Text $themeFixtureText
+        }
+        $themeRun = Invoke-TestScript -Path $validatorScript -Arguments @('-RepositoryRoot', $themeFixture)
+        Assert-True ($themeRun.Code -ne 0 -and $themeRun.Output.Contains('[FAIL] ' + $expectedThemeFailure)) "Validator rejects Editor theme $themeCase regression"
+    }
+
+    $godDependencyFixture = New-StaticValidationFixture -Parent $testRoot -Name "static-god-required-documentation"
+    $godCataloguePath = Join-Path $godDependencyFixture "GeurtsTechniques/GeurtsBrickCatalogue.json"
+    $godCatalogue = [System.IO.File]::ReadAllText($godCataloguePath) | ConvertFrom-Json
+    $godEntry = @($godCatalogue.bricks | Where-Object { $_.id -ceq "com.geurts.gameforge.god" })[0]
+    $godEntry.dependencies = @([pscustomobject]@{ id = "com.geurts.gameforge.documentation"; minimumVersion = "0.8.1" })
+    Write-Utf8 -Path $godCataloguePath -Text ($godCatalogue | ConvertTo-Json -Depth 10)
+    $godDependencyRun = Invoke-TestScript -Path $validatorScript -Arguments @('-RepositoryRoot', $godDependencyFixture)
+    Assert-True ($godDependencyRun.Code -ne 0 -and $godDependencyRun.Output.Contains('[FAIL] God-first optional Documentation boundary')) "Validator rejects reintroducing Documentation as a required God catalogue dependency"
+
+    $godContentFixture = New-StaticValidationFixture -Parent $testRoot -Name "static-god-content-confirmation"
+    $godContentPath = Join-Path $godContentFixture "GeurtsTechniques/GeurtsDocumentationCompanionTechnique.md"
+    Write-Utf8 -Path $godContentPath -Text ([System.IO.File]::ReadAllText($godContentPath).Replace('one cancel-default confirmation before archive acquisition, including on the first content installation', 'confirmation only after the first content installation'))
+    $godContentRun = Invoke-TestScript -Path $validatorScript -Arguments @('-RepositoryRoot', $godContentFixture)
+    Assert-True ($godContentRun.Code -ne 0 -and $godContentRun.Output.Contains('[FAIL] God documentation content integration')) "Validator rejects exempting the first content installation from the companion confirmation"
+
+    $godPackageFixture = New-StaticValidationFixture -Parent $testRoot -Name "static-god-package-content-coupling"
+    $godPackagePath = Join-Path $godPackageFixture "GeurtsTechniques/GeurtsBrickContract.md"
+    Write-Utf8 -Path $godPackagePath -Text ([System.IO.File]::ReadAllText($godPackagePath).Replace('Package Update All must not silently acquire or replace documentation content', 'Package Update All automatically replaces documentation content'))
+    $godPackageRun = Invoke-TestScript -Path $validatorScript -Arguments @('-RepositoryRoot', $godPackageFixture)
+    Assert-True ($godPackageRun.Code -ne 0 -and $godPackageRun.Output.Contains('[FAIL] God documentation content integration')) "Validator rejects silently coupling package Update All to content replacement"
+
     foreach ($audienceCase in @('hidden-entry', 'missing-tag', 'unclosed-section')) {
         $audienceFixture = New-StaticValidationFixture -Parent $testRoot -Name ("static-audience-" + $audienceCase)
         $audiencePath = Join-Path $audienceFixture 'AI_READ_FIRST.md'
@@ -1112,6 +1202,11 @@ try {
     Assert-True ($optionalQuantumRun.Code -ne 0 -and $optionalQuantumRun.Output.Contains("[FAIL] Required technical dependencies and policies")) "Static validation rejects making Quantum Console optional"
 
     $brickRouteFixture = New-StaticValidationFixture -Parent $testRoot -Name "static-native-brick-route"
+    $testingBoundaryFixture = New-StaticValidationFixture -Parent $testRoot -Name "static-testing-boundary"
+    $testingBoundaryPath = Join-Path $testingBoundaryFixture "GeurtsTechniques/GeurtsTechnicalTechnique.md"
+    Write-Utf8 -Path $testingBoundaryPath -Text ([System.IO.File]::ReadAllText($testingBoundaryPath).Replace('never bypasses host/server authority', 'bypasses host/server authority'))
+    $testingBoundaryRun = Invoke-TestScript -Path $validatorScript -Arguments @("-RepositoryRoot", $testingBoundaryFixture)
+    Assert-True ($testingBoundaryRun.Code -ne 0 -and $testingBoundaryRun.Output.Contains("[FAIL] Required technical dependencies and policies")) "Static validation rejects weakening testing host/server authority"
     $brickRouteTemplatePath = Join-Path $brickRouteFixture "Tools/AIAgentInstructionTemplates/copilot-instructions.md"
     $weakenedBrickRoute = 'Read and follow `GeurtsGameForgeDocumentation/AI_READ_FIRST.md`; it routes to the installed documentation.'
     Write-Utf8 -Path $brickRouteTemplatePath -Text ([System.IO.File]::ReadAllText($brickRouteTemplatePath).Replace($expectedBrickRouteText, $weakenedBrickRoute))

@@ -1,0 +1,52 @@
+{
+  "status": "IDENTICAL",
+  "sourceCommit": "c47101a1689d523a572a734d97147486c2e58c9a",
+  "sourceVersion": "0.19.0",
+  "sourceFileCount": 42,
+  "installedFileCount": 42,
+  "byteIdenticalFiles": 42,
+  "missing": [],
+  "extra": [],
+  "reparsePaths": [],
+  "different": [],
+  "routes": [
+    {
+      "path": "Tools/AIAgentInstructionTemplates/copilot-instructions.md",
+      "sourceBytes": 497,
+      "installedBytes": 497,
+      "byteIdentical": true,
+      "sourceSha256": "6b727f9058bfe778592f11fd5b607d991d2f6538f1dbd66e6eedea15b3ec4835",
+      "installedSha256": "6b727f9058bfe778592f11fd5b607d991d2f6538f1dbd66e6eedea15b3ec4835",
+      "equalAfterNewlineNormalization": true,
+      "target": ".github/copilot-instructions.md"
+    },
+    {
+      "path": "Tools/AIAgentInstructionTemplates/instructions/geurts-unity.instructions.md",
+      "sourceBytes": 845,
+      "installedBytes": 845,
+      "byteIdentical": true,
+      "sourceSha256": "f0e8da9d1189320c45f2c68b319e5c831e881077d95c75fc23d6d4835d0270e0",
+      "installedSha256": "f0e8da9d1189320c45f2c68b319e5c831e881077d95c75fc23d6d4835d0270e0",
+      "equalAfterNewlineNormalization": true,
+      "target": ".github/instructions/geurts-unity.instructions.md"
+    },
+    {
+      "path": "Tools/AIAgentInstructionTemplates/instructions/geurts-game-design.instructions.md",
+      "sourceBytes": 907,
+      "installedBytes": 907,
+      "byteIdentical": true,
+      "sourceSha256": "4f39c1f5c96ae35140643aee53d673630c2439639d4d6930d1be9dc3d4627a71",
+      "installedSha256": "4f39c1f5c96ae35140643aee53d673630c2439639d4d6930d1be9dc3d4627a71",
+      "equalAfterNewlineNormalization": true,
+      "target": ".github/instructions/geurts-game-design.instructions.md"
+    }
+  ],
+  "projectReadScope": [
+    "GeurtsGameForgeDocumentation/",
+    ".github/copilot-instructions.md",
+    ".github/instructions/geurts-unity.instructions.md",
+    ".github/instructions/geurts-game-design.instructions.md"
+  ],
+  "projectGameDesignAccessed": false,
+  "writesPerformed": false
+}

@@ -2,31 +2,40 @@
 
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
-- [God](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings and shared contracts. **0.8.0 is in local development**; the previous published release is 0.7.1.
-- [Documentation companion](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — Unity Editor documentation integration.
-- [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation.
-- [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
+- [God 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings, shared contracts and the shared Editor theme.
+- [Documentation companion 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — optional Unity Editor documentation integration, independently installable without God.
+- [Diagnostics 0.5.0](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation, requiring God 0.9.0 or newer.
+- [Authoritative documentation 0.19.0 and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
 
-## God repository move
+## Install God first
 
-God was extracted from `Packages/com.geurts.gameforge.god` into the root of `Geurtsy/com.geurts.gameforge.god`, preserving its package history. All new God changes belong there. The package identity remains `com.geurts.gameforge.god`; assembly identities and asset GUIDs are unchanged.
-
-God **0.8.0** removes the Documentation prerequisite. After importing licensed Odin Inspector and Quantum Console, install the local God checkout with **Window → Package Manager → + → Install package from disk**, selecting the standalone repository's `package.json`. Open **Tools → Geurts Game Forge → Game Forge God**, then install Documentation from its catalogue card. Companion **0.9.0** enables separate content checks and updates directly in God; the package update controls remain separate.
-
-These versions are not yet published. For the previous **0.7.1** release, the legacy Git installation still requires this order:
+Import your licensed **Odin Inspector** and **Quantum Console**, including the console's required Unity dependencies. In **Window → Package Manager → + → Install package from Git URL**, install the standalone God package:
 
 ```text
-https://github.com/Geurtsy/com.geurts.gameforge.documentation.git
-https://github.com/Geurtsy/com.geurts.gameforge.god.git#v0.7.1
+https://github.com/Geurtsy/com.geurts.gameforge.god.git#main
 ```
 
-God 0.7.1 requires Documentation companion **0.8.1 or newer**. Git must be authenticated for repositories that require it. The tag selects this release; use `#main` to follow the new repository's main branch during update checks. For catalogue-managed updates, use the exact immutable source listed in the authoritative catalogue.
+Open **Tools → Geurts Game Forge → Game Forge God**. God runs without Documentation; install the optional companion from its catalogue card when you need the guidance and setup tools. The companion package controls are separate from **Update Geurts Game Forge Documentation**, which updates project-local guidance only after the companion's existing confirmation. Package **Update All** does not silently replace that guidance.
+
+Use **Build Forge** for the five-step setup checklist, including primary Game Design Document import. The dashboard retains the setup readiness checks, optional documentation controls and idle/working furnace animation. Install Diagnostics from the catalogue when needed. These packages require separately licensed tools; the Git repositories do not distribute those commercial assets.
+
+The `#main` URL follows the standalone repository's main branch during update checks. Catalogue-managed releases use the exact immutable source in the authoritative catalogue.
+
+## Existing God installations
+
+God was extracted from `Packages/com.geurts.gameforge.god` into the root of `Geurtsy/com.geurts.gameforge.god`, preserving its package history. All new God changes belong there. The package identity remains `com.geurts.gameforge.god`; assembly identities and asset GUIDs are unchanged.
 
 Existing projects must add the new God URL once through Package Manager to replace the old source. Keep God installed while switching: removing it deletes its saved settings. Older Brick Manager versions intentionally keep updates within the installed repository and package folder, so refreshing the catalogue alone does not move an old installation. Historical commit-pinned URLs remain available in this repository's history; its `main` branch no longer hosts the package.
 
 For local God development, clone the standalone repository and use **Install package from disk** with its root `package.json`. Unity still exposes its assets under `Packages/com.geurts.gameforge.god/` regardless of repository layout.
 
 See the standalone [Getting Started guide](https://github.com/Geurtsy/com.geurts.gameforge.god/blob/main/Documentation~/GettingStarted.md) and [changelog](https://github.com/Geurtsy/com.geurts.gameforge.god/blob/main/CHANGELOG.md).
+
+## Mandatory Editor theme
+
+All existing and future Forge-owned Editor windows, setup pages, settings, custom inspectors and embedded panels use the dark sci-fi theme with green accents. Warnings remain yellow, errors and destructive emphasis remain red, and Developer Mode retains its warning and red outline. Runtime and player-facing game UI are outside this Editor standard.
+
+The authoritative [Editor UI Theme Technique](https://github.com/Geurtsy/GeurtsGameForge_Documentation/blob/main/GeurtsTechniques/GeurtsEditorUIThemeTechnique.md) is mandatory from a new brick's first Editor screen. God-dependent bricks reuse `ForgeEditorTheme` and its stylesheet; the independent companion uses a generated, parity-checked copy. See the coordinated [theme validation record](Evidence/GlobalEditorTheme090.md).
 
 ## Integration and validation
 
