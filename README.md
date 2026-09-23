@@ -2,7 +2,7 @@
 
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
-- [God](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Brick Manager, lifecycle, settings and shared contracts. Standalone release **0.7.0**.
+- [God](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Brick Manager, lifecycle, settings and shared contracts. Standalone release **0.7.1**.
 - [Documentation companion](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — Unity Editor documentation integration.
 - [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation.
 - [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
@@ -15,7 +15,7 @@ After importing licensed Odin Inspector and Quantum Console, use **Window → Pa
 
 ```text
 https://github.com/Geurtsy/com.geurts.gameforge.documentation.git
-https://github.com/Geurtsy/com.geurts.gameforge.god.git#v0.7.0
+https://github.com/Geurtsy/com.geurts.gameforge.god.git#v0.7.1
 ```
 
 God requires Documentation companion **0.8.1 or newer**. Git must be authenticated for the private repositories. The tag selects this release; use `#main` to follow the new repository's main branch during update checks. For catalogue-managed updates, use the exact immutable source listed in the authoritative catalogue.
@@ -37,6 +37,8 @@ See the standalone [Getting Started guide](https://github.com/Geurtsy/com.geurts
 The [Evidence](Evidence) directory retains historical validation records, including the original [Build Forge](Evidence/BuildForge.md), [untitled-scene preservation](Evidence/BuildForgeUntitledScene.md) and [Diagnostics](Evidence/Diagnostics.md) checks. Those records describe their stated versions and paths at the time; they are not rewritten by the repository move.
 
 God 0.7.0 adds a [primary Game Design Document import](Evidence/BuildForgeGameDesign070.md) in Build Forge. Documentation 0.17.0 routes game context to the selected project document while retaining technical design authority in GeurtsGameForgeDocumentation.
+
+God 0.7.1 makes [Game Design Context the fifth Build Forge step](Evidence/BuildForgeGameDesignStep071.md), requiring a valid primary document for setup completion and Brick Manager's Forge ready state. Documentation 0.17.1 publishes the matching release and guidance.
 
 ## Existing work and scope
 
