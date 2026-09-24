@@ -1,0 +1,34 @@
+{
+    "stage": "import",
+    "unityVersion": "6000.3.24f1",
+    "utc": "2026-09-24T08:19:30.8987337Z",
+    "importPath": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Assets\\Samples\\Geurts Game Forge Scene Loading and Bootstrap\\0.1.0\\Custom Presentation",
+    "error": "",
+    "passed": true,
+    "alreadyImported": false,
+    "retainedAssetPaths": [],
+    "undoneAssetPaths": [],
+    "resourceKeys": [],
+    "checks": [
+        {
+            "name": "One declared Custom Presentation sample",
+            "details": "Found 1",
+            "passed": true
+        },
+        {
+            "name": "Supported sample import succeeded",
+            "details": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Assets\\Samples\\Geurts Game Forge Scene Loading and Bootstrap\\0.1.0\\Custom Presentation",
+            "passed": true
+        },
+        {
+            "name": "Imported sample files exist",
+            "details": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Assets\\Samples\\Geurts Game Forge Scene Loading and Bootstrap\\0.1.0\\Custom Presentation",
+            "passed": true
+        },
+        {
+            "name": "Import preserved open scenes and project settings",
+            "details": "Scene objects, dirty/active setup, scene files, ProjectSettings and Play options compared.",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,327 @@
+{
+    "phase": "Complete",
+    "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f",
+    "statePath": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\state.json",
+    "fixtureRoot": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f",
+    "bootstrapPath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+    "originalStartScene": "",
+    "unityVersion": "6000.3.24f1",
+    "initialFixtureJson": "{\"scenes\":[{\"path\":\"Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity\",\"name\":\"OriginalSaved\",\"loaded\":true,\"active\":false,\"dirty\":true,\"rootNames\":[\"SavedPrimary\",\"SavedPeer\"]},{\"path\":\"Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalClean.unity\",\"name\":\"OriginalClean\",\"loaded\":true,\"active\":false,\"dirty\":false,\"rootNames\":[\"CleanPrimary\"]},{\"path\":\"Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalUnloaded.unity\",\"name\":\"OriginalUnloaded\",\"loaded\":false,\"active\":false,\"dirty\":false,\"rootNames\":[]},{\"path\":\"\",\"name\":\"\",\"loaded\":true,\"active\":true,\"dirty\":true,\"rootNames\":[\"UntitledPrimary\",\"UntitledInactive\"]}],\"markers\":[{\"id\":\"CleanPrimary\",\"value\":\"clean saved value\",\"peerId\":\"\",\"scenePath\":\"Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalClean.unity\",\"active\":true,\"position\":{\"x\":10.0,\"y\":11.0,\"z\":12.0}},{\"id\":\"SavedPeer\",\"value\":\"same-scene reference\",\"peerId\":\"\",\"scenePath\":\"Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity\",\"active\":false,\"position\":{\"x\":4.0,\"y\":5.0,\"z\":6.0}},{\"id\":\"SavedPrimary\",\"value\":\"UNSAVED saved-scene value\",\"peerId\":\"SavedPeer\",\"scenePath\":\"Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity\",\"active\":true,\"position\":{\"x\":7.0,\"y\":8.0,\"z\":9.0}},{\"id\":\"UntitledInactive\",\"value\":\"untitled inactive value\",\"peerId\":\"\",\"scenePath\":\"\",\"active\":false,\"position\":{\"x\":19.0,\"y\":20.0,\"z\":21.0}},{\"id\":\"UntitledPrimary\",\"value\":\"UNSAVED untitled value\",\"peerId\":\"\",\"scenePath\":\"\",\"active\":true,\"position\":{\"x\":16.0,\"y\":17.0,\"z\":18.0}}]}",
+    "currentCaseDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-7-options-2",
+    "currentFailure": "",
+    "completionReason": "",
+    "originalOptions": 1,
+    "caseIndex": 8,
+    "originalOptionsEnabled": true,
+    "deadlineUtcTicks": 639258332139537214,
+    "initialSetup": [
+        {
+            "path": "",
+            "name": "",
+            "loaded": true,
+            "active": true,
+            "dirty": false,
+            "rootNames": []
+        }
+    ],
+    "expectedSetup": [
+        {
+            "path": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity",
+            "name": "OriginalSaved",
+            "loaded": true,
+            "active": false,
+            "dirty": true,
+            "rootNames": [
+                "SavedPrimary",
+                "SavedPeer"
+            ]
+        },
+        {
+            "path": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalClean.unity",
+            "name": "OriginalClean",
+            "loaded": true,
+            "active": false,
+            "dirty": false,
+            "rootNames": [
+                "CleanPrimary"
+            ]
+        },
+        {
+            "path": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalUnloaded.unity",
+            "name": "OriginalUnloaded",
+            "loaded": false,
+            "active": false,
+            "dirty": false,
+            "rootNames": []
+        },
+        {
+            "path": "",
+            "name": "",
+            "loaded": true,
+            "active": true,
+            "dirty": true,
+            "rootNames": [
+                "UntitledPrimary",
+                "UntitledInactive"
+            ]
+        }
+    ],
+    "expectedMarkers": [
+        {
+            "id": "CleanPrimary",
+            "value": "clean saved value",
+            "peerId": "",
+            "scenePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalClean.unity",
+            "active": true,
+            "position": {
+                "x": 10.0,
+                "y": 11.0,
+                "z": 12.0
+            }
+        },
+        {
+            "id": "SavedPeer",
+            "value": "same-scene reference",
+            "peerId": "",
+            "scenePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity",
+            "active": false,
+            "position": {
+                "x": 4.0,
+                "y": 5.0,
+                "z": 6.0
+            }
+        },
+        {
+            "id": "SavedPrimary",
+            "value": "UNSAVED saved-scene value",
+            "peerId": "SavedPeer",
+            "scenePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity",
+            "active": true,
+            "position": {
+                "x": 7.0,
+                "y": 8.0,
+                "z": 9.0
+            }
+        },
+        {
+            "id": "UntitledInactive",
+            "value": "untitled inactive value",
+            "peerId": "",
+            "scenePath": "",
+            "active": false,
+            "position": {
+                "x": 19.0,
+                "y": 20.0,
+                "z": 21.0
+            }
+        },
+        {
+            "id": "UntitledPrimary",
+            "value": "UNSAVED untitled value",
+            "peerId": "",
+            "scenePath": "",
+            "active": true,
+            "position": {
+                "x": 16.0,
+                "y": 17.0,
+                "z": 18.0
+            }
+        }
+    ],
+    "sourcePaths": [
+        "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalSaved.unity",
+        "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalClean.unity",
+        "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/OriginalUnloaded.unity"
+    ],
+    "sourceHashes": [
+        "tFZJrqLLtyBOY62gKQVSYgyetb/+pDbvWpqXaZ4Ms9Y=",
+        "ilkPeXSQxP1NsIZ24HaP0WRJqi0RqR2UHL+FOK7ihS8=",
+        "tTuh3XbD8mSh0F3kG5YtniHvM/7xV4W23pGe3vqkhtA="
+    ],
+    "results": [
+        {
+            "caseIndex": 0,
+            "options": 1,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-0-options-1",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-0-options-1/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-0-options-1/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-0-options-1/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-0-options-1/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 1,
+            "options": 1,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-1-options-1",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-1-options-1/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-1-options-1/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-1-options-1/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-1-options-1/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 2,
+            "options": 0,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-2-options-0",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-2-options-0/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-2-options-0/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-2-options-0/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-2-options-0/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 3,
+            "options": 0,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-3-options-0",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-3-options-0/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-3-options-0/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-3-options-0/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-3-options-0/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 4,
+            "options": 3,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-4-options-3",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-4-options-3/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-4-options-3/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-4-options-3/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-4-options-3/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 5,
+            "options": 3,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-5-options-3",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-5-options-3/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-5-options-3/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-5-options-3/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-5-options-3/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 6,
+            "options": 2,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-6-options-2",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-6-options-2/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-6-options-2/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-6-options-2/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-6-options-2/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        },
+        {
+            "caseIndex": 7,
+            "options": 2,
+            "passed": true,
+            "originalsRestored": true,
+            "failure": "",
+            "evidenceDirectory": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneBootstrapOrderingValidation\\20260924-075145-f7ee237f\\case-7-options-2",
+            "runtime": {
+                "completed": true,
+                "passed": true,
+                "onlyBootstrapBeforeSceneLoad": true,
+                "earlyGameplayCallbacks": 0,
+                "observedEarlyGameplayDeserialization": 0,
+                "activeRuntimePath": "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-7-options-2/PlayCopy-2.unity",
+                "runtimeScenePaths": [
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/Bootstrap.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-7-options-2/PlayCopy-0.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-7-options-2/PlayCopy-1.unity",
+                    "Assets/_Generated/SceneBootstrapOrderingValidation/20260924-075145-f7ee237f/case-7-options-2/PlayCopy-2.unity"
+                ],
+                "failure": ""
+            }
+        }
+    ]
+}
