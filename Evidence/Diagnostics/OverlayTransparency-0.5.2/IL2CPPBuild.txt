@@ -1,0 +1,6 @@
+Unity 6000.3.24f1
+IL2CPP non-development build
+Succeeded
+Errors: 0
+Warnings: 0
+Duration: 00:01:03.2875041
