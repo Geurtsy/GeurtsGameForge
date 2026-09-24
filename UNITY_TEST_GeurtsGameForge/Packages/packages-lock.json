@@ -1,13 +1,13 @@
 {
   "dependencies": {
     "com.geurts.gameforge.diagnostics": {
-      "version": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#a8c78e96acd8330b4beb30b543b935c9228d39ec",
+      "version": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#0f87755b178d777b5a82019ee6d54590f7708abe",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.geurts.gameforge.god": "0.9.0"
       },
-      "hash": "a8c78e96acd8330b4beb30b543b935c9228d39ec"
+      "hash": "0f87755b178d777b5a82019ee6d54590f7708abe"
     },
     "com.geurts.gameforge.documentation": {
       "version": "https://github.com/Geurtsy/com.geurts.gameforge.documentation.git#066d5e8755394ddfa480acd2f53674d14207ec4f",

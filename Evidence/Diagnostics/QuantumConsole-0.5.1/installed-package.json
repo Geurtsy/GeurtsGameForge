@@ -1,0 +1,170 @@
+{
+    "request": {
+        "exactSourceURL": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#0f87755b178d777b5a82019ee6d54590f7708abe",
+        "evidencePath": "C:/Users/david/Documents/GitHub/GeurtsGameForge/.local/quantum-console-upgrade-result.json",
+        "expectedProjectRoot": "C:/Users/david/Documents/GitHub/GeurtsGameForge/UNITY_TEST_GeurtsGameForge"
+    },
+    "requestFingerprint": "1fe5449424f71cc9341d04d3615244e9ee0971f12c44114957710b5a295644ee",
+    "stage": "complete",
+    "startedUtc": "2026-09-24T08:11:26.4996762Z",
+    "finishedUtc": "2026-09-24T08:11:54.1505625Z",
+    "error": "",
+    "unityVersion": "6000.3.24f1",
+    "installedVersion": "0.5.1",
+    "installedHash": "0f87755b178d777b5a82019ee6d54590f7708abe",
+    "installedSource": "Git",
+    "installedPackageId": "com.geurts.gameforge.diagnostics@https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#0f87755b178d777b5a82019ee6d54590f7708abe",
+    "hostStatus": "RUNNING",
+    "runtimeVersion": "0.5.1",
+    "before": {
+        "scenes": [
+            {
+                "path": "Assets/_Project/Scenes/Boot/SCN_BigBang.unity",
+                "name": "SCN_BigBang",
+                "loaded": true,
+                "dirty": false,
+                "active": true,
+                "roots": [
+                    "Developer Console EventSystem",
+                    "Forge Bootstrap",
+                    "Quantum Console (SRP)"
+                ],
+                "hierarchy": [
+                    "/0:Quantum Console (SRP)",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/0:Console View",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/0:Console View/0:View Port",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/0:Console View/0:View Port/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/1:Resize Anchor",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/2:Scrollbar",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/2:Scrollbar/0:Sliding Area",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/2:Scrollbar/0:Sliding Area/0:Handle",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/0:Icon",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/1:Zoom-",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/2:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/3:Zoom+",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/4:Popup",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/4:Popup/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area/0:Placeholder",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area/1:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area/2:Backing Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/1:JobCounter",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/1:JobCounter/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/2:Submit",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/2:Submit/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/3:Clear",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/3:Clear/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/4:Close",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/4:Close/0:Text",
+                    "/1:Developer Console EventSystem",
+                    "/2:Forge Bootstrap"
+                ],
+                "diskWriteUtcTicks": 639256780655105249
+            }
+        ],
+        "settings": [
+            {
+                "path": "ProjectSettings/EditorBuildSettings.asset",
+                "sha256": "58bcbfb23da7aab5acd696e7d83e9d75a86442ed39a582159d2493049361ba28",
+                "exists": true,
+                "diskWriteUtcTicks": 639252307046575928
+            },
+            {
+                "path": "ProjectSettings/ProjectSettings.asset",
+                "sha256": "4e4b4aef70d566c7af91e12f0bfbd586d7e2eee2ba5394d2bb3b175ab125aece",
+                "exists": true,
+                "diskWriteUtcTicks": 639252289415565828
+            },
+            {
+                "path": "ProjectSettings/GeurtsGameForge/com.geurts.gameforge.diagnostics.json",
+                "sha256": "612896f460fc574e3c544a7a6925498a4b4d102e2552420e7b06d078887a2df7",
+                "exists": true,
+                "diskWriteUtcTicks": 639258319846242790
+            }
+        ]
+    },
+    "after": {
+        "scenes": [
+            {
+                "path": "Assets/_Project/Scenes/Boot/SCN_BigBang.unity",
+                "name": "SCN_BigBang",
+                "loaded": true,
+                "dirty": false,
+                "active": true,
+                "roots": [
+                    "Developer Console EventSystem",
+                    "Forge Bootstrap",
+                    "Quantum Console (SRP)"
+                ],
+                "hierarchy": [
+                    "/0:Quantum Console (SRP)",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/0:Console View",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/0:Console View/0:View Port",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/0:Console View/0:View Port/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/1:Resize Anchor",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/2:Scrollbar",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/2:Scrollbar/0:Sliding Area",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/2:Scrollbar/0:Sliding Area/0:Handle",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/0:Icon",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/1:Zoom-",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/2:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/3:UI Controls Tab/3:Zoom+",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/4:Popup",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/0:Console/4:Popup/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area/0:Placeholder",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area/1:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/0:InputField/0:Text Area/2:Backing Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/1:JobCounter",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/1:JobCounter/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/2:Submit",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/2:Submit/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/3:Clear",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/3:Clear/0:Text",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/4:Close",
+                    "/0:Quantum Console (SRP)/0:ConsoleRect/1:IOBar/4:Close/0:Text",
+                    "/1:Developer Console EventSystem",
+                    "/2:Forge Bootstrap"
+                ],
+                "diskWriteUtcTicks": 639256780655105249
+            }
+        ],
+        "settings": [
+            {
+                "path": "ProjectSettings/EditorBuildSettings.asset",
+                "sha256": "58bcbfb23da7aab5acd696e7d83e9d75a86442ed39a582159d2493049361ba28",
+                "exists": true,
+                "diskWriteUtcTicks": 639252307046575928
+            },
+            {
+                "path": "ProjectSettings/ProjectSettings.asset",
+                "sha256": "4e4b4aef70d566c7af91e12f0bfbd586d7e2eee2ba5394d2bb3b175ab125aece",
+                "exists": true,
+                "diskWriteUtcTicks": 639252289415565828
+            },
+            {
+                "path": "ProjectSettings/GeurtsGameForge/com.geurts.gameforge.diagnostics.json",
+                "sha256": "612896f460fc574e3c544a7a6925498a4b4d102e2552420e7b06d078887a2df7",
+                "exists": true,
+                "diskWriteUtcTicks": 639258319846242790
+            }
+        ]
+    },
+    "success": true,
+    "scenesPreserved": true,
+    "settingsPreserved": true,
+    "editorIdle": true,
+    "compilationFailed": false,
+    "domainReloads": 1,
+    "editorProcessId": 18836
+}
