@@ -1,0 +1,27 @@
+[
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "sha256Preserved": true,
+    "timestampPreserved": true
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "sha256Preserved": true,
+    "timestampPreserved": true
+  },
+  {
+    "path": "ProjectSettings/GeurtsGameForge/com.geurts.gameforge.diagnostics.json",
+    "sha256Preserved": true,
+    "timestampPreserved": true
+  },
+  {
+    "path": "Assets/_Project/Scenes/Boot/SCN_BigBang.unity",
+    "sha256Preserved": true,
+    "timestampPreserved": true
+  },
+  {
+    "path": "Assets/_Project/Scenes/Test/SCN_DevPlayground.unity",
+    "sha256Preserved": true,
+    "timestampPreserved": true
+  }
+]
