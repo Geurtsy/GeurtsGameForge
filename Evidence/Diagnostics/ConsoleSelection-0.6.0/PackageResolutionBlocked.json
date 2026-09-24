@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/Geurtsy/com.geurts.gameforge.diagnostics.git#ed5818781f034651ce55686f5cddade007940724",
+  "intendedOperation": "Launch the marked isolated Unity validation project and resolve the published source through Client.AddAndRemove, then verify PackageInfo and compiled brick version.",
+  "executionApprovalRejections": 2,
+  "reportedReason": "blocked by policy",
+  "commandsExecuted": false,
+  "releaseResolverInstalled": false,
+  "validatedLocalSourceVersion": "0.6.0",
+  "validatedLocalSourceHead": "6e0a043b1d480ba3ea14922253288daa3df12b16",
+  "publishedMain": "ed5818781f034651ce55686f5cddade007940724",
+  "publishedTreeMatchesValidatedTree": true,
+  "consumerManifestAndLockChanged": false,
+  "consumerMainVersion": "0.5.2",
+  "originalOpenProjectVersion": "0.5.1"
+}
