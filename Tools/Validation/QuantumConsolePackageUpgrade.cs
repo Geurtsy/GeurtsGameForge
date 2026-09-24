@@ -21,8 +21,8 @@ public static class QuantumConsolePackageUpgrade
     private const string Project = "C:/Users/david/Documents/GitHub/GeurtsGameForge/UNITY_TEST_GeurtsGameForge";
     private const string Local = "C:/Users/david/Documents/GitHub/GeurtsGameForge/.local";
     private const string Package = "com.geurts.gameforge.diagnostics";
-    private const string Version = "0.5.1";
-    private const string Key = "QuantumConsolePackageUpgrade051";
+    private const string Version = "0.5.2";
+    private const string Key = "QuantumConsolePackageUpgrade052";
     private static readonly string RequestPath = Path.Combine(Local, "quantum-console-upgrade-request.json");
     private static readonly string[] Settings = { "ProjectSettings/EditorBuildSettings.asset", "ProjectSettings/ProjectSettings.asset", "ProjectSettings/GeurtsGameForge/com.geurts.gameforge.diagnostics.json" };
     private static AddAndRemoveRequest _request;
