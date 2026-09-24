@@ -1,0 +1,47 @@
+{
+  "project": "C:/Users/david/Documents/GitHub/GeurtsGameForge/UNITY_TEST_GeurtsGameForge",
+  "allFilesPreserved": true,
+  "inMemorySnapshotCaptured": false,
+  "files": [
+    {
+      "path": "Assets/_Project/Scenes/Boot/SCN_BigBang.unity",
+      "beforeHash": "9664E61E6A1D81AABE2805F2ADB935C7DF7DE35811011EFF7F6A3DB36954CCA2",
+      "afterHash": "9664E61E6A1D81AABE2805F2ADB935C7DF7DE35811011EFF7F6A3DB36954CCA2",
+      "beforeWriteUtc": "2026-09-22T12:47:45.5105249Z",
+      "afterWriteUtc": "2026-09-22T12:47:45.5105249Z",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/_Project/Scenes/Test/SCN_DevPlayground.unity",
+      "beforeHash": "567407AD95D73D35E72F0A2A191715A90BEE5617F465FA870B04F827B7C1065A",
+      "afterHash": "567407AD95D73D35E72F0A2A191715A90BEE5617F465FA870B04F827B7C1065A",
+      "beforeWriteUtc": "2026-09-18T04:28:52.9324129Z",
+      "afterWriteUtc": "2026-09-18T04:28:52.9324129Z",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "beforeHash": "58BCBFB23DA7AAB5ACD696E7D83E9D75A86442ED39A582159D2493049361BA28",
+      "afterHash": "58BCBFB23DA7AAB5ACD696E7D83E9D75A86442ED39A582159D2493049361BA28",
+      "beforeWriteUtc": "2026-09-17T08:31:44.6575928Z",
+      "afterWriteUtc": "2026-09-17T08:31:44.6575928Z",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "beforeHash": "4E4B4AEF70D566C7AF91E12F0BFBD586D7E2EEE2BA5394D2BB3B175AB125AECE",
+      "afterHash": "4E4B4AEF70D566C7AF91E12F0BFBD586D7E2EEE2BA5394D2BB3B175AB125AECE",
+      "beforeWriteUtc": "2026-09-17T08:02:21.5565828Z",
+      "afterWriteUtc": "2026-09-17T08:02:21.5565828Z",
+      "unchanged": true
+    },
+    {
+      "path": "ProjectSettings/GeurtsGameForge/com.geurts.gameforge.diagnostics.json",
+      "beforeHash": "612896F460FC574E3C544A7A6925498A4B4D102E2552420E7B06D078887A2DF7",
+      "afterHash": "612896F460FC574E3C544A7A6925498A4B4D102E2552420E7B06D078887A2DF7",
+      "beforeWriteUtc": "2026-09-24T07:33:04.624279Z",
+      "afterWriteUtc": "2026-09-24T07:33:04.6242790Z",
+      "unchanged": true
+    }
+  ]
+}

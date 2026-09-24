@@ -1,0 +1,6 @@
+Unity 6000.3.24f1
+Mono non-development build
+Succeeded
+Errors: 0
+Warnings: 0
+Duration: 00:00:42.9198228
