@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="84" result="Passed" total="84" passed="84" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.6230733">
+  <test-suite type="TestSuite" id="1000" name="UNITY_TEST_GeurtsGameForge" fullname="UNITY_TEST_GeurtsGameForge" runstate="Runnable" testcasecount="283" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.623073" total="84" passed="84" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1264" name="Geurts.GameForge.God.Editor.Tests.dll" fullname="C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/UNITY_TEST_GeurtsGameForge/Library/ScriptAssemblies/Geurts.GameForge.God.Editor.Tests.dll" runstate="Runnable" testcasecount="219" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.145753" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34120" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1265" name="Geurts" fullname="Geurts" runstate="Runnable" testcasecount="219" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.140973" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1266" name="GameForge" fullname="Geurts.GameForge" runstate="Runnable" testcasecount="219" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.136610" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1267" name="God" fullname="Geurts.GameForge.God" runstate="Runnable" testcasecount="219" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.131856" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1268" name="Tests" fullname="Geurts.GameForge.God.Tests" runstate="Runnable" testcasecount="219" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.127099" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1179" name="InputSuspensionTests" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.031293" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-suite type="ParameterizedMethod" id="1182" name="ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.018870" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1180" name="ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner(True)" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner(True)" methodname="ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="1179327715" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.013324" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1181" name="ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner(False)" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner(False)" methodname="ConsoleAndSceneLeasesRestoreOnlyAfterLastOwner" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="1752547591" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000179" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1187" name="ConsoleBridgeAddsItsOwnLeaseEvenWhenTransitionAlreadyDisabledMap" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.ConsoleBridgeAddsItsOwnLeaseEvenWhenTransitionAlreadyDisabledMap" methodname="ConsoleBridgeAddsItsOwnLeaseEvenWhenTransitionAlreadyDisabledMap" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="671856063" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.002393" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1183" name="DisabledMapsStayDisabledAndUnrelatedUiStaysEnabled" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.DisabledMapsStayDisabledAndUnrelatedUiStaysEnabled" methodname="DisabledMapsStayDisabledAndUnrelatedUiStaysEnabled" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="2037057563" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000308" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1185" name="RefreshAddsNewSceneMapsAndDuplicateMapsDoNotLeakOwnership" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.RefreshAddsNewSceneMapsAndDuplicateMapsDoNotLeakOwnership" methodname="RefreshAddsNewSceneMapsAndDuplicateMapsDoNotLeakOwnership" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="1110962978" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000314" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1184" name="SceneEnableAndIndividualActionEnableCannotBypassOutstandingLease" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.SceneEnableAndIndividualActionEnableCannotBypassOutstandingLease" methodname="SceneEnableAndIndividualActionEnableCannotBypassOutstandingLease" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="329703382" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000901" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1186" name="SubsystemResetInvalidatesOldLeasesAndRestoresOriginalState" fullname="Geurts.GameForge.God.Tests.InputSuspensionTests.SubsystemResetInvalidatesOldLeasesAndRestoresOriginalState" methodname="SubsystemResetInvalidatesOldLeasesAndRestoresOriginalState" classname="Geurts.GameForge.God.Tests.InputSuspensionTests" runstate="Runnable" seed="503716364" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.001091" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="TestFixture" id="1195" name="NetworkSceneContractTests" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.027312" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1203" name="ActiveSceneIntentDefaultsToReplacementOnly" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.ActiveSceneIntentDefaultsToReplacementOnly" methodname="ActiveSceneIntentDefaultsToReplacementOnly" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="58505124" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.004215" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1204" name="JoinSnapshotRejectsStaleOrOtherSessionPendingChanges" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.JoinSnapshotRejectsStaleOrOtherSessionPendingChanges" methodname="JoinSnapshotRejectsStaleOrOtherSessionPendingChanges" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="1329362993" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.001327" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1202" name="LocalIntentCannotBecomeAnAuthorityTicket" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.LocalIntentCannotBecomeAnAuthorityTicket" methodname="LocalIntentCannotBecomeAnAuthorityTicket" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="1562560521" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000304" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1201" name="NetworkRequestsRejectAmbiguousPaths" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.NetworkRequestsRejectAmbiguousPaths" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.009045" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1197" name="NetworkRequestsRejectAmbiguousPaths(&quot;../Main.unity&quot;)" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.NetworkRequestsRejectAmbiguousPaths(&quot;../Main.unity&quot;)" methodname="NetworkRequestsRejectAmbiguousPaths" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="1635294429" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000638" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1198" name="NetworkRequestsRejectAmbiguousPaths(&quot;Assets/../Main.unity&quot;)" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.NetworkRequestsRejectAmbiguousPaths(&quot;Assets/../Main.unity&quot;)" methodname="NetworkRequestsRejectAmbiguousPaths" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="485042033" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000153" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1199" name="NetworkRequestsRejectAmbiguousPaths(&quot;Assets\\Main.unity&quot;)" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.NetworkRequestsRejectAmbiguousPaths(&quot;Assets\\Main.unity&quot;)" methodname="NetworkRequestsRejectAmbiguousPaths" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="668425622" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000106" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1200" name="NetworkRequestsRejectAmbiguousPaths(&quot;Main&quot;)" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.NetworkRequestsRejectAmbiguousPaths(&quot;Main&quot;)" methodname="NetworkRequestsRejectAmbiguousPaths" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="1989073504" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000169" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1196" name="RequestsDefensivelyCopyScenePathsAndRequireMainMembership" fullname="Geurts.GameForge.God.Tests.NetworkSceneContractTests.RequestsDefensivelyCopyScenePathsAndRequireMainMembership" methodname="RequestsDefensivelyCopyScenePathsAndRequireMainMembership" classname="Geurts.GameForge.God.Tests.NetworkSceneContractTests" runstate="Runnable" seed="1102873328" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.004093" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="TestFixture" id="1188" name="SceneStartupCooperationTests" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.048909" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-suite type="ParameterizedMethod" id="1192" name="AbsentOrDisabledProviderRetainsLegacyValidation" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests.AbsentOrDisabledProviderRetainsLegacyValidation" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.018822" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1190" name="AbsentOrDisabledProviderRetainsLegacyValidation(False)" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests.AbsentOrDisabledProviderRetainsLegacyValidation(False)" methodname="AbsentOrDisabledProviderRetainsLegacyValidation" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" seed="1875484208" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.007104" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Bootstrap requires an initial scene other than its own scene. Check Forge Bootstrap in the Inspector.
+]]></output>
+                  </test-case>
+                  <test-case id="1191" name="AbsentOrDisabledProviderRetainsLegacyValidation(True)" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests.AbsentOrDisabledProviderRetainsLegacyValidation(True)" methodname="AbsentOrDisabledProviderRetainsLegacyValidation" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" seed="752935769" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.010753" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Bootstrap requires an initial scene other than its own scene. Check Forge Bootstrap in the Inspector.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-case id="1193" name="DecliningProviderRetainsLegacyValidation" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests.DecliningProviderRetainsLegacyValidation" methodname="DecliningProviderRetainsLegacyValidation" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" seed="1023091161" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.002646" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Bootstrap requires an initial scene other than its own scene. Check Forge Bootstrap in the Inspector.
+]]></output>
+                </test-case>
+                <test-case id="1189" name="ProviderClaimsBeforeLegacyToggleAndRunsOncePerBootstrap" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests.ProviderClaimsBeforeLegacyToggleAndRunsOncePerBootstrap" methodname="ProviderClaimsBeforeLegacyToggleAndRunsOncePerBootstrap" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" seed="993162874" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.000872" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1194" name="ThrowingProviderDoesNotStartCompetingLegacyLoad" fullname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests.ThrowingProviderDoesNotStartCompetingLegacyLoad" methodname="ThrowingProviderDoesNotStartCompetingLegacyLoad" classname="Geurts.GameForge.God.Tests.SceneStartupCooperationTests" runstate="Runnable" seed="1689222180" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:48Z" duration="0.005936" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Scene startup provider failed; bootstrap retained. Correct the provider and retry its startup: Provider failed
+InvalidOperationException: Provider failed
+Geurts.GameForge.God.Tests.SceneStartupCooperationTests+StartupBrick.TryHandleStartup (Geurts.GameForge.God.ForgeBootstrap bootstrap) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Tests/Editor/SceneCooperationTests.cs:234)
+Geurts.GameForge.God.ForgeBootstrap.TryOptionalStartup () (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeBootstrap.cs:65)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+Geurts.GameForge.Diagnostics.ContextLogHandler:LogException(Exception, Object) (at ./Library/PackageCache/com.geurts.gameforge.diagnostics@a8c78e96acd8/Runtime/DiagnosticsService.cs:174)
+UnityEngine.Debug:LogException(Exception, Object)
+Geurts.GameForge.God.ForgeLog:Write(String, FORGE_SEVERITY, FORGE_AUDIENCE, Object, Exception, String[]) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeDiagnosticsContracts.cs:112)
+Geurts.GameForge.God.ForgeLog:Exception(Exception, Object, String[]) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeDiagnosticsContracts.cs:99)
+Geurts.GameForge.God.ForgeBootstrap:TryOptionalStartup() (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeBootstrap.cs:71)
+Geurts.GameForge.God.<Start>d__9:MoveNext() (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeBootstrap.cs:32)
+Geurts.GameForge.God.Tests.SceneStartupCooperationTests:ThrowingProviderDoesNotStartCompetingLegacyLoad() (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Tests/Editor/SceneCooperationTests.cs:208)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod(MethodInfo, Object, Object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke(Object, Object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod(ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod(ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute(ITestExecutionContext)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions()
+
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1340" name="Geurts.GameForge.SceneLoading.Editor.Tests.dll" fullname="C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/UNITY_TEST_GeurtsGameForge/Library/ScriptAssemblies/Geurts.GameForge.SceneLoading.Editor.Tests.dll" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.466962" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34120" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1341" name="Geurts" fullname="Geurts" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.465288" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1342" name="GameForge" fullname="Geurts.GameForge" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.464637" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1343" name="SceneLoading" fullname="Geurts.GameForge.SceneLoading" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.464045" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1344" name="Tests" fullname="Geurts.GameForge.SceneLoading.Tests" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:50Z" duration="1.463432" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1269" name="SceneLoadingPresentationTests" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:49Z" duration="0.448051" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1274" name="DisposalIsIdempotentAndRemovesOwnedDocumentAndPanel" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests.DisposalIsIdempotentAndRemovesOwnedDocumentAndPanel" methodname="DisposalIsIdempotentAndRemovesOwnedDocumentAndPanel" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" runstate="Runnable" seed="2069052643" result="Passed" start-time="2026-09-24 08:18:48Z" end-time="2026-09-24 08:18:49Z" duration="0.307443" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1273" name="EachTransitionStartsWithItsOwnUnmodifiedLayer" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests.EachTransitionStartsWithItsOwnUnmodifiedLayer" methodname="EachTransitionStartsWithItsOwnUnmodifiedLayer" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" runstate="Runnable" seed="51024590" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.107675" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1272" name="RecoveryRejectionAppearsInTheExistingErrorView" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests.RecoveryRejectionAppearsInTheExistingErrorView" methodname="RecoveryRejectionAppearsInTheExistingErrorView" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" runstate="Runnable" seed="613874654" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.021231" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1270" name="RuntimePanelHasThePackagedThemeBeforeUse" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests.RuntimePanelHasThePackagedThemeBeforeUse" methodname="RuntimePanelHasThePackagedThemeBeforeUse" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" runstate="Runnable" seed="126361357" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.003800" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1271" name="ThrowingScreenCleanupStillReleasesTransitionAndKeepsRecoveryUsable" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests.ThrowingScreenCleanupStillReleasesTransitionAndKeepsRecoveryUsable" methodname="ThrowingScreenCleanupStillReleasesTransitionAndKeepsRecoveryUsable" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests" runstate="Runnable" seed="346884393" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.006475" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[InvalidOperationException: Screen release failed
+Geurts.GameForge.SceneLoading.Tests.ThrowingReleaseScreen.Release () (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Tests/Editor/SceneLoadingPresentationTests.cs:105)
+Geurts.GameForge.SceneLoading.SceneLoadingPresentation.HideLoading () (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneLoadingPresentation.cs:188)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+Geurts.GameForge.Diagnostics.ContextLogHandler:LogException(Exception, Object) (at ./Library/PackageCache/com.geurts.gameforge.diagnostics@a8c78e96acd8/Runtime/DiagnosticsService.cs:174)
+UnityEngine.Debug:LogException(Exception, Object)
+Geurts.GameForge.God.ForgeLog:Write(String, FORGE_SEVERITY, FORGE_AUDIENCE, Object, Exception, String[]) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeDiagnosticsContracts.cs:112)
+Geurts.GameForge.God.ForgeLog:Exception(Exception, Object, String[]) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeDiagnosticsContracts.cs:99)
+Geurts.GameForge.SceneLoading.SceneLoadingPresentation:LogCleanupFailure(Exception) (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneLoadingPresentation.cs:295)
+Geurts.GameForge.SceneLoading.SceneLoadingPresentation:HideLoading() (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneLoadingPresentation.cs:193)
+Geurts.GameForge.SceneLoading.SceneLoadingPresentation:Reset() (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneLoadingPresentation.cs:268)
+Geurts.GameForge.SceneLoading.SceneLoadingPresentation:ShowError(SceneLoadFailure) (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneLoadingPresentation.cs:200)
+Geurts.GameForge.SceneLoading.Tests.SceneLoadingPresentationTests:ThrowingScreenCleanupStillReleasesTransitionAndKeepsRecoveryUsable() (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Tests/Editor/SceneLoadingPresentationTests.cs:50)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod(MethodInfo, Object, Object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke(Object, Object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod(ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod(ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute(ITestExecutionContext)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions()
+
+]]></output>
+                </test-case>
+              </test-suite>
+              <test-suite type="TestFixture" id="1275" name="SceneLoadingServiceTests" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" testcasecount="29" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.531627" total="29" passed="29" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1295" name="AcceptedDestinationIsIndependentOfLaterAuthoringMutation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.AcceptedDestinationIsIndependentOfLaterAuthoringMutation" methodname="AcceptedDestinationIsIndependentOfLaterAuthoringMutation" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="554572235" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.015615" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1278" name="AdditiveDefaultIsSilentNonblockingAndPreservesActiveScene" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.AdditiveDefaultIsSilentNonblockingAndPreservesActiveScene" methodname="AdditiveDefaultIsSilentNonblockingAndPreservesActiveScene" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1781911846" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.002160" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1279" name="BackgroundUnloadDoesNotChangeOtherActiveScene" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.BackgroundUnloadDoesNotChangeOtherActiveScene" methodname="BackgroundUnloadDoesNotChangeOtherActiveScene" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1619268558" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000872" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1281" name="BootstrapAndDuplicateDestinationRequestsAreRejectedBeforeMutation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.BootstrapAndDuplicateDestinationRequestsAreRejectedBeforeMutation" methodname="BootstrapAndDuplicateDestinationRequestsAreRejectedBeforeMutation" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="127864537" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000825" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1300" name="BootstrapIdentityCannotChangeDuringSettingsEditing" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.BootstrapIdentityCannotChangeDuringSettingsEditing" methodname="BootstrapIdentityCannotChangeDuringSettingsEditing" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="320295547" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000948" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1301" name="CanonicalPathValidationRejectsAliasesBeforeMutation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.CanonicalPathValidationRejectsAliasesBeforeMutation" methodname="CanonicalPathValidationRejectsAliasesBeforeMutation" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="54172790" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000825" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1297" name="CommitDenialCleansLoadedScenesWithoutReveal" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.CommitDenialCleansLoadedScenesWithoutReveal" methodname="CommitDenialCleansLoadedScenesWithoutReveal" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="709907710" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.002837" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1293" name="EntryPolicyIsPureBeforeLoadingAndCommitWaitsForReadiness" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.EntryPolicyIsPureBeforeLoadingAndCommitWaitsForReadiness" methodname="EntryPolicyIsPureBeforeLoadingAndCommitWaitsForReadiness" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="306002476" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001067" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1277" name="ExistingIncomingSceneIsRetainedWithoutDuplicateNativeLoad" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.ExistingIncomingSceneIsRetainedWithoutDuplicateNativeLoad" methodname="ExistingIncomingSceneIsRetainedWithoutDuplicateNativeLoad" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1232062049" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000811" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1298" name="ExplicitAdditiveCannotWeakenConfiguredOrRetainedNoCheatsContent" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.ExplicitAdditiveCannotWeakenConfiguredOrRetainedNoCheatsContent" methodname="ExplicitAdditiveCannotWeakenConfiguredOrRetainedNoCheatsContent" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="822874109" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001073" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1291" name="FailedReadinessCleansPartialLoadsThenRetryAndSafeDestinationWork" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.FailedReadinessCleansPartialLoadsThenRetryAndSafeDestinationWork" methodname="FailedReadinessCleansPartialLoadsThenRetryAndSafeDestinationWork" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="778069955" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001946" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1286" name="FastLoadDoesNotFlashPositiveDelayScreen" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.FastLoadDoesNotFlashPositiveDelayScreen" methodname="FastLoadDoesNotFlashPositiveDelayScreen" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1442066210" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000793" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1284" name="GroupSelectsMainSceneOverrideAndCopiesMutablePresentation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.GroupSelectsMainSceneOverrideAndCopiesMutablePresentation" methodname="GroupSelectsMainSceneOverrideAndCopiesMutablePresentation" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="89601713" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001211" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1287" name="LongSetupShowsDelayedScreenWithIndeterminateReadiness" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.LongSetupShowsDelayedScreenWithIndeterminateReadiness" methodname="LongSetupShowsDelayedScreenWithIndeterminateReadiness" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="138311687" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.344668" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1283" name="MissingMainSceneIsRejectedWithoutMutation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.MissingMainSceneIsRejectedWithoutMutation" methodname="MissingMainSceneIsRejectedWithoutMutation" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="155384582" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000998" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1302" name="OrdinarySceneReadinessDoesNotNeedRegistrationsAndReportsMeasuredProgressOnly" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.OrdinarySceneReadinessDoesNotNeedRegistrationsAndReportsMeasuredProgressOnly" methodname="OrdinarySceneReadinessDoesNotNeedRegistrationsAndReportsMeasuredProgressOnly" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="277452144" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001905" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1289" name="OverlappingOperationIsRejectedWithoutCompetingEffects" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.OverlappingOperationIsRejectedWithoutCompetingEffects" methodname="OverlappingOperationIsRejectedWithoutCompetingEffects" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="124568093" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001449" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1299" name="PartialUnloadFailureIsReportedAndNextAttemptRepeatsCleanupBeforeLoading" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.PartialUnloadFailureIsReportedAndNextAttemptRepeatsCleanupBeforeLoading" methodname="PartialUnloadFailureIsReportedAndNextAttemptRepeatsCleanupBeforeLoading" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="663482766" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.003455" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1304" name="PhysicalBootstrapPresenceCannotBypassInitializationAdmission" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.PhysicalBootstrapPresenceCannotBypassInitializationAdmission" methodname="PhysicalBootstrapPresenceCannotBypassInitializationAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="179694762" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001252" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1288" name="ReadinessRegisteredDuringSceneLoadHoldsRevealAndActiveScene" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.ReadinessRegisteredDuringSceneLoadHoldsRevealAndActiveScene" methodname="ReadinessRegisteredDuringSceneLoadHoldsRevealAndActiveScene" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1239879394" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001240" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1276" name="ReplacementUnloadsOutgoingBeforeFirstIncomingAndRetainsBootstrap" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.ReplacementUnloadsOutgoingBeforeFirstIncomingAndRetainsBootstrap" methodname="ReplacementUnloadsOutgoingBeforeFirstIncomingAndRetainsBootstrap" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="581581408" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000974" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1303" name="RetainedScenesDoNotRepeatSetupDuringDuplicateAdditiveOrGroupLoads" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.RetainedScenesDoNotRepeatSetupDuringDuplicateAdditiveOrGroupLoads" methodname="RetainedScenesDoNotRepeatSetupDuringDuplicateAdditiveOrGroupLoads" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1657329157" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001077" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1296" name="SharedEmptyUnloadStillWaitsForPlayersAndCannotReuseFailedAuthorization" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.SharedEmptyUnloadStillWaitsForPlayersAndCannotReuseFailedAuthorization" methodname="SharedEmptyUnloadStillWaitsForPlayersAndCannotReuseFailedAuthorization" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="119821554" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.002022" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1294" name="SharedReadinessBarrierFollowsLocalHooksAndPrecedesActiveSceneAndReveal" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.SharedReadinessBarrierFollowsLocalHooksAndPrecedesActiveSceneAndReveal" methodname="SharedReadinessBarrierFollowsLocalHooksAndPrecedesActiveSceneAndReveal" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1985792372" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001866" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1292" name="StopReleasesInputAndPresentationBeforeUncancelableNativeDrain" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.StopReleasesInputAndPresentationBeforeUncancelableNativeDrain" methodname="StopReleasesInputAndPresentationBeforeUncancelableNativeDrain" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="10898817" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.002361" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1290" name="TimeoutRetainsLockUntilLateNativeCompletionAndCleansPartialScene" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.TimeoutRetainsLockUntilLateNativeCompletionAndCleansPartialScene" methodname="TimeoutRetainsLockUntilLateNativeCompletionAndCleansPartialScene" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="315889928" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.129278" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1282" name="UnavailableDestinationIsRejectedBeforeOutgoingSceneUnloads" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.UnavailableDestinationIsRejectedBeforeOutgoingSceneUnloads" methodname="UnavailableDestinationIsRejectedBeforeOutgoingSceneUnloads" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="2106636861" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.001009" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1280" name="UnloadingActiveGameplayFallsBackToRetainedBootstrap" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.UnloadingActiveGameplayFallsBackToRetainedBootstrap" methodname="UnloadingActiveGameplayFallsBackToRetainedBootstrap" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="1581637029" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000817" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1285" name="ZeroDelayShowsImmediatelyAndDisabledScreenIsSeparate" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests.ZeroDelayShowsImmediatelyAndDisabledScreenIsSeparate" methodname="ZeroDelayShowsImmediatelyAndDisabledScreenIsSeparate" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingServiceTests" runstate="Runnable" seed="432115561" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.000990" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="TestFixture" id="1305" name="SceneNetworkTests" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:50Z" duration="0.463999" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1306" name="AuthorityIsRequiredBeforeAnyRequestOrMutation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.AuthorityIsRequiredBeforeAnyRequestOrMutation" methodname="AuthorityIsRequiredBeforeAnyRequestOrMutation" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1199758621" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.009033" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[The connected network adapter has not granted scene authority to this player.
+Provide explicit SHARED scene intent; local operations use the local scene service.
+]]></output>
+                </test-case>
+                <test-case id="1314" name="DisposeCancelsNonCooperativeBarrierAndLateCompletionCannotReveal" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.DisposeCancelsNonCooperativeBarrierAndLateCompletionCannotReveal" methodname="DisposeCancelsNonCooperativeBarrierAndLateCompletionCannotReveal" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1900020454" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:49Z" duration="0.085898" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Shared scene change failed: Canceled or timed out; accepted Unity work must still drain before another operation.
+]]></output>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1331" name="DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:50Z" duration="0.101491" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1329" name="DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow(False)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow(False)" methodname="DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="3522781" result="Passed" start-time="2026-09-24 08:18:49Z" end-time="2026-09-24 08:18:50Z" duration="0.051810" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[A network scene cancellation callback failed during stop: One or more errors occurred. (One or more errors occurred. (The adapter cancellation callback failed.))
+Joining the scene session failed: Canceled or timed out; accepted Unity work must still drain before another operation.
+]]></output>
+                  </test-case>
+                  <test-case id="1330" name="DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow(True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow(True)" methodname="DisposeSettlesQueuedWorkWhenAdapterCleanupCallbacksThrow" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1498065749" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.049031" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[The network adapter failed to unsubscribe scene callbacks: The adapter unsubscribe callback failed.
+A network scene cancellation callback failed during stop: One or more errors occurred. (One or more errors occurred. (The adapter cancellation callback failed.))
+Joining the scene session failed: Canceled or timed out; accepted Unity work must still drain before another operation.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-case id="1307" name="DuplicateTicketsShareOneLoadAndBarrierHoldsRevealUntilPlayersReady" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.DuplicateTicketsShareOneLoadAndBarrierHoldsRevealUntilPlayersReady" methodname="DuplicateTicketsShareOneLoadAndBarrierHoldsRevealUntilPlayersReady" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1200406879" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.002512" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1312" name="EmptySnapshotAndPendingRemovalRetainOnlyBootstrap" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.EmptySnapshotAndPendingRemovalRetainOnlyBootstrap" methodname="EmptySnapshotAndPendingRemovalRetainOnlyBootstrap" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="191594955" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.002869" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1327" name="HugeTimeoutCannotStrandAnIncomingTicketOrConsumeItsRevision" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.HugeTimeoutCannotStrandAnIncomingTicketOrConsumeItsRevision" methodname="HugeTimeoutCannotStrandAnIncomingTicketOrConsumeItsRevision" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1105766903" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.002952" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1323" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.034595" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1316" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(float.NaN)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(float.NaN)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1478388180" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.006590" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                  <test-case id="1317" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(float.PositiveInfinity)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(float.PositiveInfinity)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="2089808494" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.005093" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                  <test-case id="1318" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(-1.0f)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(-1.0f)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1947155831" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.004053" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                  <test-case id="1319" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(0.09f)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(0.09f)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="414945340" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.003804" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                  <test-case id="1320" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(86401.0f)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(86401.0f)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1182711034" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.004444" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                  <test-case id="1321" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(3000000.0f)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(3000000.0f)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1355302318" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.003705" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                  <test-case id="1322" name="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(float.MaxValue)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission(float.MaxValue)" methodname="InvalidTimeoutRejectsRequestAndJoinWithoutStrandingAdmission" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="414121358" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.005467" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-case id="1313" name="JoinAdmissionIsConfirmedBeforeLocalReveal" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.JoinAdmissionIsConfirmedBeforeLocalReveal" methodname="JoinAdmissionIsConfirmedBeforeLocalReveal" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="623551942" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.002144" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1311" name="JoinCombinesSnapshotAndPendingChangeWithoutIntermediateReveal" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.JoinCombinesSnapshotAndPendingChangeWithoutIntermediateReveal" methodname="JoinCombinesSnapshotAndPendingChangeWithoutIntermediateReveal" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="2094358384" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001762" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1308" name="RequestAndBroadcastOfSameTicketDoNotCompete" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.RequestAndBroadcastOfSameTicketDoNotCompete" methodname="RequestAndBroadcastOfSameTicketDoNotCompete" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="698043172" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001010" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1310" name="SharedBackgroundOperationsSkipEffectsAndRemovalStillReportsReadiness" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.SharedBackgroundOperationsSkipEffectsAndRemovalStillReportsReadiness" methodname="SharedBackgroundOperationsSkipEffectsAndRemovalStillReportsReadiness" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="568732451" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001270" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1332" name="SnapshotRaceQueuesAuthorizedChangeUntilSessionEstablished" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.SnapshotRaceQueuesAuthorizedChangeUntilSessionEstablished" methodname="SnapshotRaceQueuesAuthorizedChangeUntilSessionEstablished" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="485912592" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001123" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1315" name="SnapshotTimeoutIgnoresLateAdapterCompletion" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.SnapshotTimeoutIgnoresLateAdapterCompletion" methodname="SnapshotTimeoutIgnoresLateAdapterCompletion" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1062073562" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.196617" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Joining the scene session failed: Canceled or timed out; accepted Unity work must still drain before another operation.
+]]></output>
+                </test-case>
+                <test-case id="1309" name="StaleConflictingAndOtherSessionTicketsCannotMutateScenes" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.StaleConflictingAndOtherSessionTicketsCannotMutateScenes" methodname="StaleConflictingAndOtherSessionTicketsCannotMutateScenes" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="584258592" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.007831" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Stale scene ticket was rejected; current scene revision is newer.
+Conflicting scene ticket correlation or revision was rejected.
+Scene ticket belongs to another session; request a fresh snapshot.
+]]></output>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1326" name="SupportedTimeoutEndpointsPermitRequests" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.SupportedTimeoutEndpointsPermitRequests" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.002122" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1324" name="SupportedTimeoutEndpointsPermitRequests(0.1f)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.SupportedTimeoutEndpointsPermitRequests(0.1f)" methodname="SupportedTimeoutEndpointsPermitRequests" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1131123316" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001057" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1325" name="SupportedTimeoutEndpointsPermitRequests(86400.0f)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.SupportedTimeoutEndpointsPermitRequests(86400.0f)" methodname="SupportedTimeoutEndpointsPermitRequests" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="1956797136" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.000527" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1328" name="TimeoutChangedDuringSnapshotUnwindsSynchronizationAndCanBeCorrected" fullname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests.TimeoutChangedDuringSnapshotUnwindsSynchronizationAndCanBeCorrected" methodname="TimeoutChangedDuringSnapshotUnwindsSynchronizationAndCanBeCorrected" classname="Geurts.GameForge.SceneLoading.Tests.SceneNetworkTests" runstate="Runnable" seed="2004092931" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.007294" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Join failure could not be reported to authority: Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+Set the operation timeout to a finite value between 0.1 and 86400 seconds.
+]]></output>
+                </test-case>
+              </test-suite>
+              <test-suite type="TestFixture" id="1333" name="SceneReadinessBehaviourTests" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.018347" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1335" name="DestroyingTheOwnerCancelsItsRunningPreparation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests.DestroyingTheOwnerCancelsItsRunningPreparation" methodname="DestroyingTheOwnerCancelsItsRunningPreparation" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" seed="2075462573" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.005169" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1334" name="DisablingTheOwnerCancelsItsRunningPreparation" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests.DisablingTheOwnerCancelsItsRunningPreparation" methodname="DisablingTheOwnerCancelsItsRunningPreparation" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" seed="562468704" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.002301" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1337" name="IgnoredOwnerCancellationStillWaitsForTheOriginalWorkToDrain" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests.IgnoredOwnerCancellationStillWaitsForTheOriginalWorkToDrain" methodname="IgnoredOwnerCancellationStillWaitsForTheOriginalWorkToDrain" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" seed="954366041" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001553" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1338" name="OperationCancellationAlsoReachesTheOwnerHook" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests.OperationCancellationAlsoReachesTheOwnerHook" methodname="OperationCancellationAlsoReachesTheOwnerHook" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" seed="635364816" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001440" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1336" name="ReenablingStartsAFreshLifetimeWithoutRevivingThePreviousOne" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests.ReenablingStartsAFreshLifetimeWithoutRevivingThePreviousOne" methodname="ReenablingStartsAFreshLifetimeWithoutRevivingThePreviousOne" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" seed="1967782614" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.001552" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1339" name="ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime" fullname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests.ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime" methodname="ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime" classname="Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests" runstate="Runnable" seed="1891675904" result="Passed" start-time="2026-09-24 08:18:50Z" end-time="2026-09-24 08:18:50Z" duration="0.004462" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[InvalidOperationException: Readiness cancellation callback failed
+Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests+<>c.<ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime>b__10_2 () (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Tests/Editor/SceneReadinessBehaviourTests.cs:104)
+System.Threading.CancellationToken+<>c.<.cctor>b__26_0 (System.Object obj) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationCallbackInfo.ExecutionContextCallback (System.Object obj) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.ExecutionContext.RunInternal (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.ExecutionContext.Run (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state, System.Boolean preserveSyncCtx) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.ExecutionContext.Run (System.Threading.ExecutionContext executionContext, System.Threading.ContextCallback callback, System.Object state) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationCallbackInfo.ExecuteCallback () (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.CancellationCallbackCoreWork (System.Threading.CancellationCallbackCoreWorkArguments args) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.ExecuteCallbackHandlers (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+Rethrow as AggregateException: One or more errors occurred. (Readiness cancellation callback failed)
+System.Threading.CancellationTokenSource.ExecuteCallbackHandlers (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.NotifyCancellation (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource+LinkedNCancellationTokenSource+<>c.<.cctor>b__4_0 (System.Object s) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationCallbackInfo.ExecutionContextCallback (System.Object obj) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationCallbackInfo.ExecuteCallback () (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.CancellationCallbackCoreWork (System.Threading.CancellationCallbackCoreWorkArguments args) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.ExecuteCallbackHandlers (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+Rethrow as AggregateException: One or more errors occurred. (One or more errors occurred. (Readiness cancellation callback failed))
+System.Threading.CancellationTokenSource.ExecuteCallbackHandlers (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.NotifyCancellation (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.Cancel (System.Boolean throwOnFirstException) (at <d49d4cb128564ee1b54a84338c98d353>:0)
+System.Threading.CancellationTokenSource.Cancel () (at <d49d4cb128564ee1b54a84338c98d353>:0)
+Geurts.GameForge.SceneLoading.SceneReadinessBehaviour.ReleaseLifetime () (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneReadinessBehaviour.cs:47)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+Geurts.GameForge.Diagnostics.ContextLogHandler:LogException(Exception, Object) (at ./Library/PackageCache/com.geurts.gameforge.diagnostics@a8c78e96acd8/Runtime/DiagnosticsService.cs:174)
+UnityEngine.Debug:LogException(Exception, Object)
+Geurts.GameForge.God.ForgeLog:Write(String, FORGE_SEVERITY, FORGE_AUDIENCE, Object, Exception, String[]) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeDiagnosticsContracts.cs:112)
+Geurts.GameForge.God.ForgeLog:Exception(Exception, Object, String[]) (at C:/Users/david/.codex/worktrees/73ff/com.geurts.gameforge.god/Runtime/ForgeDiagnosticsContracts.cs:99)
+Geurts.GameForge.SceneLoading.SceneReadinessBehaviour:ReleaseLifetime() (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneReadinessBehaviour.cs:48)
+Geurts.GameForge.SceneLoading.SceneReadinessBehaviour:OnDisable() (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Runtime/SceneReadinessBehaviour.cs:35)
+UnityEngine.Behaviour:set_enabled(Boolean)
+Geurts.GameForge.SceneLoading.Tests.<ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime>d__10:MoveNext() (at C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/Packages/com.geurts.gameforge.sceneloading/Tests/Editor/SceneReadinessBehaviourTests.cs:109)
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder:Start(<ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime>d__10&)
+Geurts.GameForge.SceneLoading.Tests.SceneReadinessBehaviourTests:ThrowingCancellationCallbacksCannotPreventAFreshEnableLifetime()
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions()
+
+Saving results to: C:/Users/david/AppData/LocalLow/DefaultCompany/UNITY_TEST_GeurtsGameForge\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

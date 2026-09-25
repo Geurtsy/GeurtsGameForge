@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="16" result="Passed" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.6509023">
+  <test-suite type="TestSuite" id="1000" name="UNITY_TEST_GeurtsGameForge" fullname="UNITY_TEST_GeurtsGameForge" runstate="Runnable" testcasecount="299" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.650902" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1359" name="Geurts.GameForge.SceneLoading.Editor.Tests.dll" fullname="C:/Users/david/.codex/worktrees/73ff/GeurtsGameForge/UNITY_TEST_GeurtsGameForge/Library/ScriptAssemblies/Geurts.GameForge.SceneLoading.Editor.Tests.dll" runstate="Runnable" testcasecount="80" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.641775" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="24588" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1360" name="Geurts" fullname="Geurts" runstate="Runnable" testcasecount="80" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.640744" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1361" name="GameForge" fullname="Geurts.GameForge" runstate="Runnable" testcasecount="80" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.640081" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1362" name="SceneLoading" fullname="Geurts.GameForge.SceneLoading" runstate="Runnable" testcasecount="80" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.639470" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1363" name="Tests" fullname="Geurts.GameForge.SceneLoading.Tests" runstate="Runnable" testcasecount="80" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.638799" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1269" name="SceneLoadingAuthoringTests" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.637237" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1286" name="ClosingAndReopeningTheWindowRetainsUnsavedNestedAuthoring" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.ClosingAndReopeningTheWindowRetainsUnsavedNestedAuthoring" methodname="ClosingAndReopeningTheWindowRetainsUnsavedNestedAuthoring" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="2135932653" result="Passed" start-time="2026-09-24 08:31:30Z" end-time="2026-09-24 08:31:31Z" duration="0.359363" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1285" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.079347" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1279" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently(-0.01f,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently(-0.01f,True)" methodname="FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="928610281" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.015110" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1280" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently(0.0f,False)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently(0.0f,False)" methodname="FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1153875918" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.012204" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1281" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently(0.2f,False)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently(0.2f,False)" methodname="FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1103120850" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.011238" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1282" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently(float.NaN,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently(float.NaN,True)" methodname="FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1897656640" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.010901" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1283" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently(float.PositiveInfinity,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently(float.PositiveInfinity,True)" methodname="FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1372301144" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.012991" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1284" name="FadeAndLoadingDelayRejectInvalidDurationsIndependently(float.NegativeInfinity,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FadeAndLoadingDelayRejectInvalidDurationsIndependently(float.NegativeInfinity,True)" methodname="FadeAndLoadingDelayRejectInvalidDurationsIndependently" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="318548386" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.011984" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1287" name="FreshWindowRecoversSessionDraftWithItsBaselineAndNoExistingView" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.FreshWindowRecoversSessionDraftWithItsBaselineAndNoExistingView" methodname="FreshWindowRecoversSessionDraftWithItsBaselineAndNoExistingView" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="280042497" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.077964" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1278" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.108918" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1270" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(0.0f,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(0.0f,True)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="787661784" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.013396" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1271" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(0.09f,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(0.09f,True)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="759172032" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.012423" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1272" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(0.1f,False)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(0.1f,False)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="793978392" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.012685" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1273" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(86400.0f,False)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(86400.0f,False)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1962694410" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.010693" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1274" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(86401.0f,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(86401.0f,True)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1581016160" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.013352" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1275" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(float.NaN,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(float.NaN,True)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="2135215774" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.011293" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1276" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(float.PositiveInfinity,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(float.PositiveInfinity,True)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="862609982" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.013714" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1277" name="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(float.NegativeInfinity,True)" fullname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests.TimeoutValidationAcceptsOnlyTheSupportedFiniteRange(float.NegativeInfinity,True)" methodname="TimeoutValidationAcceptsOnlyTheSupportedFiniteRange" classname="Geurts.GameForge.SceneLoading.Tests.SceneLoadingAuthoringTests" runstate="Runnable" seed="1362678841" result="Passed" start-time="2026-09-24 08:31:31Z" end-time="2026-09-24 08:31:31Z" duration="0.018265" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Saving results to: C:/Users/david/AppData/LocalLow/DefaultCompany/UNITY_TEST_GeurtsGameForge\TestResults.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,213 @@
+{
+    "mode": "StopDuringBootstrap",
+    "evidence": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneLoadingPlayValidation\\20260925-090126-d98b15c0\\case-38-StopDuringBootstrap-options-1",
+    "failure": "",
+    "options": 1,
+    "repeat": 0,
+    "appliedOptions": 1,
+    "restoredOptions": 1,
+    "passed": true,
+    "restored": true,
+    "bootstrapCancellationObserved": true,
+    "optionsEnabled": true,
+    "appliedOptionsEnabled": true,
+    "restoredOptionsEnabled": true,
+    "runtime": {
+        "bootstrapReadinessEntered": true,
+        "bootstrapCancellationObserved": true,
+        "bootstrapReady": false,
+        "serviceAvailable": false,
+        "startupPending": true,
+        "earlyGameplayCallbacks": 0,
+        "earlyGameplayDeserializationAfterSubsystem": 0,
+        "serviceDescription": "Scene loading is stopped. Enable the brick and enter Play through bootstrap.",
+        "startupError": "",
+        "events": [
+            "2026-09-25T09:03:51.0042697Z\tSubsystemRegistration\t\t",
+            "2026-09-25T09:03:51.0120633Z\tBeforeSceneLoad\t\tAssets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "2026-09-25T09:03:51.0754766Z\tAwake\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity; value=bootstrap disk",
+            "2026-09-25T09:03:51.0754766Z\tOnEnable\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity; value=bootstrap disk",
+            "2026-09-25T09:03:51.3105036Z\tStart\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity; value=bootstrap disk",
+            "2026-09-25T09:03:51.3273273Z\tBootstrapReadinessEnter\tBootstrapPrimary\tvalue=bootstrap disk",
+            "2026-09-25T09:03:51.3374973Z\tBootstrapReadinessCancelled\tBootstrapPrimary\t"
+        ],
+        "gameplayAwakeIds": [],
+        "beforeSceneLoad": [
+            {
+                "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+                "name": "Bootstrap",
+                "fixtureId": "",
+                "loaded": false,
+                "active": true,
+                "dirty": false,
+                "roots": []
+            }
+        ],
+        "atBootstrapReadiness": [
+            {
+                "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+                "name": "Bootstrap",
+                "fixtureId": "BootstrapPrimary",
+                "loaded": true,
+                "active": true,
+                "dirty": false,
+                "roots": [
+                    "BootstrapPrimary",
+                    "BootstrapInactive"
+                ]
+            }
+        ],
+        "beforeBootstrapReadinessReturns": [],
+        "currentScenes": [
+            {
+                "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+                "name": "Bootstrap",
+                "fixtureId": "BootstrapPrimary",
+                "loaded": true,
+                "active": true,
+                "dirty": false,
+                "roots": [
+                    "BootstrapPrimary",
+                    "BootstrapInactive"
+                ]
+            }
+        ],
+        "currentMarkers": [
+            {
+                "id": "BootstrapInactive",
+                "value": "bootstrap disk inactive",
+                "peerId": "BootstrapPrimary",
+                "rootName": "BootstrapInactive",
+                "sceneIndex": 0,
+                "active": false,
+                "position": {
+                    "x": 21.0,
+                    "y": 22.0,
+                    "z": 23.0
+                }
+            },
+            {
+                "id": "BootstrapPrimary",
+                "value": "bootstrap disk",
+                "peerId": "BootstrapInactive",
+                "rootName": "BootstrapPrimary",
+                "sceneIndex": 0,
+                "active": true,
+                "position": {
+                    "x": 20.0,
+                    "y": 21.0,
+                    "z": 22.0
+                }
+            }
+        ]
+    },
+    "checks": [
+        {
+            "name": "Native restoration preserves ordered paths, dirty/loaded/active state, roots, values, transforms and references",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Saved.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Saved.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Clean.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Clean.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/PlayerStarting.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/PlayerStarting.unity",
+            "passed": true
+        },
+        {
+            "name": "Scene settings unchanged during Play",
+            "passed": true
+        },
+        {
+            "name": "Unrelated ProjectSettings unchanged",
+            "passed": true
+        },
+        {
+            "name": "Actual Enter Play Mode options retained: requested=1/enabled=True, applied=1/enabled=True, restored=1/enabled=True",
+            "passed": true
+        },
+        {
+            "name": "Original playModeStartScene restored",
+            "passed": true
+        },
+        {
+            "name": "Temporary Play copy files and folders returned to their exact pre-case path set",
+            "passed": true
+        },
+        {
+            "name": "Production Play journal removed",
+            "passed": true
+        },
+        {
+            "name": "Production Play SessionState cleared",
+            "passed": true
+        },
+        {
+            "name": "Production Editor scene bridges released",
+            "passed": true
+        },
+        {
+            "name": "Actual Play entered with probe evidence",
+            "passed": true
+        },
+        {
+            "name": "BeforeSceneLoad contains exactly the bootstrap entry, before native activation completes",
+            "passed": true
+        },
+        {
+            "name": "Only bootstrap loaded at readiness entry",
+            "passed": true
+        },
+        {
+            "name": "No gameplay Awake/OnEnable/Start before BootstrapReady",
+            "passed": true
+        },
+        {
+            "name": "No gameplay deserialization observed after subsystem registration before bootstrap readiness",
+            "passed": true
+        },
+        {
+            "name": "Stop interrupted bootstrap before gameplay or readiness completion",
+            "passed": true
+        },
+        {
+            "name": "Stopping Play canceled the running bootstrap readiness hook",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,148 @@
+{
+    "stage": "assets",
+    "unityVersion": "6000.3.24f1",
+    "utc": "2026-09-25T08:42:05.7205099Z",
+    "importPath": "",
+    "error": "",
+    "undoFileObservation": "Native Undo destroyed the serialized objects but retained asset containers on disk. No custom deletion was performed; native Redo restoration was tested.",
+    "passed": true,
+    "alreadyImported": false,
+    "retainedAssetPaths": [
+        "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 2.asset",
+        "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 2.asset"
+    ],
+    "undoneAssetPaths": [
+        "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset",
+        "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset"
+    ],
+    "resourceKeys": [
+        "GeurtsSceneLoadingSamples/ParticleBurst 2",
+        "GeurtsSceneLoadingSamples/StageCard 2"
+    ],
+    "undoRetainedFiles": [
+        "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset",
+        "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset"
+    ],
+    "checks": [
+        {
+            "name": "First invocation created exactly two assets",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 2.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 2.asset",
+            "passed": true
+        },
+        {
+            "name": "First invocation created transition and screen types",
+            "details": "Geurts.GameForge.SceneLoading.Samples.ParticleBurstTransition; Geurts.GameForge.SceneLoading.Samples.StageCardLoadingScreen",
+            "passed": true
+        },
+        {
+            "name": "First invocation Resources resolves GeurtsSceneLoadingSamples/ParticleBurst 2",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 2.asset",
+            "passed": true
+        },
+        {
+            "name": "First invocation Resources resolves GeurtsSceneLoadingSamples/StageCard 2",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 2.asset",
+            "passed": true
+        },
+        {
+            "name": "Second invocation created exactly two assets",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Second invocation created transition and screen types",
+            "details": "Geurts.GameForge.SceneLoading.Samples.ParticleBurstTransition; Geurts.GameForge.SceneLoading.Samples.StageCardLoadingScreen",
+            "passed": true
+        },
+        {
+            "name": "Second invocation Resources resolves GeurtsSceneLoadingSamples/ParticleBurst 3",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Second invocation Resources resolves GeurtsSceneLoadingSamples/StageCard 3",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Repeated creation used distinct paths",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 2.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 2.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Preexisting sample assets preserved",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard.asset",
+            "passed": true
+        },
+        {
+            "name": "Creation preserved open scenes and project settings",
+            "details": "Compared before and after both menu actions.",
+            "passed": true
+        },
+        {
+            "name": "Undo removed the second created pair from AssetDatabase",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Undo removed serialized objects from the second created pair",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Undo preserved the first created pair",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 2.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 2.asset",
+            "passed": true
+        },
+        {
+            "name": "Undo preserved open scenes and project settings",
+            "details": "Compared scene and project state after actual Undo.PerformUndo.",
+            "passed": true
+        },
+        {
+            "name": "Redo created exactly two assets",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Redo created transition and screen types",
+            "details": "Geurts.GameForge.SceneLoading.Samples.ParticleBurstTransition; Geurts.GameForge.SceneLoading.Samples.StageCardLoadingScreen",
+            "passed": true
+        },
+        {
+            "name": "Redo Resources resolves GeurtsSceneLoadingSamples/ParticleBurst 3",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Redo Resources resolves GeurtsSceneLoadingSamples/StageCard 3",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Redo restored the original serialized sample configuration",
+            "details": "Compared full EditorJsonUtility serialization, including names and configurable presentation fields.",
+            "passed": true
+        },
+        {
+            "name": "Redo preserved open scenes and project settings",
+            "details": "Compared scene and project state after actual Undo.PerformRedo.",
+            "passed": true
+        },
+        {
+            "name": "Final Undo removed the second pair again",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 3.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 3.asset",
+            "passed": true
+        },
+        {
+            "name": "Final Undo retained the first usable Resources pair",
+            "details": "Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/ParticleBurst 2.asset; Assets/_Project/Settings/Resources/GeurtsSceneLoadingSamples/StageCard 2.asset",
+            "passed": true
+        },
+        {
+            "name": "Final Undo preserved open scenes and project settings",
+            "details": "First created pair remains available for runtime presentation smoke.",
+            "passed": true
+        }
+    ]
+}

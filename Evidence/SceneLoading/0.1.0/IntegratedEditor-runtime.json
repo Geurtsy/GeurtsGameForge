@@ -1,0 +1,32 @@
+{
+    "unity": "6000.3.24f1",
+    "player": false,
+    "passed": true,
+    "checks": [
+        "Starting group selected its designated main scene.",
+        "Bootstrap remains loaded.",
+        "One real Quantum Console survives group startup.",
+        "One EventSystem survives group startup.",
+        "Silent additive load retains active scene.",
+        "Silent unload retains other gameplay.",
+        "Main-scene override created the imported particle transition.",
+        "Outgoing group unloaded before replacement setup.",
+        "Loading suspends configured gameplay input while UI stays enabled.",
+        "Main-scene override created the imported custom loading screen.",
+        "The existing console opens during loading without restoring gameplay input.",
+        "Loading screen waits for actual setup completion.",
+        "Completed custom presentation releases its sample-owned visuals.",
+        "Loading completion preserves the console's input suspension.",
+        "Closing the console restores gameplay only after both owners release it.",
+        "Readiness failure enters a visible error state.",
+        "Failure drains and cleans partial scenes before Retry.",
+        "The console remains above the error surface with shared input ownership.",
+        "Retry re-runs the failed destination successfully.",
+        "Safe destination restores the configured group and main scene.",
+        "Disable withdraws runtime access immediately.",
+        "Re-enable resumes existing bootstrap and active gameplay.",
+        "Disable/re-enable creates no competing console.",
+        "Recovery and lifecycle changes leave no input suspension behind."
+    ],
+    "failures": []
+}

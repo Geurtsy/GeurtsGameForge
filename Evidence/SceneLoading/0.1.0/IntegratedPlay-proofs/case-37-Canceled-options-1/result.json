@@ -1,0 +1,115 @@
+{
+    "mode": "Canceled",
+    "evidence": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneLoadingPlayValidation\\20260925-090126-d98b15c0\\case-37-Canceled-options-1",
+    "failure": "",
+    "options": 1,
+    "repeat": 0,
+    "appliedOptions": 1,
+    "restoredOptions": 1,
+    "passed": true,
+    "restored": true,
+    "bootstrapCancellationObserved": false,
+    "optionsEnabled": true,
+    "appliedOptionsEnabled": true,
+    "restoredOptionsEnabled": true,
+    "runtime": {
+        "bootstrapReadinessEntered": false,
+        "bootstrapCancellationObserved": false,
+        "bootstrapReady": false,
+        "serviceAvailable": false,
+        "startupPending": false,
+        "earlyGameplayCallbacks": 0,
+        "earlyGameplayDeserializationAfterSubsystem": 0,
+        "serviceDescription": "",
+        "startupError": "",
+        "events": [],
+        "gameplayAwakeIds": [],
+        "beforeSceneLoad": [],
+        "atBootstrapReadiness": [],
+        "beforeBootstrapReadinessReturns": [],
+        "currentScenes": [],
+        "currentMarkers": []
+    },
+    "checks": [
+        {
+            "name": "Native restoration preserves ordered paths, dirty/loaded/active state, roots, values, transforms and references",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Saved.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Saved.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Clean.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Clean.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Bootstrap.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/Bootstrap.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/PlayerStarting.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-37/PlayerStarting.unity",
+            "passed": true
+        },
+        {
+            "name": "Scene settings unchanged during Play",
+            "passed": true
+        },
+        {
+            "name": "Unrelated ProjectSettings unchanged",
+            "passed": true
+        },
+        {
+            "name": "Actual Enter Play Mode options retained: requested=1/enabled=True, applied=1/enabled=True, restored=1/enabled=True",
+            "passed": true
+        },
+        {
+            "name": "Original playModeStartScene restored",
+            "passed": true
+        },
+        {
+            "name": "Temporary Play copy files and folders returned to their exact pre-case path set",
+            "passed": true
+        },
+        {
+            "name": "Production Play journal removed",
+            "passed": true
+        },
+        {
+            "name": "Production Play SessionState cleared",
+            "passed": true
+        },
+        {
+            "name": "Production Editor scene bridges released",
+            "passed": true
+        },
+        {
+            "name": "Canceled entry never reached Play",
+            "passed": true
+        }
+    ]
+}

@@ -2,10 +2,11 @@
 
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
-- [God 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings, shared contracts and the shared Editor theme.
+- [God 0.10.0](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings, shared startup/input contracts and the shared Editor theme.
+- [Scene Loading and Bootstrap 0.1.1](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading) — bootstrap-first Editor Play, persistent bootstrap, scene groups, transitions, loading screens, readiness, recovery and framework-independent multiplayer contracts; requires God 0.10.0 or newer.
 - [Documentation companion 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — optional Unity Editor documentation integration, independently installable without God.
-- [Diagnostics 0.5.0](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation, requiring God 0.9.0 or newer.
-- [Authoritative documentation 0.19.0 and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
+- [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation, requiring God 0.9.0 or newer.
+- [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
 
 ## Install God first
 
@@ -20,6 +21,8 @@ Open **Tools → Geurts Game Forge → Game Forge God**. God runs without Docume
 Use **Build Forge** for the five-step setup checklist, including primary Game Design Document import. The dashboard retains the setup readiness checks, optional documentation controls and idle/working furnace animation. Install Diagnostics from the catalogue when needed. These packages require separately licensed tools; the Git repositories do not distribute those commercial assets.
 
 The `#main` URL follows the standalone repository's main branch during update checks. Catalogue-managed releases use the exact immutable source in the authoritative catalogue.
+
+Install Scene Loading and Bootstrap from its catalogue card after God 0.10.0 or newer. The package source lives only in its standalone repository; this integration repository retains its [validation evidence and release record](Evidence/SceneLoading/0.1.1/Release.md). A catalogue release does not upgrade an existing Unity project by itself. The integration project's committed package pins and the live Editor remain unchanged by this release.
 
 ## Existing God installations
 
@@ -43,6 +46,8 @@ The authoritative [Editor UI Theme Technique](https://github.com/Geurtsy/GeurtsG
 
 `Tools/RunUnityValidation.ps1` runs an explicitly selected isolated Unity project. `Tools/Validation` contains the validation observers. The standalone package carries its own Editor test suite.
 
+For Scene Loading source validation, place standalone `com.geurts.gameforge.god` and `com.geurts.gameforge.sceneloading` clones beside this repository. `SceneLoadingValidation.Install` uses those sibling sources through Unity Package Manager and requires `SceneLoadingValidation.marker` in the isolated project. Never run these fixtures in the live project.
+
 `Tools/CreateTestPackages.py --output <fresh-directory> --god-source <standalone-god-root> --diagnostics-source <standalone-diagnostics-root>` creates private historical integration fixtures. These test versions and archives are not public releases. `GitInstallValidation` instead checks the pinned standalone God 0.6.4, Documentation 0.8.1 and Diagnostics 0.4.2 releases in a marked isolated project.
 
 The [Evidence](Evidence) directory retains historical validation records, including the original [Build Forge](Evidence/BuildForge.md), [untitled-scene preservation](Evidence/BuildForgeUntitledScene.md) and [Diagnostics](Evidence/Diagnostics.md) checks. Those records describe their stated versions and paths at the time; they are not rewritten by the repository move.
@@ -53,4 +58,4 @@ God 0.7.1 makes [Game Design Context the fifth Build Forge step](Evidence/BuildF
 
 ## Existing work and scope
 
-Settings System, Scene Loading and Bootstrap, Save and Load, Audio, User Interface Foundations, and Object Pooling remain planned bricks in the authoritative catalogue. Game Forge Intelligence is maintained separately.
+Settings System, Save and Load, Audio, User Interface Foundations, and Object Pooling remain planned bricks in the authoritative catalogue. Scene Loading and Bootstrap is maintained in its standalone repository. Game Forge Intelligence is maintained separately.
