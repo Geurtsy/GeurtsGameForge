@@ -28,6 +28,10 @@ public static class SceneLoadingSmokeValidation
         try
         {
             Prepare();
+            // Exercise the production open-scene group route; player startup remains a separate build path.
+            EditorSceneManager.OpenScene(Root + "/A.unity", OpenSceneMode.Additive);
+            Scene main = EditorSceneManager.OpenScene(Root + "/B.unity", OpenSceneMode.Additive);
+            if (SceneManager.GetActiveScene() != main) SceneManager.SetActiveScene(main);
             SessionState.SetBool(Running, true);
             SessionState.SetString("SceneLoadingSmoke.Result", "");
             EditorApplication.isPlaying = true;

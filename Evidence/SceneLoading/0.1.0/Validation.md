@@ -1,5 +1,7 @@
 # Scene Loading and Bootstrap 0.1.0 validation checkpoint
 
+Historical checkpoint. See [integrated validation](IntegratedValidation.md) for the subsequent approved Editor Play implementation and current results; pending decisions below describe this earlier checkpoint only.
+
 Status: **unreleased; production Editor Play integration is not complete**.
 
 This is isolated development evidence, not approval to merge, publish or install into a live project. The coordinated God source is 0.10.0, also unreleased. No concrete network adapter is supplied or validated.

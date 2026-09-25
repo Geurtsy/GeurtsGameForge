@@ -1,0 +1,472 @@
+{
+    "mode": "Active",
+    "evidence": "C:\\Users\\david\\.codex\\worktrees\\73ff\\GeurtsGameForge\\UNITY_TEST_GeurtsGameForge\\Library\\SceneLoadingPlayValidation\\20260925-090126-d98b15c0\\case-07-Active-options-1",
+    "failure": "",
+    "options": 1,
+    "repeat": 1,
+    "appliedOptions": 1,
+    "restoredOptions": 1,
+    "passed": true,
+    "restored": true,
+    "bootstrapCancellationObserved": false,
+    "optionsEnabled": true,
+    "appliedOptionsEnabled": true,
+    "restoredOptionsEnabled": true,
+    "runtime": {
+        "bootstrapReadinessEntered": true,
+        "bootstrapCancellationObserved": false,
+        "bootstrapReady": true,
+        "serviceAvailable": true,
+        "startupPending": false,
+        "earlyGameplayCallbacks": 0,
+        "earlyGameplayDeserializationAfterSubsystem": 0,
+        "serviceDescription": "Bootstrap ready. Scene operation complete.",
+        "startupError": "",
+        "events": [
+            "2026-09-25T09:01:44.6753766Z\tSubsystemRegistration\t\t",
+            "2026-09-25T09:01:44.6826672Z\tBeforeSceneLoad\t\tAssets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+            "2026-09-25T09:01:44.7424786Z\tAwake\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity; value=UNSAVED bootstrap scene",
+            "2026-09-25T09:01:44.7424786Z\tOnEnable\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity; value=UNSAVED bootstrap scene",
+            "2026-09-25T09:01:44.9714033Z\tStart\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity; value=UNSAVED bootstrap scene",
+            "2026-09-25T09:01:44.9802886Z\tBootstrapReadinessEnter\tBootstrapPrimary\tvalue=UNSAVED bootstrap scene",
+            "2026-09-25T09:01:44.9818037Z\tBootstrapReadinessReturn\tBootstrapPrimary\t",
+            "2026-09-25T09:01:44.9853278Z\tAwake\tSavedPrimary\tbootstrapReady=True; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-0.unity; value=UNSAVED saved scene",
+            "2026-09-25T09:01:44.9853278Z\tOnEnable\tSavedPrimary\tbootstrapReady=True; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-0.unity; value=UNSAVED saved scene",
+            "2026-09-25T09:01:44.9853278Z\tStart\tSavedPrimary\tbootstrapReady=True; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-0.unity; value=UNSAVED saved scene",
+            "2026-09-25T09:01:44.9868399Z\tAwake\tCleanPrimary\tbootstrapReady=True; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity; value=clean saved",
+            "2026-09-25T09:01:44.9868399Z\tOnEnable\tCleanPrimary\tbootstrapReady=True; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity; value=clean saved",
+            "2026-09-25T09:01:44.9868399Z\tStart\tCleanPrimary\tbootstrapReady=True; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity; value=clean saved",
+            "2026-09-25T09:01:44.9883595Z\tAwake\tUntitledAPrimary\tbootstrapReady=True; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-4.unity; value=UNSAVED untitled A",
+            "2026-09-25T09:01:44.9883595Z\tOnEnable\tUntitledAPrimary\tbootstrapReady=True; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-4.unity; value=UNSAVED untitled A",
+            "2026-09-25T09:01:44.9883595Z\tStart\tUntitledAPrimary\tbootstrapReady=True; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-4.unity; value=UNSAVED untitled A",
+            "2026-09-25T09:01:44.9888670Z\tGameplayReadiness\tSavedPrimary\tAssets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-0.unity",
+            "2026-09-25T09:01:44.9888670Z\tGameplayReadiness\tCleanPrimary\tAssets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity",
+            "2026-09-25T09:01:44.9888670Z\tGameplayReadiness\tUntitledAPrimary\tAssets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-4.unity"
+        ],
+        "gameplayAwakeIds": [
+            "SavedPrimary",
+            "CleanPrimary",
+            "UntitledAPrimary"
+        ],
+        "beforeSceneLoad": [
+            {
+                "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+                "name": "Scene-3",
+                "fixtureId": "",
+                "loaded": false,
+                "active": true,
+                "dirty": false,
+                "roots": []
+            }
+        ],
+        "atBootstrapReadiness": [
+            {
+                "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+                "name": "Scene-3",
+                "fixtureId": "BootstrapPrimary",
+                "loaded": true,
+                "active": true,
+                "dirty": false,
+                "roots": [
+                    "BootstrapPrimary",
+                    "BootstrapInactive"
+                ]
+            }
+        ],
+        "beforeBootstrapReadinessReturns": [
+            {
+                "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+                "name": "Scene-3",
+                "fixtureId": "BootstrapPrimary",
+                "loaded": true,
+                "active": true,
+                "dirty": false,
+                "roots": [
+                    "BootstrapPrimary",
+                    "BootstrapInactive"
+                ]
+            }
+        ],
+        "currentScenes": [
+            {
+                "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-0.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Saved.unity",
+                "name": "Scene-0",
+                "fixtureId": "SavedPrimary",
+                "loaded": true,
+                "active": false,
+                "dirty": false,
+                "roots": [
+                    "SavedPrimary",
+                    "SavedInactive"
+                ]
+            },
+            {
+                "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity",
+                "name": "Clean",
+                "fixtureId": "CleanPrimary",
+                "loaded": true,
+                "active": false,
+                "dirty": false,
+                "roots": [
+                    "CleanPrimary",
+                    "CleanInactive"
+                ]
+            },
+            {
+                "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+                "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+                "name": "Scene-3",
+                "fixtureId": "BootstrapPrimary",
+                "loaded": true,
+                "active": true,
+                "dirty": false,
+                "roots": [
+                    "BootstrapPrimary",
+                    "BootstrapInactive"
+                ]
+            },
+            {
+                "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-4.unity",
+                "logicalPath": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-4.unity",
+                "name": "Scene-4",
+                "fixtureId": "UntitledAPrimary",
+                "loaded": true,
+                "active": false,
+                "dirty": false,
+                "roots": [
+                    "UntitledAPrimary",
+                    "UntitledAInactive"
+                ]
+            }
+        ],
+        "currentMarkers": [
+            {
+                "id": "BootstrapInactive",
+                "value": "bootstrap disk inactive",
+                "peerId": "BootstrapPrimary",
+                "rootName": "BootstrapInactive",
+                "sceneIndex": 2,
+                "active": false,
+                "position": {
+                    "x": 21.0,
+                    "y": 22.0,
+                    "z": 23.0
+                }
+            },
+            {
+                "id": "BootstrapPrimary",
+                "value": "UNSAVED bootstrap scene",
+                "peerId": "BootstrapInactive",
+                "rootName": "BootstrapPrimary",
+                "sceneIndex": 2,
+                "active": true,
+                "position": {
+                    "x": 20.0,
+                    "y": 21.0,
+                    "z": 22.0
+                }
+            },
+            {
+                "id": "CleanInactive",
+                "value": "clean saved inactive",
+                "peerId": "CleanPrimary",
+                "rootName": "CleanInactive",
+                "sceneIndex": 1,
+                "active": false,
+                "position": {
+                    "x": 11.0,
+                    "y": 12.0,
+                    "z": 13.0
+                }
+            },
+            {
+                "id": "CleanPrimary",
+                "value": "clean saved",
+                "peerId": "CleanInactive",
+                "rootName": "CleanPrimary",
+                "sceneIndex": 1,
+                "active": true,
+                "position": {
+                    "x": 10.0,
+                    "y": 11.0,
+                    "z": 12.0
+                }
+            },
+            {
+                "id": "SavedInactive",
+                "value": "saved disk inactive",
+                "peerId": "SavedPrimary",
+                "rootName": "SavedInactive",
+                "sceneIndex": 0,
+                "active": false,
+                "position": {
+                    "x": 2.0,
+                    "y": 3.0,
+                    "z": 4.0
+                }
+            },
+            {
+                "id": "SavedPrimary",
+                "value": "UNSAVED saved scene",
+                "peerId": "SavedInactive",
+                "rootName": "SavedPrimary",
+                "sceneIndex": 0,
+                "active": true,
+                "position": {
+                    "x": 7.0,
+                    "y": 8.0,
+                    "z": 9.0
+                }
+            },
+            {
+                "id": "UntitledAInactive",
+                "value": "UNSAVED untitled A inactive",
+                "peerId": "UntitledAPrimary",
+                "rootName": "UntitledAInactive",
+                "sceneIndex": 3,
+                "active": false,
+                "position": {
+                    "x": 41.0,
+                    "y": 42.0,
+                    "z": 43.0
+                }
+            },
+            {
+                "id": "UntitledAPrimary",
+                "value": "UNSAVED untitled A",
+                "peerId": "UntitledAInactive",
+                "rootName": "UntitledAPrimary",
+                "sceneIndex": 3,
+                "active": true,
+                "position": {
+                    "x": 40.0,
+                    "y": 41.0,
+                    "z": 42.0
+                }
+            }
+        ]
+    },
+    "checks": [
+        {
+            "name": "Native restoration preserves ordered paths, dirty/loaded/active state, roots, values, transforms and references",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Saved.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Saved.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Clean.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene bytes unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/PlayerStarting.unity",
+            "passed": true
+        },
+        {
+            "name": "Original scene timestamp unchanged: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/PlayerStarting.unity",
+            "passed": true
+        },
+        {
+            "name": "Scene settings unchanged during Play",
+            "passed": true
+        },
+        {
+            "name": "Unrelated ProjectSettings unchanged",
+            "passed": true
+        },
+        {
+            "name": "Actual Enter Play Mode options retained: requested=1/enabled=True, applied=1/enabled=True, restored=1/enabled=True",
+            "passed": true
+        },
+        {
+            "name": "Original playModeStartScene restored",
+            "passed": true
+        },
+        {
+            "name": "Temporary Play copy files and folders returned to their exact pre-case path set",
+            "passed": true
+        },
+        {
+            "name": "Production Play journal removed",
+            "passed": true
+        },
+        {
+            "name": "Production Play SessionState cleared",
+            "passed": true
+        },
+        {
+            "name": "Production Editor scene bridges released",
+            "passed": true
+        },
+        {
+            "name": "Actual Play entered with probe evidence",
+            "passed": true
+        },
+        {
+            "name": "BeforeSceneLoad contains exactly the bootstrap entry, before native activation completes",
+            "passed": true
+        },
+        {
+            "name": "Only bootstrap loaded at readiness entry",
+            "passed": true
+        },
+        {
+            "name": "No gameplay Awake/OnEnable/Start before BootstrapReady",
+            "passed": true
+        },
+        {
+            "name": "No gameplay deserialization observed after subsystem registration before bootstrap readiness",
+            "passed": true
+        },
+        {
+            "name": "Only bootstrap loaded when readiness hook returned",
+            "passed": true
+        },
+        {
+            "name": "Production startup completed without a host error",
+            "passed": true
+        },
+        {
+            "name": "Runtime order preserves loaded originals and appends an absent bootstrap",
+            "passed": true
+        },
+        {
+            "name": "Original unloaded scene never entered runtime: Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Unloaded.unity",
+            "passed": true
+        },
+        {
+            "name": "Unloaded fixture never ran gameplay callbacks or readiness",
+            "passed": true
+        },
+        {
+            "name": "Original active scene intent retained in Play",
+            "passed": true
+        },
+        {
+            "name": "Expected scene loaded: SavedPrimary",
+            "passed": true
+        },
+        {
+            "name": "Dirty/untitled copied and clean saved identity retained: SavedPrimary",
+            "passed": true
+        },
+        {
+            "name": "Original logical identity: SavedPrimary",
+            "passed": true
+        },
+        {
+            "name": "Expected scene loaded: CleanPrimary",
+            "passed": true
+        },
+        {
+            "name": "Dirty/untitled copied and clean saved identity retained: CleanPrimary",
+            "passed": true
+        },
+        {
+            "name": "Original logical identity: CleanPrimary",
+            "passed": true
+        },
+        {
+            "name": "Expected scene loaded: BootstrapPrimary",
+            "passed": true
+        },
+        {
+            "name": "Dirty/untitled copied and clean saved identity retained: BootstrapPrimary",
+            "passed": true
+        },
+        {
+            "name": "Original logical identity: BootstrapPrimary",
+            "passed": true
+        },
+        {
+            "name": "Expected scene loaded: UntitledAPrimary",
+            "passed": true
+        },
+        {
+            "name": "Dirty/untitled copied and clean saved identity retained: UntitledAPrimary",
+            "passed": true
+        },
+        {
+            "name": "Untitled runtime identities are unique",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: BootstrapInactive",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: BootstrapPrimary",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: CleanInactive",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: CleanPrimary",
+            "passed": true
+        },
+        {
+            "name": "Gameplay Awake executed exactly once: CleanPrimary",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: SavedInactive",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: SavedPrimary",
+            "passed": true
+        },
+        {
+            "name": "Gameplay Awake executed exactly once: SavedPrimary",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: UntitledAInactive",
+            "passed": true
+        },
+        {
+            "name": "Copied fixture values, active roots and references: UntitledAPrimary",
+            "passed": true
+        },
+        {
+            "name": "Gameplay Awake executed exactly once: UntitledAPrimary",
+            "passed": true
+        },
+        {
+            "name": "Editor intent overrides configured player starting destination",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,91 @@
+{
+    "bootstrapReadinessEntered": true,
+    "bootstrapCancellationObserved": false,
+    "bootstrapReady": false,
+    "serviceAvailable": true,
+    "startupPending": true,
+    "earlyGameplayCallbacks": 0,
+    "earlyGameplayDeserializationAfterSubsystem": 0,
+    "serviceDescription": "Bootstrap is preparing. ",
+    "startupError": "",
+    "events": [
+        "2026-09-25T09:03:51.0042697Z\tSubsystemRegistration\t\t",
+        "2026-09-25T09:03:51.0120633Z\tBeforeSceneLoad\t\tAssets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+        "2026-09-25T09:03:51.0754766Z\tAwake\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity; value=bootstrap disk",
+        "2026-09-25T09:03:51.0754766Z\tOnEnable\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity; value=bootstrap disk",
+        "2026-09-25T09:03:51.3105036Z\tStart\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity; value=bootstrap disk",
+        "2026-09-25T09:03:51.3273273Z\tBootstrapReadinessEnter\tBootstrapPrimary\tvalue=bootstrap disk"
+    ],
+    "gameplayAwakeIds": [],
+    "beforeSceneLoad": [
+        {
+            "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "name": "Bootstrap",
+            "fixtureId": "",
+            "loaded": false,
+            "active": true,
+            "dirty": false,
+            "roots": []
+        }
+    ],
+    "atBootstrapReadiness": [
+        {
+            "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "name": "Bootstrap",
+            "fixtureId": "BootstrapPrimary",
+            "loaded": true,
+            "active": true,
+            "dirty": false,
+            "roots": [
+                "BootstrapPrimary",
+                "BootstrapInactive"
+            ]
+        }
+    ],
+    "beforeBootstrapReadinessReturns": [],
+    "currentScenes": [
+        {
+            "path": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-38/Bootstrap.unity",
+            "name": "Bootstrap",
+            "fixtureId": "BootstrapPrimary",
+            "loaded": true,
+            "active": true,
+            "dirty": false,
+            "roots": [
+                "BootstrapPrimary",
+                "BootstrapInactive"
+            ]
+        }
+    ],
+    "currentMarkers": [
+        {
+            "id": "BootstrapInactive",
+            "value": "bootstrap disk inactive",
+            "peerId": "BootstrapPrimary",
+            "rootName": "BootstrapInactive",
+            "sceneIndex": 0,
+            "active": false,
+            "position": {
+                "x": 21.0,
+                "y": 22.0,
+                "z": 23.0
+            }
+        },
+        {
+            "id": "BootstrapPrimary",
+            "value": "bootstrap disk",
+            "peerId": "BootstrapInactive",
+            "rootName": "BootstrapPrimary",
+            "sceneIndex": 0,
+            "active": true,
+            "position": {
+                "x": 20.0,
+                "y": 21.0,
+                "z": 22.0
+            }
+        }
+    ]
+}

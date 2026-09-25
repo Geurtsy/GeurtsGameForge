@@ -1,0 +1,106 @@
+{
+    "bootstrapReadinessEntered": true,
+    "bootstrapCancellationObserved": false,
+    "bootstrapReady": false,
+    "serviceAvailable": true,
+    "startupPending": true,
+    "earlyGameplayCallbacks": 0,
+    "earlyGameplayDeserializationAfterSubsystem": 0,
+    "serviceDescription": "Bootstrap is preparing. ",
+    "startupError": "",
+    "events": [
+        "2026-09-25T09:01:44.6753766Z\tSubsystemRegistration\t\t",
+        "2026-09-25T09:01:44.6826672Z\tBeforeSceneLoad\t\tAssets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+        "2026-09-25T09:01:44.7424786Z\tAwake\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity; value=UNSAVED bootstrap scene",
+        "2026-09-25T09:01:44.7424786Z\tOnEnable\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity; value=UNSAVED bootstrap scene",
+        "2026-09-25T09:01:44.9714033Z\tStart\tBootstrapPrimary\tbootstrapReady=False; path=Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity; value=UNSAVED bootstrap scene",
+        "2026-09-25T09:01:44.9802886Z\tBootstrapReadinessEnter\tBootstrapPrimary\tvalue=UNSAVED bootstrap scene",
+        "2026-09-25T09:01:44.9818037Z\tBootstrapReadinessReturn\tBootstrapPrimary\t"
+    ],
+    "gameplayAwakeIds": [],
+    "beforeSceneLoad": [
+        {
+            "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+            "name": "Scene-3",
+            "fixtureId": "",
+            "loaded": false,
+            "active": true,
+            "dirty": false,
+            "roots": []
+        }
+    ],
+    "atBootstrapReadiness": [
+        {
+            "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+            "name": "Scene-3",
+            "fixtureId": "BootstrapPrimary",
+            "loaded": true,
+            "active": true,
+            "dirty": false,
+            "roots": [
+                "BootstrapPrimary",
+                "BootstrapInactive"
+            ]
+        }
+    ],
+    "beforeBootstrapReadinessReturns": [
+        {
+            "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+            "name": "Scene-3",
+            "fixtureId": "BootstrapPrimary",
+            "loaded": true,
+            "active": true,
+            "dirty": false,
+            "roots": [
+                "BootstrapPrimary",
+                "BootstrapInactive"
+            ]
+        }
+    ],
+    "currentScenes": [
+        {
+            "path": "Assets/_Generated/GeurtsSceneLoadingPlay/9573d7e42011415082030256c79e8a42/Scene-3.unity",
+            "logicalPath": "Assets/_Generated/SceneLoadingPlayValidation/20260925-090126-d98b15c0/Setup-06/Bootstrap.unity",
+            "name": "Scene-3",
+            "fixtureId": "BootstrapPrimary",
+            "loaded": true,
+            "active": true,
+            "dirty": false,
+            "roots": [
+                "BootstrapPrimary",
+                "BootstrapInactive"
+            ]
+        }
+    ],
+    "currentMarkers": [
+        {
+            "id": "BootstrapInactive",
+            "value": "bootstrap disk inactive",
+            "peerId": "BootstrapPrimary",
+            "rootName": "BootstrapInactive",
+            "sceneIndex": 0,
+            "active": false,
+            "position": {
+                "x": 21.0,
+                "y": 22.0,
+                "z": 23.0
+            }
+        },
+        {
+            "id": "BootstrapPrimary",
+            "value": "UNSAVED bootstrap scene",
+            "peerId": "BootstrapInactive",
+            "rootName": "BootstrapPrimary",
+            "sceneIndex": 0,
+            "active": true,
+            "position": {
+                "x": 20.0,
+                "y": 21.0,
+                "z": 22.0
+            }
+        }
+    ]
+}
