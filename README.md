@@ -3,7 +3,7 @@
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
 - [God 0.10.0](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings, shared startup/input contracts and the shared Editor theme.
-- [Scene Loading and Bootstrap 0.1.1](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading) — bootstrap-first Editor Play, persistent bootstrap, scene groups, transitions, loading screens, readiness, recovery and framework-independent multiplayer contracts; requires God 0.10.0 or newer.
+- [Scene Loading and Bootstrap 0.1.2](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading) — bootstrap-first Editor Play, persistent bootstrap, scene groups, scene-filtered authoring pickers, transitions, loading screens, readiness, recovery and framework-independent multiplayer contracts; requires God 0.10.0 or newer.
 - [Documentation companion 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — optional Unity Editor documentation integration, independently installable without God.
 - [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation, requiring God 0.9.0 or newer.
 - [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
@@ -23,6 +23,8 @@ Use **Build Forge** for the five-step setup checklist, including primary Game De
 The `#main` URL follows the standalone repository's main branch during update checks. Catalogue-managed releases use the exact immutable source in the authoritative catalogue.
 
 Install Scene Loading and Bootstrap from its catalogue card after God 0.10.0 or newer. The package source lives only in its standalone repository; this integration repository retains its [validation evidence and release record](Evidence/SceneLoading/0.1.1/Release.md). A catalogue release does not upgrade an existing Unity project by itself. The integration project's committed package pins and the live Editor remain unchanged by this release.
+
+Version 0.1.2 adds browse buttons filtered to `.unity` scenes for bootstrap, destination scene lists, main scenes and presentation overrides. Existing saved paths remain compatible. See the package's [focused authoring validation](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading/blob/v0.1.2/Documentation~/ScenePickerValidation.md).
 
 ## Existing God installations
 
