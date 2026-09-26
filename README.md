@@ -6,6 +6,7 @@ This repository contains the Forge integration test project, validation tools an
 - [Scene Loading and Bootstrap 0.1.4](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading) — bootstrap-first Editor Play, persistent bootstrap, scene groups, scene-filtered authoring pickers, transitions, loading screens, readiness, recovery and framework-independent multiplayer contracts; requires God 0.14.0 or newer.
 - [Documentation companion 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — optional Unity Editor documentation integration, independently installable without God.
 - [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation, requiring God 0.9.0 or newer.
+- [User Interface Foundations 0.1.2](https://github.com/Geurtsy/com.geurts.gameforge.userinterface): active preview; native input and visual validation remain pending.
 - [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
 
 ## Install God first
@@ -62,4 +63,6 @@ God 0.7.1 makes [Game Design Context the fifth Build Forge step](Evidence/BuildF
 
 ## Existing work and scope
 
-Settings System, Save and Load, Audio, User Interface Foundations, and Object Pooling remain planned bricks in the authoritative catalogue. Scene Loading and Bootstrap is maintained in its standalone repository. Game Forge Intelligence is maintained separately.
+User Interface Foundations is an active brick maintained in its [standalone repository](https://github.com/Geurtsy/com.geurts.gameforge.userinterface). Its 0.1.2 release is a preview, with native input and visual validation still pending.
+
+Settings System, Save and Load, Audio, and Object Pooling remain planned bricks in the authoritative catalogue. Scene Loading and Bootstrap is maintained in its standalone repository. Game Forge Intelligence is maintained separately.
