@@ -1,13 +1,15 @@
 # Geurts Game Forge
 
+**Guide version:** 0.1.0
+
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
 - [God 0.14.0](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings, shared startup/input contracts and the shared Editor theme.
 - [Scene Loading and Bootstrap 0.1.4](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading) — bootstrap-first Editor Play, persistent bootstrap, scene groups, scene-filtered authoring pickers, transitions, loading screens, readiness, recovery and framework-independent multiplayer contracts; requires God 0.14.0 or newer.
-- [Documentation companion 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.documentation) — optional Unity Editor documentation integration, independently installable without God.
+- [Commandments Companion 0.9.1](https://github.com/Geurtsy/com.geurts.gameforge.commandments) — optional Unity Editor documentation integration, independently installable without God.
 - [Diagnostics](https://github.com/Geurtsy/com.geurts.gameforge.diagnostics) — optional diagnostics implementation, requiring God 0.9.0 or newer.
 - [User Interface Foundations 0.1.2](https://github.com/Geurtsy/com.geurts.gameforge.userinterface): active preview; native input and visual validation remain pending.
-- [Authoritative documentation and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Documentation).
+- [Authoritative Commandments and release catalogue](https://github.com/Geurtsy/GeurtsGameForge_Commandments).
 
 ## Install God first
 
@@ -43,7 +45,7 @@ See the standalone [Getting Started guide](https://github.com/Geurtsy/com.geurts
 
 All existing and future Forge-owned Editor windows, setup pages, settings, custom inspectors and embedded panels use the dark sci-fi theme with green accents. Warnings remain yellow, errors and destructive emphasis remain red, and Developer Mode retains its warning and red outline. Runtime and player-facing game UI are outside this Editor standard.
 
-The authoritative [Editor UI Theme Technique](https://github.com/Geurtsy/GeurtsGameForge_Documentation/blob/main/GeurtsTechniques/GeurtsEditorUIThemeTechnique.md) is mandatory from a new brick's first Editor screen. God-dependent bricks reuse `ForgeEditorTheme` and its stylesheet; the independent companion uses a generated, parity-checked copy. See the coordinated [theme validation record](Evidence/GlobalEditorTheme090.md).
+The authoritative [Editor UI Theme Technique](https://github.com/Geurtsy/GeurtsGameForge_Commandments/blob/main/GeurtsTechniques/GeurtsEditorUIThemeTechnique.md) is mandatory from a new brick's first Editor screen. God-dependent bricks reuse `ForgeEditorTheme` and its stylesheet; the independent companion uses a generated, parity-checked copy. See the coordinated [theme validation record](Evidence/GlobalEditorTheme090.md).
 
 ## Integration and validation
 
@@ -66,3 +68,7 @@ God 0.7.1 makes [Game Design Context the fifth Build Forge step](Evidence/BuildF
 User Interface Foundations is an active brick maintained in its [standalone repository](https://github.com/Geurtsy/com.geurts.gameforge.userinterface). Its 0.1.2 release is a preview, with native input and visual validation still pending.
 
 Settings System, Save and Load, Audio, and Object Pooling remain planned bricks in the authoritative catalogue. Scene Loading and Bootstrap is maintained in its standalone repository. Game Forge Intelligence is maintained separately.
+
+## Commandments migration
+
+Read the [coordinated rename map and manual installation instructions](https://github.com/Geurtsy/GeurtsGameForge_Commandments/blob/main/Migrations/v0.39.0.md). Current content belongs in `GeurtsGameForgeCommandments/`. The Companion retains UPM identity `com.geurts.gameforge.documentation`, existing assembly identities and asset GUIDs. Old source URLs redirect. Review and reinstall user-owned Codex guides explicitly; do not modify the live Unity project or its `Docs/GameDesign/` during source release work. Historical evidence and fixtures record their original tested names and versions.
