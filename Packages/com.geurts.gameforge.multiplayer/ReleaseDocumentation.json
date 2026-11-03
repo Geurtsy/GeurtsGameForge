@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "com.geurts.gameforge.multiplayer",
+  "packageVersion": "0.3.0",
+  "previousVersion": "0.2.0",
+  "currentDocuments": [
+    "README.md",
+    "Documentation~/AIUsability.md",
+    "Documentation~/Integration.md"
+  ],
+  "historicalDocuments": [
+    "Documentation~/AIUsabilityValidation.json"
+  ],
+  "examples": [],
+  "integrationRecipes": []
+}

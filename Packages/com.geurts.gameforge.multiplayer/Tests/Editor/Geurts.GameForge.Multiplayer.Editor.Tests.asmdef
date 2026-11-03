@@ -1,0 +1,13 @@
+{
+  "name": "Geurts.GameForge.Multiplayer.Editor.Tests",
+  "references": [
+    "Geurts.GameForge.Multiplayer"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}
