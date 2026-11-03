@@ -8,7 +8,9 @@
     "Documentation~/AIUsability.md",
     "Documentation~/Integration.md"
   ],
-  "historicalDocuments": [],
+  "historicalDocuments": [
+    "Documentation~/AIUsabilityValidation.json"
+  ],
   "examples": [],
   "integrationRecipes": []
 }
