@@ -1,0 +1,48 @@
+// IMPORTANT: This script must comply with GeurtsGameForgeCommandments/GeurtsTechniques/GeurtsTechnicalTechnique.md and folder placement rules in GeurtsGameForgeCommandments/GeurtsTechniques/GeurtsFolderStructureTechnique.md.
+using System;
+using FishNet.Managing;
+using Sirenix.OdinInspector;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+namespace Geurts.GameForge.Multiplayer.FishNet
+{
+    /// <summary>Owns authored inactive transport references; God-managed defaults select their runtime use.</summary>
+    /// <remarks>Help: create templates through the Multiplayer window. Save mode, port and AppID through this module's God-managed defaults.</remarks>
+    [CreateAssetMenu(menuName = "Game Forge/Multiplayer/Network Configuration")]
+    public sealed class MultiplayerNetworkConfiguration : ScriptableObject
+    {
+        [ShowInInspector, FoldoutGroup("Help"), DisplayAsString]
+        private string Help => "Create inactive Local and Steam templates with Game Forge/Multiplayer/Create Network Configuration. Review and save mode, port, AppID and this asset's Resources key in Tools/Geurts Game Forge/Multiplayer. Local mode needs no AppID or Steam client. Native Steam requires an explicitly configured matching AppID and client context. Keep the manager in SCN_BigBang; disabling the module closes its connections.";
+        [FoldoutGroup("Templates"), BoxGroup("Templates/References"), AssetsOnly]
+        [Tooltip("Inactive Tugboat manager prefab with automatic persistence disabled.")]
+        public NetworkManager LocalTemplate;
+        [FoldoutGroup("Templates"), BoxGroup("Templates/References"), AssetsOnly]
+        [Tooltip("Inactive FishySteamworks manager prefab with P2P enabled and automatic persistence disabled.")]
+        public NetworkManager SteamTemplate;
+
+        /// <summary>Instantiates the selected inactive template into the retained bootstrap scene.</summary>
+        /// <returns>The activated, initialized manager owned by the caller.</returns>
+        public NetworkManager CreateManager(Scene ownershipScene, MultiplayerSettings settings, int maximumPlayers = 6)
+        {
+            if (maximumPlayers < 2 || maximumPlayers > 64) throw new ArgumentOutOfRangeException(nameof(maximumPlayers));
+            if (settings == null || settings.Validate().Length > 0) throw new InvalidOperationException(settings?.Validate() ?? "God-managed Multiplayer settings are required.");
+            NetworkManager template = settings.steamNetworking ? SteamTemplate : LocalTemplate;
+            if (!template || template.gameObject.activeSelf || !template.SpawnablePrefabs)
+                throw new InvalidOperationException("Configure an inactive Multiplayer manager template and its prefab collection first.");
+            if (!ownershipScene.IsValid() || !ownershipScene.isLoaded || ownershipScene.name != "SCN_BigBang")
+                throw new InvalidOperationException("Multiplayer requires the retained SCN_BigBang ownership scene.");
+            NetworkManager manager = Instantiate(template);
+            SceneManager.MoveGameObjectToScene(manager.gameObject, ownershipScene);
+            manager.gameObject.SetActive(true);
+            if (!manager.Initialized) { Destroy(manager.gameObject); throw new InvalidOperationException("Multiplayer manager initialization failed."); }
+            manager.TransportManager.Transport.SetMaximumClients(maximumPlayers);
+            if (!settings.steamNetworking)
+            {
+                manager.TransportManager.Transport.SetPort((ushort)settings.localPort);
+                manager.TransportManager.Transport.SetServerBindAddress("127.0.0.1", global::FishNet.Transporting.IPAddressType.IPv4);
+            }
+            return manager;
+        }
+    }
+}

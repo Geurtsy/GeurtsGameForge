@@ -1,0 +1,22 @@
+# Changelog
+
+## 0.3.0 — 2026-11-04 — Shared owner and reusable protocol candidate
+
+- Share the native session with Steam through God without a peer brick dependency.
+- Add generic session runtime and explicit operation/lane/size/direction contracts; manager and lobby capacities support 2–64 players.
+- Preserve Dreadvault gameplay authority in its own adapter. AppID-free tests and a second game protocol validate reuse; native acceptance remains separate.
+
+
+## 0.2.0 â€” 2026-11-03 â€” Steam multiplayer overhaul candidate
+
+- Added built-in FishNet/Tugboat and FishySteamworks wiring, inactive bootstrap-owned manager templates and explicit God-managed launch defaults.
+- Added GGF2 bounded framing, separate control/realtime/bulk lanes, pooled serialization, selective repair and bounded scheduling.
+- Added Steam lobby operations, membership checks, invitation callbacks and one native owner with reverse-order cleanup and a process attempt guard compatible with the installed Steam brick.
+- Added backend stop semantics and passive Editor setup through public configuration APIs.
+- Unpublished candidate: native Steam, combined-owner cooperation, full gameplay and comparative performance acceptance remain separate gates.
+
+## 0.1.0 â€” 2026-11-03
+
+- Add the Geurts Game Forge Multiplayer brick with a scoped service capability.
+- Add transport-neutral session snapshots for client-host integrations.
+- Add backend registration and lifecycle cleanup without taking ownership of a consuming project's network stack.
