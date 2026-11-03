@@ -33,13 +33,13 @@ Bulk work has a 32-message/256 KiB retained queue, 64 KiB/s token budget, at mos
 
 ## Native Steam lifetime
 
-`MultiplayerSteamSession` is the initializer, callback pump and shutdown owner when Multiplayer owns native Steam. It validates AppID and identity, rejects an existing native platform owner/legacy `SteamManager`, and shares the installed Steam brick's process attempt marker. Use a fresh process after a native attempt; the marker survives managed reload. Imports never initialize Steam.
+`MultiplayerSteamSession` borrows a matching registered native context, or reserves first and initializes a module-owned driver. It validates AppID and identity, rejects an unregistered legacy native owner/`SteamManager`, and uses the Steam brick's same process attempt marker only when initializing. Use a fresh process after a native attempt; the marker survives managed reload. Imports never initialize Steam.
 
 Register dependent lobby/connection owners with `Own`. Dependents close in reverse order before native shutdown. Explicit stop, application exit, Editor Play exit and assembly reload release owned resources. Failed initialization never shuts down an unacquired session. A failing dependent cannot prevent remaining cleanup.
 
 `MultiplayerSteamLobbies` supplies exact game/content discovery filters, create/join/leave, bounded requests, membership checks and invitation events. Pump its `Tick` while awaiting requests and pump the native owner once per frame. Transport identity and lobby membership are admission evidence, never permission for arbitrary commands.
 
-The installed standalone Steam brick 0.3.1 has **no supported shared networking lease**. Combined native ownership is explicitly blocked. Keep that brick in local development while Multiplayer owns native Steam. A coordinated Steam-owner release and native stop-order testing are required before combined support. Achievements, cloud and distribution remain outside this kit's networking scope.
+Shared ownership requires God 0.43.0 and optional Steam 0.4.0. Older Steam providers without a registered native context remain blocked. Managed stop-order and shared-pump tests need no AppID; real native cooperation still requires separate acceptance. Achievements, cloud and distribution remain owned by the optional Steam brick.
 
 ## Dreadvault
 
