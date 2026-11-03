@@ -103,6 +103,8 @@ namespace Geurts.GameForge.Multiplayer.FishNet
             private readonly Func<IDisposable> _acquireGuard;
             private IDisposable _guard;
             private bool _initialized, _disposed;
+            private uint _observedApplication;
+            private ulong _observedAccount;
             public ForgeNativeSessionContext Context { get; private set; }
             /// <summary>Captures passive SDK delegates without invoking native code.</summary>
             internal NativeSource(Func<uint> appId, Func<ulong> identity, Action pump, Action shutdown, Func<IDisposable> acquireGuard)
@@ -119,7 +121,10 @@ namespace Geurts.GameForge.Multiplayer.FishNet
             {
                 ulong identity = _identity();
                 if (identity == 0) throw new InvalidOperationException("Steam has no signed-in account identity.");
-                Context = new ForgeNativeSessionContext("steam", _appId().ToString(CultureInfo.InvariantCulture), identity.ToString(CultureInfo.InvariantCulture), true);
+                uint application = _appId();
+                if (Context != null && _observedApplication == application && _observedAccount == identity) return;
+                _observedApplication = application; _observedAccount = identity;
+                Context = new ForgeNativeSessionContext("steam", application.ToString(CultureInfo.InvariantCulture), identity.ToString(CultureInfo.InvariantCulture), true);
             }
             /// <summary>Pumps the native callback dispatcher once for all shared consumers.</summary>
             public void Pump() { if (_disposed) throw new ObjectDisposedException(nameof(NativeSource)); _pump(); Observe(); }
