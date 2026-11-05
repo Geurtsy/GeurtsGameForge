@@ -49,16 +49,16 @@
       "provider": "runtime",
       "operations": [],
       "validation": [
-        "historical_0_3_0_appid_free_managed_lifetime_protocol_and_loopback_tests_passed"
+        "historical_0_3_0_appid_free_managed_lifetime_protocol_and_loopback_tests_passed",
+        "current_0_3_2_unfiltered_compile_and_owning_editor_cases_passed"
       ]
     }
   ],
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.3f1",
-    "scope": "Unpublished 0.3.2 source candidate: bind existing LINQ operations explicitly to Enumerable to avoid unrelated Immutable extension overload binding in Unity netstandard2.1. No reference changes or diagnostic exclusions. Current unfiltered compilation and affected runtime tests are pending parent validation; prior 0.3.1 evidence is archived unchanged. Catalogue availability remains planned/unreleased.",
+    "scope": "0.3.2 source-only LINQ binding correction: four owner assemblies passed unfiltered level-4/warnings-as-errors compilation with no suppressions; eight owning Editor cases passed within a 42-case related game run. See matching source fingerprint and exact pins in the current validation record. Catalogue availability remains planned/unreleased.",
     "unverified": [
-      "Current 0.3.2 four-assembly unfiltered level-4 compilation and affected 42-case game/Multiplayer validation.",
       "Real native Steam initialization, shared ownership, lobby/invite/P2P, overlay, cross-device and distribution.",
       "Rendered Editor authoring at normal/narrow widths and display scaling.",
       "Real Steam initialization, both native owner orders, callback shutdown, P2P/lobby/invites, separate accounts/devices, overlay and distribution.",
