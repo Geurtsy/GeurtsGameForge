@@ -1,4 +1,4 @@
-# Multiplayer integration candidate 0.3.0
+# Multiplayer integration candidate 0.3.1
 
 This unpublished package includes its required Steam implementation and a local Tugboat mode. Local testing needs neither a Steam client nor an AppID. The catalogue remains planned/unavailable until release acceptance is complete.
 
@@ -14,6 +14,8 @@ Public API paths match setup:
 - `MultiplayerPreparation.Load()`, `ReadJson()` and `Save(draft, expectedJson)` read/save this owner's defaults.
 - `MultiplayerNetworkConfiguration.CreateManager(ownershipScene, settings)` activates the selected inactive template in retained `SCN_BigBang`. Automatic FishNet persistence is disabled before Awake.
 - `MultiplayerConnection` exposes `StartServer`, `StartHost`, `StartClient`, `Send`, `Disconnect`, events and idempotent `Dispose`.
+
+Obtain the retained owner with `ForgeBootstrap.RequireOwnershipScene()` instead of looking up a scene name. Scene Loading can preserve dirty Editor scenes in a temporary Play copy whose native scene name differs from its logical authored path. Manager creation retains the existing canonical `SCN_BigBang` contract and accepts another native name only for the exact loaded owner resolved by God. A scene merely named `Scene-0` is insufficient. No Scene Loading package dependency or alternate loader is introduced.
 
 `steamNetworking=false` selects loopback Tugboat. Native mode requires a nonzero matching `steamAppId`, logged-in Steam client and deliberately selected launch context. Failed Steam startup reports failure; it never silently changes transport. Templates contain references; launch mode, AppID and port belong to God-managed settings. Restart the module/session to apply changed defaults.
 
@@ -64,7 +66,7 @@ Release gates: separate Steam accounts/devices and deliberate AppID; native rout
 ```json
 {
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.0",
+  "packageVersion": "0.3.1",
   "dependencies": {
     "com.geurts.gameforge.god": "0.43.0",
     "com.firstgeargames.fishnet": "4.7.2",

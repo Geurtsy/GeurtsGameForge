@@ -4,11 +4,13 @@ Reusable client-host networking, bounded protocol lanes, local FishNet/Tugboat s
 
 Read [supported usage](Documentation~/AIUsability.md) and [integration and wire contracts](Documentation~/Integration.md). God is the only mandatory Forge brick. Games own admission, gameplay authority, serialization, save data and recovery policy. The optional Steam brick shares a native owner through God's vendor-neutral leases.
 
+Pass `ForgeBootstrap.RequireOwnershipScene()` when creating a manager or connection so Editor Play copies retain the correct bootstrap owner. Canonical `SCN_BigBang` compatibility remains supported; arbitrary renamed scenes are rejected.
+
 <!-- GEURTS-RELEASE-CONTEXT:BEGIN -->
 ```json
 {
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.0",
+  "packageVersion": "0.3.1",
   "dependencies": {
     "com.geurts.gameforge.god": "0.43.0",
     "com.firstgeargames.fishnet": "4.7.2",

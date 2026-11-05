@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 — 2026-11-05 — Retained Editor bootstrap ownership
+
+- Accept the exact retained bootstrap scene resolved by God when Scene Loading uses a renamed Editor Play copy.
+- Preserve the canonical SCN_BigBang API contract; unrelated renamed scenes remain invalid manager owners.
+- Keep existing 0.3.0 validation historical until current-source Unity and rendered ownership checks pass. Catalogue availability remains planned/unreleased.
+
 ## 0.3.0 — 2026-11-04 — Shared owner and reusable protocol candidate
 
 - Share the native session with Steam through God without a peer brick dependency.
