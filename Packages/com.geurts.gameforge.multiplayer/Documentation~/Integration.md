@@ -1,4 +1,4 @@
-# Multiplayer integration candidate 0.3.1
+# Multiplayer integration candidate 0.3.2
 
 This unpublished package includes its required Steam implementation and a local Tugboat mode. Local testing needs neither a Steam client nor an AppID. The catalogue remains planned/unavailable until release acceptance is complete.
 
@@ -66,7 +66,7 @@ Release gates: separate Steam accounts/devices and deliberate AppID; native rout
 ```json
 {
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.1",
+  "packageVersion": "0.3.2",
   "dependencies": {
     "com.geurts.gameforge.god": "0.43.0",
     "com.firstgeargames.fishnet": "4.7.2",
