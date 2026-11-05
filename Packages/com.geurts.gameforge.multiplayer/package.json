@@ -1,6 +1,6 @@
 {
   "name": "com.geurts.gameforge.multiplayer",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "displayName": "Geurts Game Forge Multiplayer",
   "description": "Multiplayer protocol, FishNet local/Steam transport integration and Game Forge session lifecycle.",
   "unity": "6000.6",

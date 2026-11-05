@@ -1,6 +1,7 @@
 // IMPORTANT: This script must comply with GeurtsGameForgeCommandments/GeurtsTechniques/GeurtsTechnicalTechnique.md and folder placement rules in GeurtsGameForgeCommandments/GeurtsTechniques/GeurtsFolderStructureTechnique.md.
 using System;
 using FishNet.Managing;
+using Geurts.GameForge.God;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -22,6 +23,9 @@ namespace Geurts.GameForge.Multiplayer.FishNet
         public NetworkManager SteamTemplate;
 
         /// <summary>Instantiates the selected inactive template into the retained bootstrap scene.</summary>
+        /// <param name="ownershipScene">The canonical SCN_BigBang scene or the retained owner selected by God's bootstrap contract, including a temporary Editor Play copy.</param>
+        /// <param name="settings">Validated God-managed transport defaults for this session.</param>
+        /// <param name="maximumPlayers">Maximum supported players for the consuming game.</param>
         /// <returns>The activated, initialized manager owned by the caller.</returns>
         public NetworkManager CreateManager(Scene ownershipScene, MultiplayerSettings settings, int maximumPlayers = 6)
         {
@@ -30,7 +34,10 @@ namespace Geurts.GameForge.Multiplayer.FishNet
             NetworkManager template = settings.steamNetworking ? SteamTemplate : LocalTemplate;
             if (!template || template.gameObject.activeSelf || !template.SpawnablePrefabs)
                 throw new InvalidOperationException("Configure an inactive Multiplayer manager template and its prefab collection first.");
-            if (!ownershipScene.IsValid() || !ownershipScene.isLoaded || ownershipScene.name != "SCN_BigBang")
+            // Preserve the canonical scene contract. A renamed Editor Play copy is
+            // accepted only when God identifies that exact loaded scene as owner.
+            if (!ownershipScene.IsValid() || !ownershipScene.isLoaded ||
+                (ownershipScene.name != "SCN_BigBang" && ownershipScene != ForgeBootstrap.RequireOwnershipScene()))
                 throw new InvalidOperationException("Multiplayer requires the retained SCN_BigBang ownership scene.");
             NetworkManager manager = Instantiate(template);
             SceneManager.MoveGameObjectToScene(manager.gameObject, ownershipScene);

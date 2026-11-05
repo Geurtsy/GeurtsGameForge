@@ -4,6 +4,8 @@ Read the current Commandments entry and manifest, then [Integration](Integration
 
 `MultiplayerSessionRuntime` owns a configured manager, callbacks, connection and native lease. `MultiplayerProtocolContract` defines a game-independent operation table with lane, payload and direction constraints. `MultiplayerConnection` implements bounded framing, replay handling, reassembly and selective bulk repair. `MultiplayerSteamLobbies` filters application and compatibility identities. Register game resources with `Own` and surface provider withdrawal instead of silently changing transport.
 
+Supply `ForgeBootstrap.RequireOwnershipScene()` to `CreateConnection` or `CreateManager`. God resolves the real retained owner when an Editor Play copy changes its native scene name. Canonical `SCN_BigBang` remains supported; an unrelated loaded scene with another name is rejected. Current 0.3.1 runtime acceptance is pending; the classified 0.3.0 validation record is historical evidence only.
+
 The source-owned public Editor API supports creating templates, reading defaults, reviewing and saving an unchanged baseline. The package window uses the same APIs and God theme. No automatic project mutation occurs on opening it. Full rendered appearance and real Steam acceptance remain unverified in this AppID-free task.
 
 No new automation operation is advertised. Native startup, overlay, cross-account P2P and distribution require their actual AppID, client and device context. Managed leases and loopback tests do not establish those results.
@@ -12,7 +14,7 @@ No new automation operation is advertised. Native startup, overlay, cross-accoun
 ```json
 {
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.0",
+  "packageVersion": "0.3.1",
   "dependencies": {
     "com.geurts.gameforge.god": "0.43.0",
     "com.firstgeargames.fishnet": "4.7.2",
