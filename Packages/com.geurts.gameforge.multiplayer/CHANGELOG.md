@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 - 2026-11-06 - Unpublished compilation candidate
+
+- Bind existing session snapshot and loaded-assembly LINQ operations explicitly to Enumerable, avoiding unrelated Immutable overload binding in Unity's netstandard2.1 reference pack without changing behavior, references or diagnostic policy.
+- Synchronize source/runtime metadata and current guides; archive 0.3.1 validation unchanged. New unfiltered level-4 compilation and affected tests are pending parent execution. Catalogue availability remains planned/unreleased.
+
 ## 0.3.1 — 2026-11-05 — Retained Editor bootstrap ownership
 
 - Accept the exact retained bootstrap scene resolved by God when Scene Loading uses a renamed Editor Play copy.

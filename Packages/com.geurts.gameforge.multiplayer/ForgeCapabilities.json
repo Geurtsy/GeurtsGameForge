@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.1",
+  "packageVersion": "0.3.2",
   "maturity": "pre_release",
   "prerequisites": [
     {
@@ -56,9 +56,9 @@
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.3f1",
-    "scope": "0.3.1 accepts God's exact retained bootstrap owner for renamed Editor Play copies while preserving canonical SCN_BigBang compatibility. Current-source Unity compilation and rendered bootstrap acceptance are pending. Historical 0.3.0 AppID-free evidence remains in Documentation~/AIUsabilityValidation.json and does not qualify this changed source.",
+    "scope": "Unpublished 0.3.2 source candidate: bind existing LINQ operations explicitly to Enumerable to avoid unrelated Immutable extension overload binding in Unity netstandard2.1. No reference changes or diagnostic exclusions. Current unfiltered compilation and affected runtime tests are pending parent validation; prior 0.3.1 evidence is archived unchanged. Catalogue availability remains planned/unreleased.",
     "unverified": [
-      "Current 0.3.1 source compilation, copied-bootstrap manager creation and rejection of an unrelated loaded ownership scene.",
+      "Current 0.3.2 four-assembly unfiltered level-4 compilation and affected 42-case game/Multiplayer validation.",
       "Real native Steam initialization, shared ownership, lobby/invite/P2P, overlay, cross-device and distribution.",
       "Rendered Editor authoring at normal/narrow widths and display scaling.",
       "Real Steam initialization, both native owner orders, callback shutdown, P2P/lobby/invites, separate accounts/devices, overlay and distribution.",

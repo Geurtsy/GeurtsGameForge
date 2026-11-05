@@ -66,7 +66,7 @@ namespace Geurts.GameForge.Multiplayer.FishNet
         public static void StopOwnedSession()
         {
             var failures = new List<Exception>();
-            foreach (var session in _sessions.ToArray()) try { session.Dispose(); } catch (Exception error) { failures.Add(error); }
+            foreach (var session in Enumerable.ToArray(_sessions)) try { session.Dispose(); } catch (Exception error) { failures.Add(error); }
             if (failures.Count > 0) throw new AggregateException("Multiplayer Steam cleanup failed.", failures);
         }
 
@@ -75,7 +75,8 @@ namespace Geurts.GameForge.Multiplayer.FishNet
         {
             if ((Application.platform != RuntimePlatform.WindowsEditor && Application.platform != RuntimePlatform.WindowsPlayer) || IntPtr.Size != 8)
                 throw new PlatformNotSupportedException("Native Steam tests support Windows x64 only.");
-            if (UnityEngine.Assemblies.CurrentAssemblies.GetLoadedAssemblies().Any(assembly => assembly.GetType("SteamManager", false) != null))
+            // Bind Enumerable directly: extension lookup also inspects Unity's incompatible Immutable overloads.
+            if (Enumerable.Any(UnityEngine.Assemblies.CurrentAssemblies.GetLoadedAssemblies(), assembly => assembly.GetType("SteamManager", false) != null))
                 throw new InvalidOperationException("Reconcile the existing SteamManager before enabling Multiplayer native Steam.");
             using var process = System.Diagnostics.Process.GetCurrentProcess();
             string directory = Path.Combine(Path.GetTempPath(), "geurts_steam_attempts");
