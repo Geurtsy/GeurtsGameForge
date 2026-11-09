@@ -42,6 +42,14 @@ Licensor retains its intellectual property in the Software. Licensee retains its
 7.5 Reinstatement. If the breach is fully remedied, including payment of overdue sums, the parties may confirm reinstatement in writing. Reinstatement is not automatic after termination.
 7.6 Mandatory law. Nothing in this section limits rights or remedies that cannot legally be excluded.
 
+
+7A. THIRD-PARTY DEPENDENCIES
+7A.1 The Software may require separately obtained third-party applications, packages, plugins, libraries or services to function. Such dependencies are not licensed to Licensee under this agreement.
+7A.2 Unless expressly identified as redistributable and separately authorised, Licensor does not supply or redistribute third-party proprietary software with Geurts Game Forge. Licensee is responsible for obtaining, installing and licensing required dependencies directly from their respective rights holders.
+7A.3 The applicable third-party licence governs each dependency independently. Licensee must comply with those terms, including any separate fees, attribution, distribution and platform requirements. This agreement neither grants rights in third-party software nor overrides those terms.
+7A.4 The repository's THIRD_PARTY_DEPENDENCIES.md provides an informational dependency inventory and setup guidance. It is not a substitute for the current terms published by each third-party provider.
+7A.5 Integration code authored by Licensor remains subject to this agreement, but its distribution and use must also comply with any applicable third-party rights or restrictions.
+
 8. WARRANTY AND LIABILITY
 The Software is supplied without guarantees of uninterrupted operation, compatibility or commercial success, to the extent permitted by law. Nothing excludes rights or remedies that cannot lawfully be excluded, including applicable Australian Consumer Law rights. Any liability cap must be separately specified and legally reviewed.
 
