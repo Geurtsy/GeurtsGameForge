@@ -34,8 +34,13 @@ Once a game has commercial revenue, Licensee must provide quarterly statements a
 6. OWNERSHIP AND UPDATES
 Licensor retains its intellectual property in the Software. Licensee retains its independently created intellectual property and any original contributions in private modifications, without acquiring ownership of the pre-existing Software. Updated licence terms do not retroactively alter rights granted under an accepted version. Use of a new version may require new acceptance.
 
-7. BREACH AND TERMINATION
-Licensor may terminate for material breach after written notice and 30 days to cure where cure is possible. Accrued royalty obligations survive termination. Rights regarding continued distribution of already released games following termination must be expressly agreed before this draft is offered publicly; no automatic perpetual distribution right is promised by this draft.
+7. BREACH, CURE AND TERMINATION
+7.1 Notice and cure. If Licensee materially breaches this agreement, Licensor must give written notice identifying the breach and allow 30 calendar days from receipt to cure it, where reasonably capable of cure. During this period the licence remains in effect, including for existing game distribution, provided Licensee acts in good faith to remedy the breach.
+7.2 Termination. If a material breach remains uncured after that period, Licensor may terminate by further written notice. For deliberate unauthorised redistribution of standalone Software, or other serious infringement that cannot reasonably be cured, Licensor may seek urgent protective relief and may terminate immediately by written notice to the extent permitted by law.
+7.3 Consequences. On termination, Licensee must stop new development, updates and new distribution using Software, except as otherwise expressly authorised in writing. Licensee retains ownership of independently created game assets and code. Termination does not revoke end users' rights to continue running copies of games lawfully obtained before termination; this does not authorise Licensee to make new copies or distribute further Software components.
+7.4 Outstanding obligations. Royalties and reporting obligations accrued before termination survive, as do confidentiality, recordkeeping, dispute and intellectual property provisions to the extent necessary to enforce accrued rights.
+7.5 Reinstatement. If the breach is fully remedied, including payment of overdue sums, the parties may confirm reinstatement in writing. Reinstatement is not automatic after termination.
+7.6 Mandatory law. Nothing in this section limits rights or remedies that cannot legally be excluded.
 
 8. WARRANTY AND LIABILITY
 The Software is supplied without guarantees of uninterrupted operation, compatibility or commercial success, to the extent permitted by law. Nothing excludes rights or remedies that cannot lawfully be excluded, including applicable Australian Consumer Law rights. Any liability cap must be separately specified and legally reviewed.
@@ -44,6 +49,6 @@ The Software is supplied without guarantees of uninterrupted operation, compatib
 The parties will attempt good-faith written resolution for 30 days and may agree to mediation. Western Australian law governs, subject to mandatory applicable law and jurisdictional protections.
 
 10. FINALISATION REQUIRED
-Before publication, confirm: (a) verify copyright ownership and any contributor assignments; (b) precise expense rules, including founder labour and related parties; (c) payment/tax treatment; (d) released-game rights following termination; (e) click-to-accept records; (f) liability allocation and consumer protections; and (g) compatibility with all third-party component licences.
+Before publication, confirm: (a) verify copyright ownership and any contributor assignments; (b) precise expense rules, including founder labour and related parties; (c) payment/tax treatment; (d) confirm released-game distribution and customer rights after termination; (e) click-to-accept records; (f) liability allocation and consumer protections; and (g) compatibility with all third-party component licences.
 
 END OF DRAFT
