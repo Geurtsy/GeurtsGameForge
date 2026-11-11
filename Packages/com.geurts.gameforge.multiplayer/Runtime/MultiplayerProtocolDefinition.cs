@@ -24,7 +24,7 @@ namespace Geurts.GameForge.Multiplayer
             public MULTIPLAYER_DIRECTION Direction;
         }
 
-        [SerializeField, ForgeSection("Messages"), BoxGroup("Messages/Definitions", false), TableList, Tooltip("Unique operation rules shared by all peers in this game's protocol.")]
+        [SerializeField, ForgeSection("Messages"), BoxGroup("Messages/Definitions", false), ListDrawerSettings(ShowFoldout = false), InlineProperty, Tooltip("Unique operation rules shared by all peers in this game's protocol.")]
         private MessageDefinition[] _messages = { new MessageDefinition() };
 
         /// <summary>Copies authored rules into a validated immutable contract for a new connection.</summary>
