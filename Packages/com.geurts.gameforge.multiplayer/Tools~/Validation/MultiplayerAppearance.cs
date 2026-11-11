@@ -58,7 +58,7 @@ public sealed class MultiplayerAppearance : EditorWindow
             if (_stage == 2) _tool.position = new Rect(80, 80, 440, 1000);
             if (_stage == 3)
             {
-                _tool.rootVisualElement.Query<Foldout>().ForEach(foldout => foldout.value = foldout.text == "Help");
+                _tool.rootVisualElement.Query<Foldout>().ForEach(foldout => foldout.value = foldout.name == "Help");
                 var scroll = _tool.rootVisualElement.Q<ScrollView>(); scroll.verticalScroller.value = scroll.verticalScroller.highValue;
             }
             if (_stage == 4)
