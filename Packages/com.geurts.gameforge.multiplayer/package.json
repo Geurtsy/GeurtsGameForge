@@ -1,14 +1,14 @@
 {
   "name": "com.geurts.gameforge.multiplayer",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "displayName": "Geurts Game Forge Multiplayer",
   "description": "Multiplayer protocol, FishNet local/Steam transport integration and Game Forge session lifecycle.",
   "unity": "6000.6",
   "unityRelease": "3f1",
   "dependencies": {
-    "com.geurts.gameforge.god": "0.44.4",
+    "com.geurts.gameforge.god": "0.47.0",
     "com.firstgeargames.fishnet": "4.7.2",
-    "com.rlabrecque.steamworks.net": "2025.164.1"
+    "com.rlabrecque.steamworks.net": "2025.165.0"
   },
   "author": {
     "name": "Geurts Game Forge",

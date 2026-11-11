@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.4.0",
+  "packageVersion": "0.5.0",
   "maturity": "pre_release",
   "prerequisites": [
     {
       "id": "com.geurts.gameforge.god",
       "kind": "package",
-      "minimumVersion": "0.44.4",
+      "minimumVersion": "0.47.0",
       "required": true,
       "detail": "Explicit dependency; verify the recorded source cohort."
     },
@@ -21,7 +21,7 @@
     {
       "id": "com.rlabrecque.steamworks.net",
       "kind": "package",
-      "minimumVersion": "2025.164.1",
+      "minimumVersion": "2025.165.0",
       "required": true,
       "detail": "Explicit dependency; verify the recorded source cohort."
     },
@@ -67,7 +67,7 @@
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.3f1",
-    "scope": "Recorded focused nonvisual native tests and complete default-diagnostic compiler qualification passed; native Steam remains unverified.",
+    "scope": "Dependency installation changes are pending focused native validation; prior runtime evidence retains its recorded scope.",
     "unverified": [
       "Real native Steam/FishySteamworks account/AppID/device acceptance, overlay and customer distribution; local/injected tests do not establish them.",
       "Other scripting backends, platforms, editors or rendering features beyond the recorded source/native compilation and focused workflows."
