@@ -25,6 +25,8 @@ public static class MultiplayerValidation
             Array.IndexOf(Environment.GetCommandLineArgs(), "-geurts-multiplayer-fixture") < 0 ||
             Array.IndexOf(Environment.GetCommandLineArgs(), "-disable-audio") < 0)
             throw new InvalidOperationException("Use an explicitly marked disposable silent fixture, never a consumer project.");
+        // CLI executeMethod can precede God's normal Editor delayCall. Initialize that same static host only when absent.
+        if (BrickHost.Current == null) BrickHost.Initialize();
         return root;
     }
 
