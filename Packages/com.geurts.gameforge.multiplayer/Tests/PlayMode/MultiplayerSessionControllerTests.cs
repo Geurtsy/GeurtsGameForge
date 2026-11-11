@@ -85,6 +85,33 @@ namespace Geurts.GameForge.Multiplayer.Tests
             Assert.That(BrickHost.Current.Settings.Load<MultiplayerSettings>(MultiplayerBrick.PackageId).localPort, Is.EqualTo(_port));
         }
 
+        /// <summary>Exercises the public no-code Join path, host loss cleanup and explicit reconnect with retained configuration.</summary>
+        [UnityTest]
+        public IEnumerator NoCodeJoinReportsHostLossAndReconnects()
+        {
+            var configuration = Resources.Load<MultiplayerNetworkConfiguration>("GeurtsMultiplayer/DATA_Multiplayer_Qualification");
+            var protocol = Resources.Load<MultiplayerProtocolDefinition>("GeurtsMultiplayer/DATA_Multiplayer_Protocol");
+            for (int attempt = 0; attempt < 2; attempt++)
+            {
+                _clientRuntime = new MultiplayerSessionRuntime(configuration, new MultiplayerSettings { localPort = _port }, 12);
+                _client = _clientRuntime.CreateConnection(_ownership, 41001, protocol.CreateContract());
+                Assert.That(_client.StartHost(), Is.True);
+                _host.Join(); double deadline = Time.realtimeSinceStartupAsDouble + 12;
+                while (_host.Snapshot.Status == MULTIPLAYER_STATUS.CONNECTING && Time.realtimeSinceStartupAsDouble < deadline) yield return null;
+                Assert.That(_host.Snapshot.Status, Is.EqualTo(MULTIPLAYER_STATUS.CONNECTED), _host.StatusMessage);
+                Assert.That(_host.Snapshot.Role, Is.EqualTo(MULTIPLAYER_ROLE.CLIENT));
+                Assert.That(_host.Manager.IsServerStarted, Is.False);
+                _clientRuntime.Dispose(); _clientRuntime = null; _client = null;
+                deadline = Time.realtimeSinceStartupAsDouble + 12;
+                while (_host.Snapshot.Status != MULTIPLAYER_STATUS.FAILED && Time.realtimeSinceStartupAsDouble < deadline) yield return null;
+                Assert.That(_host.Snapshot.Status, Is.EqualTo(MULTIPLAYER_STATUS.FAILED));
+                Assert.That(_host.Manager, Is.Null); Assert.That(MultiplayerBackendRegistry.Current, Is.Null);
+                Assert.That(_host.StatusMessage, Is.Not.Empty);
+                yield return null;
+            }
+            Assert.That(_observations.Exists(snapshot => snapshot.Role == MULTIPLAYER_ROLE.CLIENT && snapshot.Status == MULTIPLAYER_STATUS.CONNECTED), Is.True);
+        }
+
         /// <summary>Measures real socket delivery and verifies control priority, selective bulk repair and protocol rejection under packet loss.</summary>
         [UnityTest]
         public IEnumerator GenericProtocolPreservesControlDuringLossyBulk()

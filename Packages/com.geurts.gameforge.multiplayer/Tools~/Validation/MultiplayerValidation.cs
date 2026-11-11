@@ -2,6 +2,7 @@
 using System;
 using System.IO;
 using Geurts.GameForge.God;
+using Geurts.GameForge.God.Editor;
 using Geurts.GameForge.Multiplayer;
 using Geurts.GameForge.Multiplayer.Editor;
 using UnityEditor;
@@ -14,7 +15,7 @@ using UnityEngine.Rendering;
 public static class MultiplayerValidation
 {
     public const string AssetsRoot = "Assets/_Project";
-    public const string Bootstrap = AssetsRoot + "/Scenes/Core/SCN_BigBang.unity";
+    public const string Bootstrap = BuildForgeSetup.BootScenePath;
     public const string Playground = AssetsRoot + "/Scenes/Test/SCN_DevPlayground.unity";
 
     /// <summary>Refuses an unmarked project and requires the explicit silent fixture command line.</summary>
@@ -34,7 +35,7 @@ public static class MultiplayerValidation
     public static void Prepare()
     {
         RequireFixture();
-        foreach (string directory in new[] { AssetsRoot + "/Resources/GeurtsMultiplayer", AssetsRoot + "/Scenes/Core", AssetsRoot + "/Scenes/Test", AssetsRoot + "/Data/Rendering" })
+        foreach (string directory in new[] { AssetsRoot + "/Resources/GeurtsMultiplayer", AssetsRoot + "/Scenes/Boot", AssetsRoot + "/Scenes/Test", AssetsRoot + "/Data/Rendering" })
             Folder(directory);
         string prefix = AssetsRoot + "/Resources/GeurtsMultiplayer/";
         var configuration = AssetDatabase.LoadAssetAtPath<Geurts.GameForge.Multiplayer.FishNet.MultiplayerNetworkConfiguration>(prefix + "DATA_Multiplayer_Qualification.asset");
@@ -54,6 +55,9 @@ public static class MultiplayerValidation
         serialized.ApplyModifiedPropertiesWithoutUndo();
         if (protocol.Validate().Length != 0) throw new InvalidOperationException(protocol.Validate());
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+        // Remove only the earlier task-authored fixture location; never run this helper in a consumer project.
+        if (AssetDatabase.LoadMainAssetAtPath(AssetsRoot + "/Scenes/Core/SCN_BigBang.unity"))
+            AssetDatabase.DeleteAsset(AssetsRoot + "/Scenes/Core/SCN_BigBang.unity");
         var bootstrap = new GameObject("CTRL_Forge_Bootstrap").AddComponent<ForgeBootstrap>();
         var startup = new SerializedObject(bootstrap); startup.FindProperty("_loadOnStart").boolValue = false; startup.ApplyModifiedPropertiesWithoutUndo();
         EditorSceneManager.SaveScene(scene, Bootstrap);
