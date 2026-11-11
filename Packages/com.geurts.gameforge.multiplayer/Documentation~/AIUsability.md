@@ -1,24 +1,22 @@
-# Supported Multiplayer usage
+# Multiplayer AI usage
 
-Read the current Commandments entry and manifest, then [Integration](Integration.md). Construction and inspection are passive. Use the existing God settings and inactive templates; do not initialize a native SDK in God or create another persistent host.
+| Task | Read |
+|---|---|
+| Configure and host/join without game code | [Integration](Integration.md#help-no-code-setup) |
+| Extend FishNet or the bounded protocol | [Runtime/API contract](Integration.md#runtime-and-protocol) |
+| Bind game status to the existing God service | [Verified recipe](GameIntegration.md) |
+| Review prerequisites and source profiles | [Dependencies](Integration.md#dependencies-and-provenance) |
+| Validate/publish this owner | Tools~/Validate-Release.ps1 and AIUsabilityValidation.json |
 
-`MultiplayerSessionRuntime` owns a configured manager, callbacks, connection and native lease. `MultiplayerProtocolContract` defines a game-independent operation table with lane, payload and direction constraints. `MultiplayerConnection` implements bounded framing, replay handling, reassembly and selective bulk repair. `MultiplayerSteamLobbies` filters application and compatibility identities. Register game resources with `Own` and surface provider withdrawal instead of silently changing transport.
-
-Supply `ForgeBootstrap.RequireOwnershipScene()` to `CreateConnection` or `CreateManager`. God resolves the real retained owner when an Editor Play copy changes its native scene name. Canonical `SCN_BigBang` remains supported; an unrelated loaded scene with another name is rejected. Current 0.3.2 four-assembly unfiltered compilation and eight owning Editor cases passed; the classified 0.3.1 and 0.3.0 validation records retain their original scope.
-
-The source-owned public Editor API supports creating templates, reading defaults, reviewing and saving an unchanged baseline. The package window uses the same APIs and God theme. No automatic project mutation occurs on opening it. Full rendered appearance and real Steam acceptance remain unverified in this AppID-free task.
-
-The 0.3.2 compilation correction binds existing LINQ operations explicitly to Enumerable. This avoids binding unrelated Immutable extension overloads without changing the native guard, dependency graph or warning policy. Four owner assemblies passed fresh unfiltered level-4/warnings-as-errors compilation with no suppressions. Eight owning Editor cases passed within the related 42-case game cohort. Current source-publication evidence is recorded in AIUsabilityValidation.json; native Steam, distribution and complete rendered-game acceptance remain separate.
-
-No new automation operation is advertised. Native startup, overlay, cross-account P2P and distribution require their actual AppID, client and device context. Managed leases and loopback tests do not establish those results.
+Start with the selected current Commandments AGENTS.md and its task owners. Do not copy a game-specific rulebook or construct another God registry. The package owns only its module settings and explicit authoring actions. Opening tools never starts networking or updates packages. Native Steam and local transport evidence remain separate. Install/update live consumers only through their separately confirmed Git UPM workflow after publication.
 
 <!-- GEURTS-RELEASE-CONTEXT:BEGIN -->
 ```json
 {
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.2",
+  "packageVersion": "0.4.0",
   "dependencies": {
-    "com.geurts.gameforge.god": "0.43.0",
+    "com.geurts.gameforge.god": "0.44.4",
     "com.firstgeargames.fishnet": "4.7.2",
     "com.rlabrecque.steamworks.net": "2025.164.1"
   }

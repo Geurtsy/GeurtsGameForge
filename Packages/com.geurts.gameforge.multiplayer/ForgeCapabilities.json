@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.2",
+  "packageVersion": "0.4.0",
   "maturity": "pre_release",
   "prerequisites": [
     {
       "id": "com.geurts.gameforge.god",
       "kind": "package",
-      "minimumVersion": "0.43.0",
+      "minimumVersion": "0.44.4",
       "required": true,
       "detail": "Explicit dependency; verify the recorded source cohort."
     },
@@ -52,17 +52,26 @@
         "historical_0_3_0_appid_free_managed_lifetime_protocol_and_loopback_tests_passed",
         "current_0_3_2_unfiltered_compile_and_owning_editor_cases_passed"
       ]
+    },
+    {
+      "id": "no_code_client_host",
+      "description": "Bootstrap-owned Host, Join and Stop with typed protocol/configuration references, God module withdrawal and UnityEvents. Native Steam verification is separate.",
+      "implemented": true,
+      "maturity": "validation_pending",
+      "provider": "runtime",
+      "operations": [],
+      "validation": [
+        "source_implementation_complete_native_validation_pending"
+      ]
     }
   ],
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.3f1",
-    "scope": "0.3.2 source-only LINQ binding correction: four owner assemblies passed unfiltered level-4/warnings-as-errors compilation with no suppressions; eight owning Editor cases passed within a 42-case related game run. See matching source fingerprint and exact pins in the current validation record. Catalogue availability remains planned/unreleased.",
+    "scope": "Candidate source; exact-source compiler, native Editor, player and appearance acceptance pending. Native two-PC Steam testing is not a publication prerequisite under the user-approved policy.",
     "unverified": [
-      "Real native Steam initialization, shared ownership, lobby/invite/P2P, overlay, cross-device and distribution.",
-      "Rendered Editor authoring at normal/narrow widths and display scaling.",
-      "Real Steam initialization, both native owner orders, callback shutdown, P2P/lobby/invites, separate accounts/devices, overlay and distribution.",
-      "Player builds, stripping, IL2CPP and non-Windows acceptance for these changed sources."
+      "Native Steam accounts/devices/P2P and actual combined native ownership.",
+      "Current candidate runtime, player and appearance checks pending."
     ]
   }
 }

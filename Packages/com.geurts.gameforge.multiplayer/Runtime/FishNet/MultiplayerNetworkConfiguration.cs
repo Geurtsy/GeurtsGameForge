@@ -40,6 +40,7 @@ namespace Geurts.GameForge.Multiplayer.FishNet
                 (ownershipScene.name != "SCN_BigBang" && ownershipScene != ForgeBootstrap.RequireOwnershipScene()))
                 throw new InvalidOperationException("Multiplayer requires the retained SCN_BigBang ownership scene.");
             NetworkManager manager = Instantiate(template);
+            manager.gameObject.name = template.gameObject.name;
             SceneManager.MoveGameObjectToScene(manager.gameObject, ownershipScene);
             manager.gameObject.SetActive(true);
             if (!manager.Initialized) { Destroy(manager.gameObject); throw new InvalidOperationException("Multiplayer manager initialization failed."); }
@@ -47,7 +48,7 @@ namespace Geurts.GameForge.Multiplayer.FishNet
             if (!settings.steamNetworking)
             {
                 manager.TransportManager.Transport.SetPort((ushort)settings.localPort);
-                manager.TransportManager.Transport.SetServerBindAddress("127.0.0.1", global::FishNet.Transporting.IPAddressType.IPv4);
+                manager.TransportManager.Transport.SetServerBindAddress(settings.localServerAddress, global::FishNet.Transporting.IPAddressType.IPv4);
             }
             return manager;
         }
