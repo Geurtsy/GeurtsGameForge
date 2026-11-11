@@ -49,29 +49,28 @@
       "provider": "runtime",
       "operations": [],
       "validation": [
-        "historical_0_3_0_appid_free_managed_lifetime_protocol_and_loopback_tests_passed",
-        "current_0_3_2_unfiltered_compile_and_owning_editor_cases_passed"
+        "See current owning validation record for tested source pins, functional scope and compiler qualification."
       ]
     },
     {
       "id": "no_code_client_host",
       "description": "Bootstrap-owned Host, Join and Stop with typed protocol/configuration references, God module withdrawal and UnityEvents. Native Steam verification is separate.",
       "implemented": true,
-      "maturity": "validation_pending",
+      "maturity": "pre_release",
       "provider": "runtime",
       "operations": [],
       "validation": [
-        "source_implementation_complete_native_validation_pending"
+        "See current owning validation record for tested source pins, functional scope and compiler qualification."
       ]
     }
   ],
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.3f1",
-    "scope": "Candidate source; exact-source compiler, native Editor, player and appearance acceptance pending. Native two-PC Steam testing is not a publication prerequisite under the user-approved policy.",
+    "scope": "Recorded focused nonvisual native tests and complete default-diagnostic compiler qualification passed; native Steam remains unverified.",
     "unverified": [
-      "Native Steam accounts/devices/P2P and actual combined native ownership.",
-      "Current candidate runtime, player and appearance checks pending."
+      "Real native Steam/FishySteamworks account/AppID/device acceptance, overlay and customer distribution; local/injected tests do not establish them.",
+      "Other scripting backends, platforms, editors or rendering features beyond the recorded source/native compilation and focused workflows."
     ]
   }
 }
