@@ -13,12 +13,10 @@ namespace Geurts.GameForge.Multiplayer.FishNet
     [CreateAssetMenu(menuName = "Game Forge/Multiplayer/Network Configuration")]
     public sealed class MultiplayerNetworkConfiguration : ScriptableObject
     {
-        [ShowInInspector, FoldoutGroup("Help"), DisplayAsString]
-        private string Help => "Create inactive Local and Steam templates with Game Forge/Multiplayer/Create Network Configuration. Review and save mode, port, AppID and this asset's Resources key in Tools/Geurts Game Forge/Multiplayer. Local mode needs no AppID or Steam client. Native Steam requires an explicitly configured matching AppID and client context. Keep the manager in SCN_BigBang; disabling the module closes its connections.";
-        [FoldoutGroup("Templates"), BoxGroup("Templates/References"), AssetsOnly]
+        [ForgeSection("Templates"), BoxGroup("Templates/References", false), AssetsOnly]
         [Tooltip("Inactive Tugboat manager prefab with automatic persistence disabled.")]
         public NetworkManager LocalTemplate;
-        [FoldoutGroup("Templates"), BoxGroup("Templates/References"), AssetsOnly]
+        [ForgeSection("Templates"), BoxGroup("Templates/References", false), AssetsOnly]
         [Tooltip("Inactive FishySteamworks manager prefab with P2P enabled and automatic persistence disabled.")]
         public NetworkManager SteamTemplate;
 
@@ -40,6 +38,7 @@ namespace Geurts.GameForge.Multiplayer.FishNet
                 (ownershipScene.name != "SCN_BigBang" && ownershipScene != ForgeBootstrap.RequireOwnershipScene()))
                 throw new InvalidOperationException("Multiplayer requires the retained SCN_BigBang ownership scene.");
             NetworkManager manager = Instantiate(template);
+            manager.gameObject.name = template.gameObject.name;
             SceneManager.MoveGameObjectToScene(manager.gameObject, ownershipScene);
             manager.gameObject.SetActive(true);
             if (!manager.Initialized) { Destroy(manager.gameObject); throw new InvalidOperationException("Multiplayer manager initialization failed."); }
@@ -47,7 +46,7 @@ namespace Geurts.GameForge.Multiplayer.FishNet
             if (!settings.steamNetworking)
             {
                 manager.TransportManager.Transport.SetPort((ushort)settings.localPort);
-                manager.TransportManager.Transport.SetServerBindAddress("127.0.0.1", global::FishNet.Transporting.IPAddressType.IPv4);
+                manager.TransportManager.Transport.SetServerBindAddress(settings.localServerAddress, global::FishNet.Transporting.IPAddressType.IPv4);
             }
             return manager;
         }

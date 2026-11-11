@@ -1,7 +1,9 @@
 {
   "name": "Geurts.GameForge.Multiplayer.Editor.Tests",
   "references": [
-    "Geurts.GameForge.Multiplayer"
+    "Geurts.GameForge.Multiplayer",
+    "Geurts.GameForge.Multiplayer.FishNet",
+    "Geurts.GameForge.God"
   ],
   "includePlatforms": [
     "Editor"

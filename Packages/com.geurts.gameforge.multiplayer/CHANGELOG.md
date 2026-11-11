@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0
+
+- Display protocol operations as expanded vertical entries for compact Inspectors; remove release-evidence checksum gating.
+
+- Adds a retained bootstrap session controller for no-code Host/Join/Stop, typed protocol definitions and Inspector events.
+- Adds explicit LAN bind configuration and canonical new template names while preserving legacy CreateAt outputs.
+- Uses current God authoring/theme presentation, local Help and collapsed-section findings.
+- Separates implementation publication from unperformed native Steam/account/device acceptance.
+
 ## 0.3.2 - 2026-11-06 - Unpublished compilation candidate
 
 - Bind existing session snapshot and loaded-assembly LINQ operations explicitly to Enumerable, avoiding unrelated Immutable overload binding in Unity's netstandard2.1 reference pack without changing behavior, references or diagnostic policy.

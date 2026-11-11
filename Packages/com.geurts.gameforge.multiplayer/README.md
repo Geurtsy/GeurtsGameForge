@@ -1,20 +1,24 @@
 # Geurts Game Forge Multiplayer
 
-Reusable client-host networking, bounded protocol lanes, local FishNet/Tugboat sockets and Steam P2P integration. Local development needs no Steam client or AppID. This pre-release candidate has no native Steam or distribution acceptance.
+FishNet client-host networking with built-in FishySteamworks through Steamworks.NET. The same kit includes local Tugboat mode; native Steam stays off until explicitly configured. The hosting executable runs the server and its local client.
 
-Version 0.3.2 is an unpublished source candidate. Existing LINQ calls now select Enumerable explicitly to avoid unrelated Immutable extension overload binding in Unity's reference pack; their intended operations are unchanged. No references or compiler exclusions were changed. Four owner assemblies passed unfiltered level-4/warnings-as-errors compilation with no suppressions, and eight owning Editor cases passed within the 42-case game cohort; see [the validation record](Documentation~/AIUsabilityValidation.json); [0.3.1 evidence](Documentation~/AIUsabilityValidation.0.3.1.json) retains its original scope. Catalogue availability remains planned/unreleased.
+Read [AI usage](Documentation~/AIUsability.md), then the selected owner guide. Source and current release availability come from the authoritative Commandments catalogue. Candidate publication/validation is separate from consumer installation.
 
-Read [supported usage](Documentation~/AIUsability.md) and [integration and wire contracts](Documentation~/Integration.md). God is the only mandatory Forge brick. Games own admission, gameplay authority, serialization, save data and recovery policy. The optional Steam brick shares a native owner through God's vendor-neutral leases.
+## Help
 
-Pass `ForgeBootstrap.RequireOwnershipScene()` when creating a manager or connection so Editor Play copies retain the correct bootstrap owner. Canonical `SCN_BigBang` compatibility remains supported; arbitrary renamed scenes are rejected.
+Use **Tools > Geurts Game Forge > Multiplayer** to create inactive templates and a protocol, assign typed references, add one controller to the loaded bootstrap, and review/save launch defaults. In Play Mode use the controller's **Host**, **Join** and **Stop** controls or bind those methods and its events through the Inspector. No game-specific code is required simply to host/join.
+
+God, licensed Odin Inspector/Quantum Console, FishNet and one Steamworks.NET installation are required. FishySteamworks is included with its BSD notice. Do not import a second FishySteamworks copy. External libraries remain separately acquired; this package does not distribute paid dependencies or FishNet.
+
+Native Steam, two-account/device routing and customer distribution remain separately unverified until exercised. Their absence does not prevent publication of the implementation. Game-specific admission, replication, serialization and host-loss policy remain game-owned; host migration is unsupported.
 
 <!-- GEURTS-RELEASE-CONTEXT:BEGIN -->
 ```json
 {
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.2",
+  "packageVersion": "0.4.0",
   "dependencies": {
-    "com.geurts.gameforge.god": "0.43.0",
+    "com.geurts.gameforge.god": "0.44.4",
     "com.firstgeargames.fishnet": "4.7.2",
     "com.rlabrecque.steamworks.net": "2025.164.1"
   }

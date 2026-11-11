@@ -10,14 +10,16 @@ namespace Geurts.GameForge.Multiplayer
     [Serializable]
     public sealed class MultiplayerSettings : IValidatedBrickSettings
     {
-        [FoldoutGroup("Connection"), Tooltip("Resources key of the authored inactive local/Steam manager templates. No extension or Resources prefix.")]
+        [ForgeSection("Connection"), BoxGroup("Connection/Defaults", false), Tooltip("Resources key of the authored inactive local/Steam manager templates. No extension or Resources prefix.")]
         public string configurationResource = "GeurtsGameForge/MultiplayerNetwork";
-        [FoldoutGroup("Connection"), Tooltip("Explicit native Steam networking. Keep off for AppID-free local development.")]
+        [ForgeSection("Connection"), BoxGroup("Connection/Defaults", false), Tooltip("Explicit native Steam networking. Keep off for AppID-free local development.")]
         public bool steamNetworking;
-        [FoldoutGroup("Connection"), Tooltip("Matching Steam AppID required only when native networking is enabled.")]
+        [ForgeSection("Connection"), BoxGroup("Connection/Defaults", false), Tooltip("Matching Steam AppID required only when native networking is enabled.")]
         public uint steamAppId;
-        [FoldoutGroup("Connection"), Tooltip("Loopback UDP listener port for the local development transport.")]
+        [ForgeSection("Connection"), BoxGroup("Connection/Defaults", false), Tooltip("UDP listener port for the local development transport.")]
         public int localPort = 27862;
+        [ForgeSection("Connection"), BoxGroup("Connection/Defaults", false), Tooltip("IPv4 host bind address. Keep 127.0.0.1 for one-PC testing; explicitly select 0.0.0.0 or a local interface for LAN hosting.")]
+        public string localServerAddress = "127.0.0.1";
 
         /// <summary>Checks explicit values without repairing saved data or starting native services.</summary>
         public string Validate()
@@ -26,6 +28,8 @@ namespace Geurts.GameForge.Multiplayer
                 configurationResource.Contains("\\") || configurationResource.StartsWith("/") || configurationResource.EndsWith(".asset", StringComparison.OrdinalIgnoreCase))
                 return "Select a bounded Resources key for the inactive Multiplayer templates.";
             if (localPort < 1 || localPort > 65535) return "Choose a local UDP port between 1 and 65535.";
+            if (!System.Net.IPAddress.TryParse(localServerAddress, out var address) || address.AddressFamily != System.Net.Sockets.AddressFamily.InterNetwork)
+                return "Choose an IPv4 local server bind address.";
             if (steamNetworking && steamAppId == 0) return "Configure the matching Steam AppID before enabling native networking.";
             return "";
         }
@@ -34,6 +38,6 @@ namespace Geurts.GameForge.Multiplayer
         public string ValidateSettings() => Validate();
 
         /// <summary>Returns an independent launch snapshot so changing an Editor draft cannot retarget a live session.</summary>
-        public MultiplayerSettings Copy() => new MultiplayerSettings { configurationResource = configurationResource, steamNetworking = steamNetworking, steamAppId = steamAppId, localPort = localPort };
+        public MultiplayerSettings Copy() => new MultiplayerSettings { configurationResource = configurationResource, steamNetworking = steamNetworking, steamAppId = steamAppId, localPort = localPort, localServerAddress = localServerAddress };
     }
 }

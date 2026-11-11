@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
   "packageId": "com.geurts.gameforge.multiplayer",
-  "packageVersion": "0.3.2",
+  "packageVersion": "0.4.0",
   "maturity": "pre_release",
   "prerequisites": [
     {
       "id": "com.geurts.gameforge.god",
       "kind": "package",
-      "minimumVersion": "0.43.0",
+      "minimumVersion": "0.44.4",
       "required": true,
       "detail": "Explicit dependency; verify the recorded source cohort."
     },
@@ -49,20 +49,28 @@
       "provider": "runtime",
       "operations": [],
       "validation": [
-        "historical_0_3_0_appid_free_managed_lifetime_protocol_and_loopback_tests_passed",
-        "current_0_3_2_unfiltered_compile_and_owning_editor_cases_passed"
+        "See current owning validation record for tested source pins, functional scope and compiler qualification."
+      ]
+    },
+    {
+      "id": "no_code_client_host",
+      "description": "Bootstrap-owned Host, Join and Stop with typed protocol/configuration references, God module withdrawal and UnityEvents. Native Steam verification is separate.",
+      "implemented": true,
+      "maturity": "pre_release",
+      "provider": "runtime",
+      "operations": [],
+      "validation": [
+        "See current owning validation record for tested source pins, functional scope and compiler qualification."
       ]
     }
   ],
   "operations": [],
   "validation": {
     "unityVersion": "6000.6.3f1",
-    "scope": "0.3.2 source-only LINQ binding correction: four owner assemblies passed unfiltered level-4/warnings-as-errors compilation with no suppressions; eight owning Editor cases passed within a 42-case related game run. See matching source fingerprint and exact pins in the current validation record. Catalogue availability remains planned/unreleased.",
+    "scope": "Recorded focused nonvisual native tests and complete default-diagnostic compiler qualification passed; native Steam remains unverified.",
     "unverified": [
-      "Real native Steam initialization, shared ownership, lobby/invite/P2P, overlay, cross-device and distribution.",
-      "Rendered Editor authoring at normal/narrow widths and display scaling.",
-      "Real Steam initialization, both native owner orders, callback shutdown, P2P/lobby/invites, separate accounts/devices, overlay and distribution.",
-      "Player builds, stripping, IL2CPP and non-Windows acceptance for these changed sources."
+      "Real native Steam/FishySteamworks account/AppID/device acceptance, overlay and customer distribution; local/injected tests do not establish them.",
+      "Other scripting backends, platforms, editors or rendering features beyond the recorded source/native compilation and focused workflows."
     ]
   }
 }

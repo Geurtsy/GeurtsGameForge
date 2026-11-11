@@ -18,7 +18,7 @@ namespace Geurts.GameForge.Multiplayer.Editor
         /// <summary>Validates a concrete draft against its reviewed baseline and saves only this module for the next launch.</summary>
         public static void Save(MultiplayerSettings draft, string expectedJson)
         {
-            string busy = ForgeEditorOperations.UnavailableReason;
+            string busy = ForgeEditorOperations.MutationReason(MultiplayerBrick.PackageId);
             if (busy != null) throw new InvalidOperationException(busy);
             if (draft == null || draft.Validate().Length > 0) throw new InvalidOperationException(draft?.Validate() ?? "Load a settings draft first.");
             Load();
