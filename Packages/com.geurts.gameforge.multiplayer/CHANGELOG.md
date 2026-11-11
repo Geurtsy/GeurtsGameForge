@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 - 2026-11-11
+
+- Install through God 0.47.0 with latest stable FishNet/Steamworks.NET acquisition in the same reviewed UPM transaction. Declare the bundled FishySteamworks 4.1.1 source identity; its seven vendor C# files match upstream unchanged.
+- Dependency minimums are FishNet package 4.7.2 (official release tag 4.7.3) and Steamworks.NET 2025.165.0. Existing imports are preserved; real native Steam acceptance remains separate.
+
 ## 0.4.0
 
 - Display protocol operations as expanded vertical entries for compact Inspectors; remove release-evidence checksum gating.
