@@ -100,11 +100,11 @@ public static class MultiplayerValidation
         var result = BuildPipeline.BuildPlayer(new BuildPlayerOptions {
             scenes = new[] { Bootstrap, Playground }, target = BuildTarget.StandaloneWindows64,
             locationPathName = Path.Combine(root, "Build/MultiplayerQualification.exe"), options = BuildOptions.Development });
-        File.WriteAllText(Path.Combine(root, "build-result.json"), JsonUtility.ToJson(new BuildResult {
+        File.WriteAllText(Path.Combine(root, "build-result.json"), JsonUtility.ToJson(new BuildSummary {
             result = result.summary.result.ToString(), warnings = result.summary.totalWarnings, errors = result.summary.totalErrors }));
         if (result.summary.result != BuildResult.Succeeded || result.summary.totalWarnings != 0 || result.summary.totalErrors != 0)
             throw new InvalidOperationException("The qualification build must succeed without warnings or errors.");
     }
 
-    [Serializable] private sealed class BuildResult { public string result; public uint warnings; public uint errors; }
+    [Serializable] private sealed class BuildSummary { public string result; public int warnings; public int errors; }
 }

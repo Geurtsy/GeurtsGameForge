@@ -37,7 +37,7 @@ public sealed class MultiplayerPlayerProbe : MonoBehaviour
         BrickHost.Current.SetEnabled(MultiplayerBrick.PackageId, false);
         BrickHost.Current.Settings.Save(MultiplayerBrick.PackageId, new MultiplayerSettings { localPort = int.Parse(Value(args, "-geurts-port")) });
         BrickHost.Current.SetEnabled(MultiplayerBrick.PackageId, true);
-        _controller = UnityEngine.Object.FindFirstObjectByType<MultiplayerSessionController>();
+        _controller = UnityEngine.Object.FindAnyObjectByType<MultiplayerSessionController>();
         if (!_controller) { Finish(false, "No authored bootstrap controller."); yield break; }
         if (_role == "host") _controller.Host(); else _controller.Join();
         while (_controller.Snapshot.Status == MULTIPLAYER_STATUS.CONNECTING && Time.realtimeSinceStartupAsDouble - _started < 20) yield return null;
