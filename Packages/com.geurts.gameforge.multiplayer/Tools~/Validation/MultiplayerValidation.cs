@@ -76,6 +76,10 @@ public static class MultiplayerValidation
         if (factory == null) throw new InvalidOperationException("The selected official URP must expose its native asset factory.");
         var arguments = factory.GetParameters(); var values = new object[arguments.Length];
         for (int index = 0; index < values.Length; index++) values[index] = arguments[index].HasDefaultValue ? arguments[index].DefaultValue : null;
+        var rendererType = Type.GetType("UnityEngine.Rendering.Universal.UniversalRendererData, Unity.RenderPipelines.Universal.Runtime", true);
+        var renderer = ScriptableObject.CreateInstance(rendererType);
+        AssetDatabase.CreateAsset(renderer, AssetsRoot + "/Data/Rendering/DATA_Rendering_Renderer.asset");
+        values[0] = renderer;
         var pipeline = (RenderPipelineAsset)factory.Invoke(null, values);
         AssetDatabase.CreateAsset(pipeline, AssetsRoot + "/Data/Rendering/DATA_Rendering_Qualification.asset");
         GraphicsSettings.defaultRenderPipeline = pipeline; QualitySettings.renderPipeline = pipeline;

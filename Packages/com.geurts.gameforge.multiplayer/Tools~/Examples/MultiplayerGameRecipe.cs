@@ -9,7 +9,7 @@ namespace Geurts.GameForge.Multiplayer.Examples
     {
         private readonly BrickRegistry _registry;
         private readonly Action<MultiplayerSessionSnapshot> _render;
-        private IDisposable _subscription;
+        private Action _subscription;
         private IGameForgeMultiplayerService _service;
         private bool _disposed;
 
@@ -43,7 +43,7 @@ namespace Geurts.GameForge.Multiplayer.Examples
         public void Dispose()
         {
             if (_disposed) return; _disposed = true;
-            _subscription?.Dispose(); _subscription = null;
+            _subscription?.Invoke(); _subscription = null;
             if (_service != null) _service.Changed -= Render;
             _service = null;
         }
