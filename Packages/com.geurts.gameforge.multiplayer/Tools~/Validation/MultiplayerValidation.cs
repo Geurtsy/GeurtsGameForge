@@ -35,8 +35,10 @@ public static class MultiplayerValidation
         foreach (string directory in new[] { AssetsRoot + "/Resources/GeurtsMultiplayer", AssetsRoot + "/Scenes/Core", AssetsRoot + "/Scenes/Test", AssetsRoot + "/Data/Rendering" })
             Folder(directory);
         string prefix = AssetsRoot + "/Resources/GeurtsMultiplayer/";
-        var configuration = MultiplayerTemplateBuilder.CreateCanonicalAt(prefix + "DATA_Multiplayer_Qualification.asset", true);
-        var protocol = MultiplayerSceneSetup.CreateProtocolAt(prefix + "DATA_Multiplayer_Protocol.asset");
+        var configuration = AssetDatabase.LoadAssetAtPath<Geurts.GameForge.Multiplayer.FishNet.MultiplayerNetworkConfiguration>(prefix + "DATA_Multiplayer_Qualification.asset");
+        if (!configuration) configuration = MultiplayerTemplateBuilder.CreateCanonicalAt(prefix + "DATA_Multiplayer_Qualification.asset", true);
+        var protocol = AssetDatabase.LoadAssetAtPath<MultiplayerProtocolDefinition>(prefix + "DATA_Multiplayer_Protocol.asset");
+        if (!protocol) protocol = MultiplayerSceneSetup.CreateProtocolAt(prefix + "DATA_Multiplayer_Protocol.asset");
         var serialized = new SerializedObject(protocol);
         var messages = serialized.FindProperty("_messages"); messages.arraySize = 2;
         for (int index = 0; index < 2; index++)
@@ -53,6 +55,9 @@ public static class MultiplayerValidation
         var bootstrap = new GameObject("CTRL_Forge_Bootstrap").AddComponent<ForgeBootstrap>();
         var startup = new SerializedObject(bootstrap); startup.FindProperty("_loadOnStart").boolValue = false; startup.ApplyModifiedPropertiesWithoutUndo();
         EditorSceneManager.SaveScene(scene, Bootstrap);
+        // Opening a new scene may release asset instances not referenced by that scene. Borrow the current imported instances.
+        configuration = AssetDatabase.LoadAssetAtPath<Geurts.GameForge.Multiplayer.FishNet.MultiplayerNetworkConfiguration>(prefix + "DATA_Multiplayer_Qualification.asset");
+        protocol = AssetDatabase.LoadAssetAtPath<MultiplayerProtocolDefinition>(prefix + "DATA_Multiplayer_Protocol.asset");
         MultiplayerSceneSetup.AddController(configuration, protocol);
         EditorSceneManager.SaveScene(scene, Bootstrap);
         var content = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
