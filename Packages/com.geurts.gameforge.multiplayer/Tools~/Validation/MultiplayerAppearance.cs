@@ -6,6 +6,7 @@ using Geurts.GameForge.Multiplayer;
 using Geurts.GameForge.Multiplayer.Editor;
 using Geurts.GameForge.Multiplayer.FishNet;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEditorInternal;
 using UnityEngine;
 using UnityEngine.UIElements;
@@ -29,6 +30,7 @@ public sealed class MultiplayerAppearance : EditorWindow
         if (!File.Exists(Path.Combine(root, ".geurts-multiplayer-fixture")) || Array.IndexOf(Environment.GetCommandLineArgs(), "-disable-audio") < 0)
             throw new InvalidOperationException("Disposable silent fixture required.");
         _output = Path.Combine(root, "Appearance"); Directory.CreateDirectory(_output);
+        EditorSceneManager.OpenScene(MultiplayerValidation.Bootstrap, OpenSceneMode.Single);
         _tool = CreateInstance<MultiplayerWindow>(); _tool.ShowUtility();
         _tool.position = new Rect(80, 80, 900, 1000);
         _next = EditorApplication.timeSinceStartup + 3; EditorApplication.update += Tick;
@@ -48,6 +50,10 @@ public sealed class MultiplayerAppearance : EditorWindow
             if (_stage == 5) Capture(_review, "Controller-320");
             if (_stage == 6) Capture(_review, "Protocol-Invalid-320");
             if (_stage == 7) Capture(_review, "Protocol-Help-320");
+            if (_stage == 8) Capture(_review, "Protocol-720");
+            if (_stage == 9) Capture(_review, "Protocol-320");
+            if (_stage == 10) Capture(_review, "Configuration-720");
+            if (_stage == 11) Capture(_review, "Configuration-320");
             _stage++;
             if (_stage == 1)
             {
@@ -66,6 +72,7 @@ public sealed class MultiplayerAppearance : EditorWindow
                 _tool.Close(); _tool = null; _review = CreateInstance<MultiplayerAppearance>(); _review.ShowUtility();
                 _review.position = new Rect(80, 80, 720, 1000);
                 _review._inspector = UnityEditor.Editor.CreateEditor(UnityEngine.Object.FindAnyObjectByType<MultiplayerSessionController>());
+                if (!_review._inspector) throw new InvalidOperationException("The authored bootstrap controller must be loaded before inspection.");
             }
             if (_stage == 5) _review.position = new Rect(80, 80, 320, 1000);
             if (_stage == 6)
@@ -78,8 +85,20 @@ public sealed class MultiplayerAppearance : EditorWindow
                 typeof(ForgeThemedEditor).GetField("_helpExpanded", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic).SetValue(_review._inspector, true);
             if (_stage == 8)
             {
+                DestroyImmediate(_review._inspector); _review.position = new Rect(80, 80, 720, 1000);
+                _review._inspector = UnityEditor.Editor.CreateEditor(Resources.Load<MultiplayerProtocolDefinition>("GeurtsMultiplayer/DATA_Multiplayer_Protocol"));
+            }
+            if (_stage == 9) _review.position = new Rect(80, 80, 320, 1000);
+            if (_stage == 10)
+            {
+                DestroyImmediate(_review._inspector); _review.position = new Rect(80, 80, 720, 1000);
+                _review._inspector = UnityEditor.Editor.CreateEditor(Resources.Load<MultiplayerNetworkConfiguration>("GeurtsMultiplayer/DATA_Multiplayer_Qualification"));
+            }
+            if (_stage == 11) _review.position = new Rect(80, 80, 320, 1000);
+            if (_stage == 12)
+            {
                 DestroyImmediate(_review._inspector); _review.Close(); DestroyImmediate(_invalid);
-                File.WriteAllText(Path.Combine(_output, "CaptureComplete.json"), "{\"captures\":8,\"reviewPending\":true,\"inputSent\":false}");
+                File.WriteAllText(Path.Combine(_output, "CaptureComplete.json"), "{\"captures\":12,\"reviewPending\":true,\"inputSent\":false}");
                 EditorApplication.update -= Tick; EditorApplication.Exit(0); return;
             }
             _next = EditorApplication.timeSinceStartup + 2;

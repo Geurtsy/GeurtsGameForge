@@ -69,6 +69,15 @@ public static class MultiplayerValidation
         var content = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         var camera = new GameObject("CAM_Qualification_Main").AddComponent<Camera>();
         camera.backgroundColor = new Color(.08f, .1f, .15f); camera.clearFlags = CameraClearFlags.SolidColor;
+        camera.transform.position = new Vector3(0, 0, -6);
+        var shader = Shader.Find("Universal Render Pipeline/Unlit");
+        if (!shader) throw new InvalidOperationException("The selected URP must provide its unlit shader.");
+        string materialPath = AssetsRoot + "/Data/Rendering/DATA_Rendering_Qualification.mat";
+        var material = AssetDatabase.LoadAssetAtPath<Material>(materialPath);
+        if (!material) { material = new Material(shader); AssetDatabase.CreateAsset(material, materialPath); }
+        material.SetColor("_BaseColor", new Color(.1f, .8f, .2f, 1));
+        var cube = GameObject.CreatePrimitive(PrimitiveType.Cube); cube.name = "OBJ_Rendering_Qualification";
+        cube.GetComponent<MeshRenderer>().sharedMaterial = material;
         EditorSceneManager.SaveScene(content, Playground);
         EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(Bootstrap, true), new EditorBuildSettingsScene(Playground, true) };
         AuthorRenderPipeline();
