@@ -45,8 +45,8 @@ namespace Geurts.GameForge.Multiplayer.Editor
         private Label _message;
         private Label _availabilityMessage;
         private ObjectField _configurationField, _protocolField;
-        private MultiplayerNetworkConfiguration _configuration;
-        private MultiplayerProtocolDefinition _protocol;
+        [SerializeField] private MultiplayerNetworkConfiguration _configuration;
+        [SerializeField] private MultiplayerProtocolDefinition _protocol;
         private ForgeAuthoringValidation _validation;
         private readonly List<ForgeAuthoringSection> _sections = new List<ForgeAuthoringSection>();
         private readonly List<Button> _actions = new List<Button>();
@@ -111,7 +111,7 @@ namespace Geurts.GameForge.Multiplayer.Editor
             {
                 try
                 {
-                    string reason = ForgeEditorOperations.UnavailableReason;
+                    string reason = ForgeEditorOperations.MutationReason(MultiplayerBrick.PackageId);
                     if (reason != null) throw new InvalidOperationException(reason);
                     action(); _message.text = "Completed: " + title + ". Native Steam was not started."; _validation.Invalidate();
                 }
@@ -153,7 +153,7 @@ namespace Geurts.GameForge.Multiplayer.Editor
         /// <summary>Shows current disabled reasons without repaint logging or work while the panel is detached.</summary>
         private void RefreshAvailability()
         {
-            string reason = ForgeEditorOperations.UnavailableReason;
+            string reason = ForgeEditorOperations.MutationReason(MultiplayerBrick.PackageId);
             foreach (var button in _actions) button.SetEnabled(reason == null);
             if (reason == _busyReason) return;
             _busyReason = reason;

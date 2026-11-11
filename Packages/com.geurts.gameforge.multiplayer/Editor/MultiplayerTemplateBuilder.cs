@@ -43,7 +43,7 @@ namespace Geurts.GameForge.Multiplayer.Editor
         /// <summary>Authors only unused destinations, preserving existing references and the caller's selected filename contract.</summary>
         private static MultiplayerNetworkConfiguration CreateAssets(string path, bool allowMultipleForTests, bool canonicalNames)
         {
-            string busy = Geurts.GameForge.God.Editor.ForgeEditorOperations.UnavailableReason;
+            string busy = Geurts.GameForge.God.Editor.ForgeEditorOperations.MutationReason(MultiplayerBrick.PackageId);
             if (busy != null) throw new InvalidOperationException(busy);
             if (string.IsNullOrEmpty(path) || !path.StartsWith("Assets/", StringComparison.Ordinal) || !path.EndsWith(".asset", StringComparison.Ordinal) || path.Contains(".."))
                 throw new ArgumentException("Select an Assets .asset destination.");

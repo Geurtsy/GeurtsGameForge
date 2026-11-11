@@ -16,7 +16,7 @@ namespace Geurts.GameForge.Multiplayer.Editor
         /// <summary>Creates one new protocol asset in an existing Assets directory, preserving conflicting content.</summary>
         public static MultiplayerProtocolDefinition CreateProtocolAt(string path)
         {
-            string busy = ForgeEditorOperations.UnavailableReason;
+            string busy = ForgeEditorOperations.MutationReason(MultiplayerBrick.PackageId);
             if (busy != null) throw new InvalidOperationException(busy);
             if (string.IsNullOrEmpty(path) || !path.StartsWith("Assets/", StringComparison.Ordinal) || !path.EndsWith(".asset", StringComparison.Ordinal) || path.Contains(".."))
                 throw new ArgumentException("Choose a new .asset path beneath Assets.", nameof(path));
@@ -29,7 +29,7 @@ namespace Geurts.GameForge.Multiplayer.Editor
         /// <summary>Adds one configured controller to the loaded canonical bootstrap, recording Undo without saving the scene.</summary>
         public static MultiplayerSessionController AddController(MultiplayerNetworkConfiguration configuration, MultiplayerProtocolDefinition protocol)
         {
-            string busy = ForgeEditorOperations.UnavailableReason;
+            string busy = ForgeEditorOperations.MutationReason(MultiplayerBrick.PackageId);
             if (busy != null) throw new InvalidOperationException(busy);
             if (!configuration || !protocol) throw new InvalidOperationException("Select a network configuration and protocol first.");
             var scene = SceneManager.GetSceneByName("SCN_BigBang");

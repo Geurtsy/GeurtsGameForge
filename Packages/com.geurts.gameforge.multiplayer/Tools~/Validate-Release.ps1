@@ -1,9 +1,17 @@
-param([string]$RepositoryRoot = (Split-Path $PSScriptRoot -Parent), [switch]$RequireUnityEvidence)
+param([string]$RepositoryRoot = (Split-Path $PSScriptRoot -Parent), [string]$CommandmentsSource, [switch]$RequireUnityEvidence)
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $RepositoryRoot = [IO.Path]::GetFullPath($RepositoryRoot)
 function Read-Json([string]$Relative) { return [IO.File]::ReadAllText((Join-Path $RepositoryRoot $Relative)) | ConvertFrom-Json }
 function Require([bool]$Condition, [string]$Message) { if (-not $Condition) { throw $Message } }
+Require (-not [string]::IsNullOrWhiteSpace($CommandmentsSource)) 'Select the current validated Commandments source explicitly with -CommandmentsSource.'
+$metadataGate = Join-Path $CommandmentsSource 'Tools/ValidateGeurtsBrickSources.ps1'
+Require (Test-Path -LiteralPath $metadataGate -PathType Leaf) 'The selected Commandments copy lacks the committed Unity metadata gate.'
+$gitRoot = (& git -C $RepositoryRoot rev-parse --show-toplevel).Trim()
+Require ($LASTEXITCODE -eq 0) 'Release metadata must be validated against a committed Git source.'
+$packagePath = $RepositoryRoot.Substring($gitRoot.Length).TrimStart('\','/').Replace('\','/')
+$metadataOutput = & $metadataGate -MetadataRepository $gitRoot -MetadataRef HEAD -MetadataPackagePath $packagePath -OutputFormat Json
+Require ($LASTEXITCODE -eq 0 -and (($metadataOutput -join "`n") | ConvertFrom-Json).status -ceq 'VALID') 'Committed Unity metadata did not pass the shared release gate.'
 function Test-UnityMinimum([string]$Current, [string]$Minimum) {
     $values = @()
     foreach ($text in @($Current, $Minimum)) {
