@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "passed": 8,
+  "failed": 0,
+  "visualChecksPerformed": false,
+  "operatingSystem": "Microsoft Windows 10.0.26340",
+  "framework": ".NET 10.0.15",
+  "checks": [
+    "Real Git status, unusual paths, cached default branch and byte preservation",
+    "Worktree inspection preserves existing checkout and publisher reservation",
+    "Conflicted merge remains visible and untouched",
+    "Unborn and detached branches, child folders and invalid repositories",
+    "Atomic settings, restart, exclusive ownership and damaged/future state preservation",
+    "Redacted durable diagnostics and export",
+    "Timeout, cancellation, bounded output and hidden noninteractive children",
+    "Nonvisual native control construction and desktop service workflow"
+  ]
+}

@@ -1,0 +1,180 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="GeurtsGameForge.GitFlow.Desktop.MainWindow"
+        Title="GitFlow · GeurtsGameForge" MinWidth="900" MinHeight="600"
+        Width="1320" Height="860">
+  <Grid RowDefinitions="58,*,28">
+    <Border Grid.Row="0" BorderBrush="#3B5944" BorderThickness="0,0,0,1" Padding="20,0">
+      <Grid ColumnDefinitions="220,*,Auto">
+        <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+          <Border Background="#9DE1B0" CornerRadius="7" Padding="8,3">
+            <TextBlock Text="⑂" FontSize="23" Foreground="#153220" />
+          </Border>
+          <TextBlock Text="GeurtsGameForge" FontWeight="SemiBold" VerticalAlignment="Center" />
+        </StackPanel>
+        <TextBlock Grid.Column="1" Text="GitFlow  /  Local workspace" VerticalAlignment="Center" />
+        <TextBlock Grid.Column="2" Classes="caption" Text="DESKTOP FOUNDATION · 0.1.0" VerticalAlignment="Center" />
+      </Grid>
+    </Border>
+    <Grid Grid.Row="1" ColumnDefinitions="215,*">
+      <Border BorderBrush="#3B5944" BorderThickness="0,0,1,0" Padding="13,22">
+        <DockPanel>
+          <StackPanel DockPanel.Dock="Bottom" Spacing="12" Margin="6,16,6,0">
+            <Border Classes="card" Padding="10">
+              <StackPanel Spacing="5">
+                <TextBlock Text="LOCAL DESKTOP" Classes="caption" />
+                <TextBlock Text="Works without Unity" />
+                <TextBlock Text="No automatic queue or updates" FontSize="11" TextWrapping="Wrap" />
+              </StackPanel>
+            </Border>
+            <Button Classes="navigation" Content="Help" Command="{Binding NavigateCommand}" CommandParameter="Help" />
+            <Button Classes="navigation" Content="Settings" Command="{Binding NavigateCommand}" CommandParameter="Settings" />
+          </StackPanel>
+          <StackPanel>
+            <TextBlock Classes="caption" Text="WORKSPACE" Margin="12,0,0,15" />
+            <Button Classes="navigation" Content="Overview" Command="{Binding NavigateCommand}" CommandParameter="Overview" />
+            <Button Classes="navigation" Content="Work Queue" Command="{Binding NavigateCommand}" CommandParameter="Work Queue" />
+            <Button Classes="navigation" Content="Changes" Command="{Binding NavigateCommand}" CommandParameter="Changes" />
+            <Button Classes="navigation" Content="Branches &amp; Worktrees" Command="{Binding NavigateCommand}" CommandParameter="Branches &amp; Worktrees" />
+            <Button Classes="navigation" Content="Large File Storage" Command="{Binding NavigateCommand}" CommandParameter="Large File Storage" />
+          </StackPanel>
+        </DockPanel>
+      </Border>
+      <Grid Grid.Column="1" RowDefinitions="76,Auto,*,6,210" x:Name="WorkspaceGrid">
+        <Border Grid.Row="0" BorderBrush="#3B5944" BorderThickness="0,0,0,1" Padding="22,12">
+          <Grid ColumnDefinitions="280,*,Auto,Auto" ColumnSpacing="12">
+            <StackPanel>
+              <TextBlock Classes="caption" Text="REPOSITORY" />
+              <ComboBox x:Name="RepositorySelector" ItemsSource="{Binding Repositories}" SelectedItem="{Binding SelectedRepository}"
+                        IsEnabled="{Binding CanOperate}" HorizontalAlignment="Stretch" MinHeight="31">
+                <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding Name}" /></DataTemplate></ComboBox.ItemTemplate>
+              </ComboBox>
+            </StackPanel>
+            <TextBlock Grid.Column="1" Text="{Binding Branch}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+            <Button Grid.Column="2" Content="Add repository" Click="AddRepository" IsEnabled="{Binding CanOperate}" VerticalAlignment="Center" />
+            <Button Grid.Column="3" Content="Refresh" Command="{Binding RefreshCommand}" VerticalAlignment="Center" Classes="primary" />
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Background="#412B27" Padding="20,12" IsVisible="{Binding HasError}">
+          <SelectableTextBlock Text="{Binding ErrorMessage}" Foreground="#FFD1C8" />
+        </Border>
+        <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Disabled">
+          <Grid Margin="26,24">
+            <StackPanel IsVisible="{Binding ShowOverview}" Spacing="18">
+              <TextBlock Text="WORKSPACE HEALTH" Classes="caption" />
+              <TextBlock Text="Your repository, at a glance." Classes="heading" />
+              <SelectableTextBlock Text="{Binding RepositoryPath}" />
+              <TextBlock Text="{Binding ObservationTime}" Classes="caption" />
+              <UniformGrid Columns="4">
+                <Border Classes="card" Margin="0,0,10,0"><StackPanel Spacing="10"><TextBlock Text="Working tree" /><TextBlock Text="{Binding WorkingTreeSummary}" FontSize="21" /></StackPanel></Border>
+                <Border Classes="card" Margin="0,0,10,0"><StackPanel Spacing="10"><TextBlock Text="Staged" /><TextBlock Text="{Binding StagedSummary}" FontSize="25" /></StackPanel></Border>
+                <Border Classes="card" Margin="0,0,10,0"><StackPanel Spacing="10"><TextBlock Text="Untracked" /><TextBlock Text="{Binding UntrackedSummary}" FontSize="25" /></StackPanel></Border>
+                <Border Classes="card"><StackPanel Spacing="10"><TextBlock Text="Conflicts" /><TextBlock Text="{Binding ConflictSummary}" FontSize="25" /></StackPanel></Border>
+              </UniformGrid>
+              <Border Classes="card">
+                <StackPanel Spacing="10">
+                  <TextBlock Text="Branch and repository" FontWeight="SemiBold" />
+                  <SelectableTextBlock Text="{Binding Branch}" />
+                  <SelectableTextBlock Text="{Binding Commit}" FontFamily="Consolas" FontSize="12" />
+                  <TextBlock Text="Cached default branch" Classes="caption" />
+                  <SelectableTextBlock Text="{Binding DefaultBranch}" />
+                  <TextBlock Text="{Binding TrackingSummary}" TextWrapping="Wrap" />
+                </StackPanel>
+              </Border>
+              <Border Classes="card"><StackPanel Spacing="10"><TextBlock Text="Queue health" FontWeight="SemiBold" /><SelectableTextBlock Text="{Binding QueueSummary}" /></StackPanel></Border>
+              <Border Classes="card"><StackPanel Spacing="10"><TextBlock Text="Recent local activity" FontWeight="SemiBold" /><SelectableTextBlock Text="{Binding RecentActivity}" FontSize="11" /></StackPanel></Border>
+            </StackPanel>
+            <StackPanel IsVisible="{Binding ShowQueue}" Spacing="18">
+              <TextBlock Text="Work Queue" Classes="heading" />
+              <Border Classes="card"><StackPanel Spacing="12">
+                <TextBlock Text="Queue connection is not implemented in Milestone 1." FontWeight="SemiBold" TextWrapping="Wrap" />
+                <SelectableTextBlock Text="{Binding QueueSummary}" />
+                <TextBlock Text="Task creation, dependencies, workers, pause/resume, review and merge approval arrive in later milestones. Existing publishers continue under their existing owner. This desktop starts no processor and acquires no queue lease." TextWrapping="Wrap" />
+              </StackPanel></Border>
+            </StackPanel>
+            <StackPanel IsVisible="{Binding ShowChanges}" Spacing="18">
+              <TextBlock Text="Changes" Classes="heading" />
+              <TextBlock Text="Read-only file status. Staging, diffs and commits are Milestone 2." TextWrapping="Wrap" />
+              <TextBlock Text="{Binding ObservationTime}" Classes="caption" />
+              <ItemsControl ItemsSource="{Binding Changes}">
+                <ItemsControl.ItemTemplate><DataTemplate>
+                  <Border BorderBrush="#3B5944" BorderThickness="0,0,0,1" Padding="8,12">
+                    <Grid ColumnDefinitions="90,*">
+                      <TextBlock Text="{Binding Status}" FontFamily="Consolas" />
+                      <SelectableTextBlock Grid.Column="1" Text="{Binding Path}" FontFamily="Consolas" />
+                    </Grid>
+                  </Border>
+                </DataTemplate></ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+            <StackPanel IsVisible="{Binding ShowBranches}" Spacing="18">
+              <TextBlock Text="Branches &amp; Worktrees" Classes="heading" />
+              <TextBlock Text="Existing registrations only. Creation and reuse are Milestone 2. No worktree is pruned or removed." TextWrapping="Wrap" />
+              <TextBlock Text="{Binding ObservationTime}" Classes="caption" />
+              <TextBlock Text="LOCAL AND CACHED REMOTE BRANCHES" Classes="caption" />
+              <ItemsControl ItemsSource="{Binding Branches}"><ItemsControl.ItemTemplate><DataTemplate><SelectableTextBlock Text="{Binding}" Margin="0,4" /></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+              <TextBlock Text="REGISTERED WORKTREES" Classes="caption" />
+              <ItemsControl ItemsSource="{Binding Worktrees}"><ItemsControl.ItemTemplate><DataTemplate>
+                <Border Classes="card" Margin="0,0,0,10"><StackPanel Spacing="6">
+                  <SelectableTextBlock Text="{Binding Path}" />
+                  <SelectableTextBlock Text="{Binding Branch}" />
+                  <StackPanel Orientation="Horizontal" Spacing="8"><TextBlock Text="Locked:" /><TextBlock Text="{Binding Locked}" /><TextBlock Text="Prunable:" /><TextBlock Text="{Binding Prunable}" /></StackPanel>
+                </StackPanel></Border>
+              </DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+            </StackPanel>
+            <StackPanel IsVisible="{Binding ShowLargeFiles}" Spacing="18">
+              <TextBlock Text="Large File Storage" Classes="heading" />
+              <Border Classes="card"><TextBlock Text="LFS cache inspection and missing-object transfers are Milestone 2. No cache scan, hashing, download, cleanup or configuration change has been performed." TextWrapping="Wrap" /></Border>
+            </StackPanel>
+            <StackPanel IsVisible="{Binding ShowSettings}" Spacing="18" MaxWidth="750" HorizontalAlignment="Left">
+              <TextBlock Text="Settings" Classes="heading" />
+              <TextBlock Text="Local tools" FontWeight="SemiBold" />
+              <TextBlock Text="Git executable (git from PATH, or an absolute executable path)" TextWrapping="Wrap" />
+              <TextBox Text="{Binding GitExecutable}" IsEnabled="{Binding CanOperate}" MinWidth="450" />
+              <Button Content="Browse for Git executable" Click="BrowseGit" IsEnabled="{Binding CanOperate}" />
+              <TextBlock Text="Operation timeout in seconds (5–300)" />
+              <TextBox Text="{Binding TimeoutSeconds}" IsEnabled="{Binding CanOperate}" MaxWidth="160" HorizontalAlignment="Left" />
+              <TextBlock Text="Appearance" />
+              <ComboBox ItemsSource="{Binding AppearanceOptions}" SelectedItem="{Binding Appearance}" IsEnabled="{Binding CanOperate}" MinWidth="160" />
+              <Button Content="Validate and save settings" Classes="primary" Command="{Binding SaveSettingsCommand}" />
+              <TextBlock Text="{Binding GitVersion}" />
+              <TextBlock Text="Desktop data directory" Classes="caption" />
+              <SelectableTextBlock Text="{Binding StateDirectory}" />
+              <TextBlock Text="Queue, worker, workspace and Codex settings will be added with their owning milestones. No authentication material is stored in these preferences. Updates are explicit." TextWrapping="Wrap" />
+            </StackPanel>
+            <StackPanel IsVisible="{Binding ShowHelp}" Spacing="18" MaxWidth="800" HorizontalAlignment="Left">
+              <TextBlock Text="Help" Classes="heading" />
+              <TextBlock Text="1. Install Git for Windows separately, then open GitFlow. Unity and Python are not needed for this foundation." TextWrapping="Wrap" />
+              <TextBlock Text="2. Choose Add repository and select an existing checkout. Selecting a child folder registers its repository root. Bare repositories are not supported." TextWrapping="Wrap" />
+              <TextBlock Text="3. Use Refresh for current local status. Branch and worktree views show local and cached remote facts. GitFlow does not fetch remote updates automatically." TextWrapping="Wrap" />
+              <TextBlock Text="4. Adjust the diagnostic console with its divider. Filter by severity, search text, select text, copy, or export the filtered history. UTC offsets are included in each event." TextWrapping="Wrap" />
+              <TextBlock Text="5. Set Git, timeout and appearance in Settings, then validate and save. Repositories, selection and window layout survive restarts." TextWrapping="Wrap" />
+              <TextBlock Text="Recovery: if a repository moves, restore its folder or register its new location; the missing registration is retained. If settings are damaged, close GitFlow, preserve settings.json and its backup, and restore a verified copy. A second instance using the same data directory cannot save settings." TextWrapping="Wrap" />
+              <TextBlock Text="Milestone 1 has no stage, commit, merge, task execution or LFS transfer actions. Existing queue state is untouched. Optional Unity integration and an installer belong to Milestone 5." TextWrapping="Wrap" />
+            </StackPanel>
+          </Grid>
+        </ScrollViewer>
+        <GridSplitter Grid.Row="3" Height="6" HorizontalAlignment="Stretch" Background="#3B5944" ResizeDirection="Rows" />
+        <Grid Grid.Row="4" RowDefinitions="Auto,Auto,*" MinHeight="100">
+          <Grid ColumnDefinitions="Auto,170,*,Auto,Auto" ColumnSpacing="10" Margin="18,10">
+            <TextBlock Text="DIAGNOSTICS" Classes="caption" VerticalAlignment="Center" />
+            <ComboBox Grid.Column="1" ItemsSource="{Binding ConsoleLevels}" SelectedItem="{Binding ConsoleLevel}" MinHeight="28" />
+            <TextBox Grid.Column="2" Text="{Binding ConsoleSearch}" PlaceholderText="Search local events…" MinHeight="28" />
+            <Button Grid.Column="3" Content="Copy" Click="CopyDiagnostics" />
+            <Button Grid.Column="4" Content="Export…" Click="ExportDiagnostics" />
+          </Grid>
+          <TextBlock Grid.Row="1" Text="{Binding LoggingWarning}" Foreground="#EDC184" Margin="18,0" TextWrapping="Wrap" />
+          <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Auto" Margin="18,0,18,10">
+            <SelectableTextBlock x:Name="DiagnosticConsole" Text="{Binding ConsoleText}" FontFamily="Consolas" FontSize="11" TextWrapping="NoWrap" />
+          </ScrollViewer>
+        </Grid>
+      </Grid>
+    </Grid>
+    <Border Grid.Row="2" BorderBrush="#3B5944" BorderThickness="0,1,0,0" Padding="16,3">
+      <Grid ColumnDefinitions="*,Auto">
+        <TextBlock Text="{Binding Activity}" FontSize="11" TextTrimming="CharacterEllipsis" />
+        <Button Grid.Column="1" Content="Cancel current read" Command="{Binding CancelCommand}" Padding="8,0" MinHeight="20" />
+      </Grid>
+    </Border>
+  </Grid>
+</Window>
