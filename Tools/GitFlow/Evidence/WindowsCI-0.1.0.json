@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "candidate": "3432d8045543b56b7461f5c94a599033b23a4b71",
+  "run": "https://github.com/Geurtsy/GeurtsGameForge/actions/runs/43185461851",
+  "job": 131071396282,
+  "result": "success",
+  "operatingSystem": "Windows Server 2025",
+  "sdk": "10.0.404",
+  "git": "2.56.0.windows.4",
+  "compilerWarnings": 0,
+  "compilerErrors": 0,
+  "acceptanceScenariosPassed": 8,
+  "nativeStartup": {
+    "nativeWindowCreated": true,
+    "unityAssemblyLoaded": false,
+    "startupError": "",
+    "repositoryCount": 0,
+    "unityProcessesBefore": 0,
+    "unityClosedRequired": true
+  },
+  "visualChecksPerformed": false,
+  "manualPickerAndClipboardVerified": false
+}
