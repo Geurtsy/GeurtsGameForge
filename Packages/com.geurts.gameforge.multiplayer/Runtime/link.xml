@@ -1,5 +1,0 @@
-<linker>
-  <assembly fullname="Geurts.GameForge.Multiplayer">
-    <type fullname="Geurts.GameForge.Multiplayer.MultiplayerBrick" preserve="all" />
-  </assembly>
-</linker>

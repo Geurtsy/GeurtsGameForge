@@ -1,8 +1,10 @@
 # Geurts Game Forge
 
-**Guide version:** 0.1.0
+**Guide version:** 0.1.1
 
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
+
+The Multiplayer package has moved to [its standalone repository](https://github.com/Geurtsy/com.geurts.gameforge.multiplayer), combining the general FishNet networking and cooperative features. Use the authoritative Catalogue for its exact released version and Git install target; published historical monorepo pins remain in Git history.
 
 - [God 0.14.0](https://github.com/Geurtsy/com.geurts.gameforge.god) — Build Forge setup, Markdown Game Design Document import, Game Forge God dashboard, lifecycle, settings, shared startup/input contracts and the shared Editor theme.
 - [Scene Loading and Bootstrap 0.1.4](https://github.com/Geurtsy/com.geurts.gameforge.sceneloading) — bootstrap-first Editor Play, persistent bootstrap, scene groups, scene-filtered authoring pickers, transitions, loading screens, readiness, recovery and framework-independent multiplayer contracts; requires God 0.14.0 or newer.
@@ -72,3 +74,7 @@ Settings System, Save and Load, Audio, and Object Pooling remain planned bricks 
 ## Commandments migration
 
 Read the [coordinated rename map and manual installation instructions](https://github.com/Geurtsy/GeurtsGameForge_Commandments/blob/main/Migrations/v0.40.0.md). Current content belongs in `GeurtsGameForgeCommandments/`. The Companion retains UPM identity `com.geurts.gameforge.documentation`, existing assembly identities and asset GUIDs. Old source URLs redirect. Review and reinstall user-owned Codex guides explicitly; do not modify the live Unity project or its `Docs/GameDesign/` during source release work. Historical evidence and fixtures record their original tested names and versions.
+
+## Guide change log
+
+- **0.1.1:** Move Multiplayer authoring into its standalone repository, combine cooperative features into the same FishNet brick, and remove the active monorepo source. Historical commits and release pins remain available.
