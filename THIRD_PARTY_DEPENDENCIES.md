@@ -12,7 +12,7 @@ Geurts Game Forge does **not** grant licences to third-party products. Developer
 | FMOD Studio / Unity integration | Audio integration | Verify whether audio module is enabled | FMOD official distribution | Check current FMOD licensing and redistribution requirements |
 | Quantum Console | Developer console | Verify per module | Authorised package provider | Check current asset licence |
 | Odin Inspector | Editor tooling | Verify per module | Authorised package provider | Check current asset licence |
-| Unity Netcode for GameObjects | Multiplayer scaffolding | Verify per module | Unity Package Manager | Check package licence |
+| FishNet, FishySteamworks and Steamworks.NET | Client-host networking in the standalone Multiplayer brick | Use the Catalogue-pinned owner's qualified profile | Explicit God/Unity Package Manager workflow | Preserve each upstream licence; see the Multiplayer owner |
 
 **These are candidate integrations, not a verified scan of the repository.** Update this table after checking the actual project manifests, package references and integration code. Clearly distinguish core requirements from optional modules and developer-only tools.
 
