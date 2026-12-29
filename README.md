@@ -1,6 +1,6 @@
 # Geurts Game Forge
 
-**Guide version:** 0.1.1
+**Guide version:** 0.1.2
 
 This repository contains the Forge integration test project, validation tools and historical evidence. The reusable packages are maintained in their own repositories:
 
@@ -65,6 +65,8 @@ God 0.7.0 adds a [primary Game Design Document import](Evidence/BuildForgeGameDe
 
 God 0.7.1 makes [Game Design Context the fifth Build Forge step](Evidence/BuildForgeGameDesignStep071.md), requiring a valid primary document for setup completion and Brick Manager's Forge ready state. Documentation 0.17.1 publishes the matching release and guidance.
 
+For standalone brick releases on HEATEXHAUST, use the [standalone fixture lifecycle](Tools/StandaloneValidation.md) to create validation projects and retire them after the owner release and catalogue publication.
+
 ## Existing work and scope
 
 User Interface Foundations is an active brick maintained in its [standalone repository](https://github.com/Geurtsy/com.geurts.gameforge.userinterface). Its 0.1.2 release is a preview, with native input and visual validation still pending.
@@ -76,5 +78,7 @@ Settings System, Save and Load, Audio, and Object Pooling remain planned bricks 
 Read the [coordinated rename map and manual installation instructions](https://github.com/Geurtsy/GeurtsGameForge_Commandments/blob/main/Migrations/v0.40.0.md). Current content belongs in `GeurtsGameForgeCommandments/`. The Companion retains UPM identity `com.geurts.gameforge.documentation`, existing assembly identities and asset GUIDs. Old source URLs redirect. Review and reinstall user-owned Codex guides explicitly; do not modify the live Unity project or its `Docs/GameDesign/` during source release work. Historical evidence and fixtures record their original tested names and versions.
 
 ## Guide change log
+
+- **0.1.2:** Add local retirement for new standalone brick validation fixtures after verified main and catalogue publication.
 
 - **0.1.1:** Move Multiplayer authoring into its standalone repository, combine cooperative features into the same FishNet brick, and remove the active monorepo source. Historical commits and release pins remain available.
